@@ -1,0 +1,13 @@
+{% extends "base.html" %}{% block main %}{% if error %}<h1>Search &amp; match</h1><div class="sub">{{ error }}</div>{% elif not header %}<h1>Search &amp; match</h1><div class="sub">There is no open search yet.</div>
+{% else %}<h1>{{ header.role_title }} — {{ header.company }}{% if header.city %}, {{ header.city }}{% endif %}</h1><div class="sub">{{ header.sub }}</div>
+<div class="search"><form method="get" action="/search"><input type="hidden" name="search" value="{{ header.id }}"><input name="q" value="{{ question }}" aria-label="Ask about this search"><button class="btn primary" style="align-self:center">Ask</button></form></div>
+{% if asked is not none %}{% for a in asked %}<div class="cand"><div class="score">{{ loop.index }}</div><div><b>{{ a.name }}</b><div class="mute">{{ a.role }} · {{ a.code }}</div></div>
+<div><div style="font-size:13px">{{ a.line }} {% for c in a.cites %}<span class="cite" title="chunk {{ c.chunk }}">{{ c.text }}</span> {% endfor %}</div></div><div><a class="pill ok" href="/people/{{ a.person_id }}" style="text-decoration:none">{{ a.n }} cited</a></div></div>
+{% else %}<div class="card mute">Nothing in the conversations answers that yet.</div>{% endfor %}
+<div class="mute" style="font-size:12px">Best matches from the conversations, by meaning and by wording together. <a class="cite" href="/search?search={{ header.id }}">Back to the ranked list</a></div>
+{% else %}{% for c in cands %}<div class="cand"><div class="score">{{ c.score }}</div><div><b>{{ c.name }}</b><div class="mute">{{ c.role }} · {{ c.code }}</div></div>
+<div><div class="dom">{% for b in c.bars %}<div>{{ b.label }}<div class="bar"><i style="width:{{ b.width }}%"></i></div></div>{% endfor %}</div>
+<div style="margin-top:6px;font-size:13px">{{ c.line }}{% for k in c.cites %} <span class="cite" title="chunk {{ k.chunk }}">{{ k.text }}</span>{% endfor %}</div></div><div>{% for f in c.flags %}<span class="pill warn">{{ f }}</span> {% else %}<span class="pill ok">No flags</span>{% endfor %}</div></div>
+{% else %}<div class="card mute">No candidates have been scored for this search yet. Run the pipeline from Sync health.</div>{% endfor %}
+<div class="mute" style="font-size:12px">Scores use job-relevant facts only. Names and photos are removed before scoring.</div>
+{% endif %}{% if opens | length > 1 %}<div class="mute" style="font-size:12px;margin-top:14px">Other open searches: {% for o in opens %}{% if o.id != header.id %}<a class="cite" href="/search?search={{ o.id }}">{{ o.role_title }}, {{ o.company }}</a>{% if not loop.last %} · {% endif %}{% endif %}{% endfor %}</div>{% endif %}{% endif %}{% endblock %}

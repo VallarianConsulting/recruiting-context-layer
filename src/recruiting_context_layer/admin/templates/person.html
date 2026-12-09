@@ -1,0 +1,12 @@
+{% extends "base.html" %}{% block main %}<h1>{{ p.display_name }}</h1><div class="sub">{{ p.id_code }} · {{ p.kind.replace('_', ' ') }}{% if p.deleted_at %} · deleted{% endif %}</div>
+{% if msg %}<div class="why"><b>{{ msg }}</b></div>{% endif %}
+{% if p.merged_into %}<div class="why"><b>This person was merged into <a class="cite" href="/people/{{ p.merged_into }}">{{ p.merged_into_code }}</a>.</b> Open the surviving person to undo the merge.</div>{% endif %}
+<div class="pair"><div class="card person"><h3>{{ p.display_name }}</h3><div class="mute">{{ p.id_code }}</div>
+<div class="field"><span>Email</span><b>{{ p.primary_email or 'none' }}</b></div><div class="field"><span>Phone</span><b>{{ p.phone or 'none' }}</b></div><div class="field"><span>Current role</span><b>{{ p.role or 'not known' }}</b></div><div class="field"><span>Last contact</span><b>{{ fmt(p.last_contact) }}</b></div><div class="field"><span>Conversation pieces</span><b>{{ '{:,}'.format(p.chunk_count) }}</b></div></div>
+<div class="card person"><h3>Merge history</h3><div class="mute">Every merge is recorded and can be undone.</div>
+{% for m in p.merges %}<div class="field"><span>{{ m.absorbed_name or 'a removed person' }} ({{ m.absorbed_code or 'removed' }}), {{ m.at.strftime('%b %-d') }}</span>{% if m.undoable %}<form method="post" action="/people/merges/{{ m.id }}/undo"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="btn danger">Undo merge</button></form>{% elif m.reversible %}<b class="mute">Made by the pipeline, no undo record</b>{% else %}<b class="mute">Undone</b>{% endif %}</div>
+{% else %}<div class="field"><span>No merges.</span><b></b></div>{% endfor %}</div></div>
+<table><tr><th>Source</th><th>Record</th><th>Kind</th><th>Name</th><th>Email</th><th>Phone</th></tr>
+{% for i in p.identities %}<tr><td><b>{{ i.source }}</b></td><td>{{ i.source_record_id }}</td><td>{{ i.kind.replace('_', ' ') }}</td><td>{{ i.display_name or '' }}</td><td>{{ i.email or '' }}</td><td>{{ i.phone or '' }}</td></tr>
+{% else %}<tr><td colspan="6" class="mute">No source records.</td></tr>{% endfor %}</table>
+{% if not p.deleted_at and not p.merged_into %}<div style="margin-top:14px"><a class="btn danger" href="/privacy/{{ p.id }}">Delete everywhere</a></div>{% endif %}{% endblock %}

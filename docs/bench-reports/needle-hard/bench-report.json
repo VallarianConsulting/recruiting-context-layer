@@ -1,0 +1,3069 @@
+{
+  "kind": "bench-report",
+  "command": "python scripts/eval_needle.py --hard --seed 20261208 --candidates 10 --docs-per-candidate 100 --depths 0.0,0.2,0.4,0.6,0.8,1.0 --limit 10",
+  "git_sha": "unknown",
+  "seed": 20261208,
+  "hard": true,
+  "dataset": {
+    "candidates": 10,
+    "docs_per_candidate": 100
+  },
+  "embedder": "BAAI/bge-small-en-v1.5",
+  "limit": 10,
+  "timestamp": "2026-12-09T02:12:34+00:00",
+  "depths": [
+    0.0,
+    0.2,
+    0.4,
+    0.6,
+    0.8,
+    1.0
+  ],
+  "needle_counts": [
+    1,
+    2,
+    3
+  ],
+  "table_recall": {
+    "0": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 0.9
+    },
+    "0.2": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 0.9
+    },
+    "0.4": {
+      "1": 1.0,
+      "2": 1.0,
+      "3": 0.9
+    },
+    "0.6": {
+      "1": 0.8,
+      "2": 0.75,
+      "3": 0.9666666666666667
+    },
+    "0.8": {
+      "1": 0.8,
+      "2": 0.75,
+      "3": 0.9666666666666667
+    },
+    "1": {
+      "1": 0.8,
+      "2": 0.75,
+      "3": 0.9333333333333333
+    }
+  },
+  "cells": [
+    {
+      "needles": 1,
+      "depth": 0.0,
+      "found": 10,
+      "total": 10,
+      "recall": 1.0
+    },
+    {
+      "needles": 1,
+      "depth": 0.2,
+      "found": 10,
+      "total": 10,
+      "recall": 1.0
+    },
+    {
+      "needles": 1,
+      "depth": 0.4,
+      "found": 10,
+      "total": 10,
+      "recall": 1.0
+    },
+    {
+      "needles": 1,
+      "depth": 0.6,
+      "found": 8,
+      "total": 10,
+      "recall": 0.8
+    },
+    {
+      "needles": 1,
+      "depth": 0.8,
+      "found": 8,
+      "total": 10,
+      "recall": 0.8
+    },
+    {
+      "needles": 1,
+      "depth": 1.0,
+      "found": 8,
+      "total": 10,
+      "recall": 0.8
+    },
+    {
+      "needles": 2,
+      "depth": 0.0,
+      "found": 20,
+      "total": 20,
+      "recall": 1.0
+    },
+    {
+      "needles": 2,
+      "depth": 0.2,
+      "found": 20,
+      "total": 20,
+      "recall": 1.0
+    },
+    {
+      "needles": 2,
+      "depth": 0.4,
+      "found": 20,
+      "total": 20,
+      "recall": 1.0
+    },
+    {
+      "needles": 2,
+      "depth": 0.6,
+      "found": 15,
+      "total": 20,
+      "recall": 0.75
+    },
+    {
+      "needles": 2,
+      "depth": 0.8,
+      "found": 15,
+      "total": 20,
+      "recall": 0.75
+    },
+    {
+      "needles": 2,
+      "depth": 1.0,
+      "found": 15,
+      "total": 20,
+      "recall": 0.75
+    },
+    {
+      "needles": 3,
+      "depth": 0.0,
+      "found": 27,
+      "total": 30,
+      "recall": 0.9
+    },
+    {
+      "needles": 3,
+      "depth": 0.2,
+      "found": 27,
+      "total": 30,
+      "recall": 0.9
+    },
+    {
+      "needles": 3,
+      "depth": 0.4,
+      "found": 27,
+      "total": 30,
+      "recall": 0.9
+    },
+    {
+      "needles": 3,
+      "depth": 0.6,
+      "found": 29,
+      "total": 30,
+      "recall": 0.9666666666666667
+    },
+    {
+      "needles": 3,
+      "depth": 0.8,
+      "found": 29,
+      "total": 30,
+      "recall": 0.9666666666666667
+    },
+    {
+      "needles": 3,
+      "depth": 1.0,
+      "found": 28,
+      "total": 30,
+      "recall": 0.9333333333333333
+    }
+  ],
+  "needles": [
+    {
+      "person_code": "C-162634",
+      "depth": 0.0,
+      "doc_seq": 99,
+      "fact": "Milo Brandt finished the forklift certification at Ridgeline Institute in 2019.",
+      "question": "What hands-on equipment credential did he earn, and where?",
+      "found": true
+    },
+    {
+      "person_code": "C-686240",
+      "depth": 0.0,
+      "doc_seq": 99,
+      "fact": "Otto Oerton speaks Japanese fluently and uses it on client calls.",
+      "question": "Which foreign tongue is he comfortable working in with customers?",
+      "found": true
+    },
+    {
+      "person_code": "C-711427",
+      "depth": 0.0,
+      "doc_seq": 99,
+      "fact": "Noor Keller coached the Ashvale local eleven for 5 seasons before moving into tech.",
+      "question": "Which youth sports group did he lead, and for how long?",
+      "found": true
+    },
+    {
+      "person_code": "C-694818",
+      "depth": 0.0,
+      "doc_seq": 99,
+      "fact": "Tomas Ek holds a electrician license from the county board, issued in 2019.",
+      "question": "What work permit does he carry, and who granted it?",
+      "found": true
+    },
+    {
+      "person_code": "C-659407",
+      "depth": 0.0,
+      "doc_seq": 99,
+      "fact": "Anja Malik volunteers at the Eastvale food bank every Wednesday morning.",
+      "question": "Where does he give his time for free, and on which day?",
+      "found": true
+    },
+    {
+      "person_code": "C-551271",
+      "depth": 0.0,
+      "doc_seq": 99,
+      "fact": "Bram Voss restores antique radios in a workshop behind the house.",
+      "question": "What old objects does he fix up as a hobby?",
+      "found": true
+    },
+    {
+      "person_code": "C-047963",
+      "depth": 0.0,
+      "doc_seq": 99,
+      "fact": "Elin Brandt ran the 10k road race last spring without any training.",
+      "question": "Which endurance event did he compete in, unprepared?",
+      "found": true
+    },
+    {
+      "person_code": "C-302136",
+      "depth": 0.0,
+      "doc_seq": 99,
+      "fact": "Nadia Aalto keeps a terrier named Ziggy above the bakery.",
+      "question": "What critter shares his flat, and what is it called?",
+      "found": true
+    },
+    {
+      "person_code": "C-091644",
+      "depth": 0.0,
+      "doc_seq": 99,
+      "fact": "Sana Voss finished the forklift certification at Ridgeline Institute in 2019.",
+      "question": "What hands-on equipment credential did he earn, and where?",
+      "found": true
+    },
+    {
+      "person_code": "C-074856",
+      "depth": 0.0,
+      "doc_seq": 99,
+      "fact": "Cees Voss speaks Japanese fluently and uses it on client calls.",
+      "question": "Which foreign tongue is he comfortable working in with customers?",
+      "found": true
+    },
+    {
+      "person_code": "C-621081",
+      "depth": 0.2,
+      "doc_seq": 79,
+      "fact": "Milo Brandt finished the forklift certification at Ridgeline Institute in 2019.",
+      "question": "What hands-on equipment credential did he earn, and where?",
+      "found": true
+    },
+    {
+      "person_code": "C-303815",
+      "depth": 0.2,
+      "doc_seq": 79,
+      "fact": "Otto Oerton speaks Japanese fluently and uses it on client calls.",
+      "question": "Which foreign tongue is he comfortable working in with customers?",
+      "found": true
+    },
+    {
+      "person_code": "C-475712",
+      "depth": 0.2,
+      "doc_seq": 79,
+      "fact": "Noor Keller coached the Ashvale local eleven for 5 seasons before moving into tech.",
+      "question": "Which youth sports group did he lead, and for how long?",
+      "found": true
+    },
+    {
+      "person_code": "C-985187",
+      "depth": 0.2,
+      "doc_seq": 79,
+      "fact": "Tomas Ek holds a electrician license from the county board, issued in 2019.",
+      "question": "What work permit does he carry, and who granted it?",
+      "found": true
+    },
+    {
+      "person_code": "C-190509",
+      "depth": 0.2,
+      "doc_seq": 79,
+      "fact": "Anja Malik volunteers at the Eastvale food bank every Wednesday morning.",
+      "question": "Where does he give his time for free, and on which day?",
+      "found": true
+    },
+    {
+      "person_code": "C-349825",
+      "depth": 0.2,
+      "doc_seq": 79,
+      "fact": "Bram Voss restores antique radios in a workshop behind the house.",
+      "question": "What old objects does he fix up as a hobby?",
+      "found": true
+    },
+    {
+      "person_code": "C-603936",
+      "depth": 0.2,
+      "doc_seq": 79,
+      "fact": "Elin Brandt ran the 10k road race last spring without any training.",
+      "question": "Which endurance event did he compete in, unprepared?",
+      "found": true
+    },
+    {
+      "person_code": "C-218576",
+      "depth": 0.2,
+      "doc_seq": 79,
+      "fact": "Nadia Aalto keeps a terrier named Ziggy above the bakery.",
+      "question": "What critter shares his flat, and what is it called?",
+      "found": true
+    },
+    {
+      "person_code": "C-847234",
+      "depth": 0.2,
+      "doc_seq": 79,
+      "fact": "Sana Voss finished the forklift certification at Ridgeline Institute in 2019.",
+      "question": "What hands-on equipment credential did he earn, and where?",
+      "found": true
+    },
+    {
+      "person_code": "C-070761",
+      "depth": 0.2,
+      "doc_seq": 79,
+      "fact": "Cees Voss speaks Japanese fluently and uses it on client calls.",
+      "question": "Which foreign tongue is he comfortable working in with customers?",
+      "found": true
+    },
+    {
+      "person_code": "C-921588",
+      "depth": 0.4,
+      "doc_seq": 59,
+      "fact": "Milo Brandt finished the forklift certification at Ridgeline Institute in 2019.",
+      "question": "What hands-on equipment credential did he earn, and where?",
+      "found": true
+    },
+    {
+      "person_code": "C-997004",
+      "depth": 0.4,
+      "doc_seq": 59,
+      "fact": "Otto Oerton speaks Japanese fluently and uses it on client calls.",
+      "question": "Which foreign tongue is he comfortable working in with customers?",
+      "found": true
+    },
+    {
+      "person_code": "C-766519",
+      "depth": 0.4,
+      "doc_seq": 59,
+      "fact": "Noor Keller coached the Ashvale local eleven for 5 seasons before moving into tech.",
+      "question": "Which youth sports group did he lead, and for how long?",
+      "found": true
+    },
+    {
+      "person_code": "C-179148",
+      "depth": 0.4,
+      "doc_seq": 59,
+      "fact": "Tomas Ek holds a electrician license from the county board, issued in 2019.",
+      "question": "What work permit does he carry, and who granted it?",
+      "found": true
+    },
+    {
+      "person_code": "C-926530",
+      "depth": 0.4,
+      "doc_seq": 59,
+      "fact": "Anja Malik volunteers at the Eastvale food bank every Wednesday morning.",
+      "question": "Where does he give his time for free, and on which day?",
+      "found": true
+    },
+    {
+      "person_code": "C-116694",
+      "depth": 0.4,
+      "doc_seq": 59,
+      "fact": "Bram Voss restores antique radios in a workshop behind the house.",
+      "question": "What old objects does he fix up as a hobby?",
+      "found": true
+    },
+    {
+      "person_code": "C-682749",
+      "depth": 0.4,
+      "doc_seq": 59,
+      "fact": "Elin Brandt ran the 10k road race last spring without any training.",
+      "question": "Which endurance event did he compete in, unprepared?",
+      "found": true
+    },
+    {
+      "person_code": "C-406757",
+      "depth": 0.4,
+      "doc_seq": 59,
+      "fact": "Nadia Aalto keeps a terrier named Ziggy above the bakery.",
+      "question": "What critter shares his flat, and what is it called?",
+      "found": true
+    },
+    {
+      "person_code": "C-634679",
+      "depth": 0.4,
+      "doc_seq": 59,
+      "fact": "Sana Voss finished the forklift certification at Ridgeline Institute in 2019.",
+      "question": "What hands-on equipment credential did he earn, and where?",
+      "found": true
+    },
+    {
+      "person_code": "C-597882",
+      "depth": 0.4,
+      "doc_seq": 59,
+      "fact": "Cees Voss speaks Japanese fluently and uses it on client calls.",
+      "question": "Which foreign tongue is he comfortable working in with customers?",
+      "found": true
+    },
+    {
+      "person_code": "C-532471",
+      "depth": 0.6,
+      "doc_seq": 40,
+      "fact": "Milo Brandt finished the forklift certification at Ridgeline Institute in 2019.",
+      "question": "What hands-on equipment credential did he earn, and where?",
+      "found": true
+    },
+    {
+      "person_code": "C-991360",
+      "depth": 0.6,
+      "doc_seq": 40,
+      "fact": "Otto Oerton speaks Japanese fluently and uses it on client calls.",
+      "question": "Which foreign tongue is he comfortable working in with customers?",
+      "found": true
+    },
+    {
+      "person_code": "C-518218",
+      "depth": 0.6,
+      "doc_seq": 40,
+      "fact": "Noor Keller coached the Ashvale local eleven for 5 seasons before moving into tech.",
+      "question": "Which youth sports group did he lead, and for how long?",
+      "found": false
+    },
+    {
+      "person_code": "C-702408",
+      "depth": 0.6,
+      "doc_seq": 40,
+      "fact": "Tomas Ek holds a electrician license from the county board, issued in 2019.",
+      "question": "What work permit does he carry, and who granted it?",
+      "found": true
+    },
+    {
+      "person_code": "C-142626",
+      "depth": 0.6,
+      "doc_seq": 40,
+      "fact": "Anja Malik volunteers at the Eastvale food bank every Wednesday morning.",
+      "question": "Where does he give his time for free, and on which day?",
+      "found": false
+    },
+    {
+      "person_code": "C-443176",
+      "depth": 0.6,
+      "doc_seq": 40,
+      "fact": "Bram Voss restores antique radios in a workshop behind the house.",
+      "question": "What old objects does he fix up as a hobby?",
+      "found": true
+    },
+    {
+      "person_code": "C-308306",
+      "depth": 0.6,
+      "doc_seq": 40,
+      "fact": "Elin Brandt ran the 10k road race last spring without any training.",
+      "question": "Which endurance event did he compete in, unprepared?",
+      "found": true
+    },
+    {
+      "person_code": "C-703021",
+      "depth": 0.6,
+      "doc_seq": 40,
+      "fact": "Nadia Aalto keeps a terrier named Ziggy above the bakery.",
+      "question": "What critter shares his flat, and what is it called?",
+      "found": true
+    },
+    {
+      "person_code": "C-612260",
+      "depth": 0.6,
+      "doc_seq": 40,
+      "fact": "Sana Voss finished the forklift certification at Ridgeline Institute in 2019.",
+      "question": "What hands-on equipment credential did he earn, and where?",
+      "found": true
+    },
+    {
+      "person_code": "C-897941",
+      "depth": 0.6,
+      "doc_seq": 40,
+      "fact": "Cees Voss speaks Japanese fluently and uses it on client calls.",
+      "question": "Which foreign tongue is he comfortable working in with customers?",
+      "found": true
+    },
+    {
+      "person_code": "C-882519",
+      "depth": 0.8,
+      "doc_seq": 20,
+      "fact": "Milo Brandt finished the forklift certification at Ridgeline Institute in 2019.",
+      "question": "What hands-on equipment credential did he earn, and where?",
+      "found": true
+    },
+    {
+      "person_code": "C-039142",
+      "depth": 0.8,
+      "doc_seq": 20,
+      "fact": "Otto Oerton speaks Japanese fluently and uses it on client calls.",
+      "question": "Which foreign tongue is he comfortable working in with customers?",
+      "found": true
+    },
+    {
+      "person_code": "C-530174",
+      "depth": 0.8,
+      "doc_seq": 20,
+      "fact": "Noor Keller coached the Ashvale local eleven for 5 seasons before moving into tech.",
+      "question": "Which youth sports group did he lead, and for how long?",
+      "found": false
+    },
+    {
+      "person_code": "C-960452",
+      "depth": 0.8,
+      "doc_seq": 20,
+      "fact": "Tomas Ek holds a electrician license from the county board, issued in 2019.",
+      "question": "What work permit does he carry, and who granted it?",
+      "found": true
+    },
+    {
+      "person_code": "C-777952",
+      "depth": 0.8,
+      "doc_seq": 20,
+      "fact": "Anja Malik volunteers at the Eastvale food bank every Wednesday morning.",
+      "question": "Where does he give his time for free, and on which day?",
+      "found": false
+    },
+    {
+      "person_code": "C-796589",
+      "depth": 0.8,
+      "doc_seq": 20,
+      "fact": "Bram Voss restores antique radios in a workshop behind the house.",
+      "question": "What old objects does he fix up as a hobby?",
+      "found": true
+    },
+    {
+      "person_code": "C-251317",
+      "depth": 0.8,
+      "doc_seq": 20,
+      "fact": "Elin Brandt ran the 10k road race last spring without any training.",
+      "question": "Which endurance event did he compete in, unprepared?",
+      "found": true
+    },
+    {
+      "person_code": "C-319367",
+      "depth": 0.8,
+      "doc_seq": 20,
+      "fact": "Nadia Aalto keeps a terrier named Ziggy above the bakery.",
+      "question": "What critter shares his flat, and what is it called?",
+      "found": true
+    },
+    {
+      "person_code": "C-787259",
+      "depth": 0.8,
+      "doc_seq": 20,
+      "fact": "Sana Voss finished the forklift certification at Ridgeline Institute in 2019.",
+      "question": "What hands-on equipment credential did he earn, and where?",
+      "found": true
+    },
+    {
+      "person_code": "C-597466",
+      "depth": 0.8,
+      "doc_seq": 20,
+      "fact": "Cees Voss speaks Japanese fluently and uses it on client calls.",
+      "question": "Which foreign tongue is he comfortable working in with customers?",
+      "found": true
+    },
+    {
+      "person_code": "C-414627",
+      "depth": 1.0,
+      "doc_seq": 0,
+      "fact": "Milo Brandt finished the forklift certification at Ridgeline Institute in 2019.",
+      "question": "What hands-on equipment credential did he earn, and where?",
+      "found": true
+    },
+    {
+      "person_code": "C-179069",
+      "depth": 1.0,
+      "doc_seq": 0,
+      "fact": "Otto Oerton speaks Japanese fluently and uses it on client calls.",
+      "question": "Which foreign tongue is he comfortable working in with customers?",
+      "found": true
+    },
+    {
+      "person_code": "C-245463",
+      "depth": 1.0,
+      "doc_seq": 0,
+      "fact": "Noor Keller coached the Ashvale local eleven for 5 seasons before moving into tech.",
+      "question": "Which youth sports group did he lead, and for how long?",
+      "found": false
+    },
+    {
+      "person_code": "C-874510",
+      "depth": 1.0,
+      "doc_seq": 0,
+      "fact": "Tomas Ek holds a electrician license from the county board, issued in 2019.",
+      "question": "What work permit does he carry, and who granted it?",
+      "found": true
+    },
+    {
+      "person_code": "C-801396",
+      "depth": 1.0,
+      "doc_seq": 0,
+      "fact": "Anja Malik volunteers at the Eastvale food bank every Wednesday morning.",
+      "question": "Where does he give his time for free, and on which day?",
+      "found": false
+    },
+    {
+      "person_code": "C-410035",
+      "depth": 1.0,
+      "doc_seq": 0,
+      "fact": "Bram Voss restores antique radios in a workshop behind the house.",
+      "question": "What old objects does he fix up as a hobby?",
+      "found": true
+    },
+    {
+      "person_code": "C-892040",
+      "depth": 1.0,
+      "doc_seq": 0,
+      "fact": "Elin Brandt ran the 10k road race last spring without any training.",
+      "question": "Which endurance event did he compete in, unprepared?",
+      "found": true
+    },
+    {
+      "person_code": "C-659219",
+      "depth": 1.0,
+      "doc_seq": 0,
+      "fact": "Nadia Aalto keeps a terrier named Ziggy above the bakery.",
+      "question": "What critter shares his flat, and what is it called?",
+      "found": true
+    },
+    {
+      "person_code": "C-120840",
+      "depth": 1.0,
+      "doc_seq": 0,
+      "fact": "Sana Voss finished the forklift certification at Ridgeline Institute in 2019.",
+      "question": "What hands-on equipment credential did he earn, and where?",
+      "found": true
+    },
+    {
+      "person_code": "C-071929",
+      "depth": 1.0,
+      "doc_seq": 0,
+      "fact": "Cees Voss speaks Japanese fluently and uses it on client calls.",
+      "question": "Which foreign tongue is he comfortable working in with customers?",
+      "found": true
+    },
+    {
+      "person_code": "C-342774",
+      "depth": 0.0,
+      "doc_seq": 99,
+      "fact": "Milo Brandt finished the forklift certification at Ridgeline Institute in 2019.",
+      "question": "What hands-on equipment credential did he earn, and where?",
+      "found": true
+    },
+    {
+      "person_code": "C-342774",
+      "depth": 0.0,
+      "doc_seq": 0,
+      "fact": "Milo Brandt speaks Japanese fluently and uses it on client calls.",
+      "question": "Which foreign tongue is he comfortable working in with customers?",
+      "found": true
+    },
+    {
+      "person_code": "C-906142",
+      "depth": 0.0,
+      "doc_seq": 99,
+      "fact": "Otto Oerton coached the Ashvale local eleven for 5 seasons before moving into tech.",
+      "question": "Which youth sports group did he lead, and for how long?",
+      "found": true
+    },
+    {
+      "person_code": "C-906142",
+      "depth": 0.0,
+      "doc_seq": 0,
+      "fact": "Otto Oerton holds a electrician license from the county board, issued in 2019.",
+      "question": "What work permit does he carry, and who granted it?",
+      "found": true
+    },
+    {
+      "person_code": "C-966883",
+      "depth": 0.0,
+      "doc_seq": 99,
+      "fact": "Noor Keller volunteers at the Eastvale food bank every Wednesday morning.",
+      "question": "Where does he give his time for free, and on which day?",
+      "found": true
+    },
+    {
+      "person_code": "C-966883",
+      "depth": 0.0,
+      "doc_seq": 0,
+      "fact": "Noor Keller restores antique radios in a workshop behind the house.",
+      "question": "What old objects does he fix up as a hobby?",
+      "found": true
+    },
+    {
+      "person_code": "C-938957",
+      "depth": 0.0,
+      "doc_seq": 99,
+      "fact": "Tomas Ek ran the 10k road race last spring without any training.",
+      "question": "Which endurance event did he compete in, unprepared?",
+      "found": true
+    },
+    {
+      "person_code": "C-938957",
+      "depth": 0.0,
+      "doc_seq": 0,
+      "fact": "Tomas Ek keeps a terrier named Ziggy above the bakery.",
+      "question": "What critter shares his flat, and what is it called?",
+      "found": true
+    },
+    {
+      "person_code": "C-243669",
+      "depth": 0.0,
+      "doc_seq": 99,
+      "fact": "Anja Malik finished the forklift certification at Ridgeline Institute in 2019.",
+      "question": "What hands-on equipment credential did he earn, and where?",
+      "found": true
+    },
+    {
+      "person_code": "C-243669",
+      "depth": 0.0,
+      "doc_seq": 0,
+      "fact": "Anja Malik speaks Japanese fluently and uses it on client calls.",
+      "question": "Which foreign tongue is he comfortable working in with customers?",
+      "found": true
+    },
+    {
+      "person_code": "C-755309",
+      "depth": 0.0,
+      "doc_seq": 99,
+      "fact": "Bram Voss coached the Ashvale local eleven for 5 seasons before moving into tech.",
+      "question": "Which youth sports group did he lead, and for how long?",
+      "found": true
+    },
+    {
+      "person_code": "C-755309",
+      "depth": 0.0,
+      "doc_seq": 0,
+      "fact": "Bram Voss holds a electrician license from the county board, issued in 2019.",
+      "question": "What work permit does he carry, and who granted it?",
+      "found": true
+    },
+    {
+      "person_code": "C-883601",
+      "depth": 0.0,
+      "doc_seq": 99,
+      "fact": "Elin Brandt volunteers at the Eastvale food bank every Wednesday morning.",
+      "question": "Where does he give his time for free, and on which day?",
+      "found": true
+    },
+    {
+      "person_code": "C-883601",
+      "depth": 0.0,
+      "doc_seq": 0,
+      "fact": "Elin Brandt restores antique radios in a workshop behind the house.",
+      "question": "What old objects does he fix up as a hobby?",
+      "found": true
+    },
+    {
+      "person_code": "C-075166",
+      "depth": 0.0,
+      "doc_seq": 99,
+      "fact": "Nadia Aalto ran the 10k road race last spring without any training.",
+      "question": "Which endurance event did he compete in, unprepared?",
+      "found": true
+    },
+    {
+      "person_code": "C-075166",
+      "depth": 0.0,
+      "doc_seq": 0,
+      "fact": "Nadia Aalto keeps a terrier named Ziggy above the bakery.",
+      "question": "What critter shares his flat, and what is it called?",
+      "found": true
+    },
+    {
+      "person_code": "C-696283",
+      "depth": 0.0,
+      "doc_seq": 99,
+      "fact": "Sana Voss finished the forklift certification at Ridgeline Institute in 2019.",
+      "question": "What hands-on equipment credential did he earn, and where?",
+      "found": true
+    },
+    {
+      "person_code": "C-696283",
+      "depth": 0.0,
+      "doc_seq": 0,
+      "fact": "Sana Voss speaks Japanese fluently and uses it on client calls.",
+      "question": "Which foreign tongue is he comfortable working in with customers?",
+      "found": true
+    },
+    {
+      "person_code": "C-681033",
+      "depth": 0.0,
+      "doc_seq": 99,
+      "fact": "Cees Voss coached the Ashvale local eleven for 5 seasons before moving into tech.",
+      "question": "Which youth sports group did he lead, and for how long?",
+      "found": true
+    },
+    {
+      "person_code": "C-681033",
+      "depth": 0.0,
+      "doc_seq": 0,
+      "fact": "Cees Voss holds a electrician license from the county board, issued in 2019.",
+      "question": "What work permit does he carry, and who granted it?",
+      "found": true
+    },
+    {
+      "person_code": "C-397664",
+      "depth": 0.2,
+      "doc_seq": 79,
+      "fact": "Milo Brandt finished the forklift certification at Ridgeline Institute in 2019.",
+      "question": "What hands-on equipment credential did he earn, and where?",
+      "found": true
+    },
+    {
+      "person_code": "C-397664",
+      "depth": 0.2,
+      "doc_seq": 80,
+      "fact": "Milo Brandt speaks Japanese fluently and uses it on client calls.",
+      "question": "Which foreign tongue is he comfortable working in with customers?",
+      "found": true
+    },
+    {
+      "person_code": "C-612378",
+      "depth": 0.2,
+      "doc_seq": 79,
+      "fact": "Otto Oerton coached the Ashvale local eleven for 5 seasons before moving into tech.",
+      "question": "Which youth sports group did he lead, and for how long?",
+      "found": true
+    },
+    {
+      "person_code": "C-612378",
+      "depth": 0.2,
+      "doc_seq": 80,
+      "fact": "Otto Oerton holds a electrician license from the county board, issued in 2019.",
+      "question": "What work permit does he carry, and who granted it?",
+      "found": true
+    },
+    {
+      "person_code": "C-535030",
+      "depth": 0.2,
+      "doc_seq": 79,
+      "fact": "Noor Keller volunteers at the Eastvale food bank every Wednesday morning.",
+      "question": "Where does he give his time for free, and on which day?",
+      "found": true
+    },
+    {
+      "person_code": "C-535030",
+      "depth": 0.2,
+      "doc_seq": 80,
+      "fact": "Noor Keller restores antique radios in a workshop behind the house.",
+      "question": "What old objects does he fix up as a hobby?",
+      "found": true
+    },
+    {
+      "person_code": "C-533279",
+      "depth": 0.2,
+      "doc_seq": 79,
+      "fact": "Tomas Ek ran the 10k road race last spring without any training.",
+      "question": "Which endurance event did he compete in, unprepared?",
+      "found": true
+    },
+    {
+      "person_code": "C-533279",
+      "depth": 0.2,
+      "doc_seq": 80,
+      "fact": "Tomas Ek keeps a terrier named Ziggy above the bakery.",
+      "question": "What critter shares his flat, and what is it called?",
+      "found": true
+    },
+    {
+      "person_code": "C-080491",
+      "depth": 0.2,
+      "doc_seq": 79,
+      "fact": "Anja Malik finished the forklift certification at Ridgeline Institute in 2019.",
+      "question": "What hands-on equipment credential did he earn, and where?",
+      "found": true
+    },
+    {
+      "person_code": "C-080491",
+      "depth": 0.2,
+      "doc_seq": 80,
+      "fact": "Anja Malik speaks Japanese fluently and uses it on client calls.",
+      "question": "Which foreign tongue is he comfortable working in with customers?",
+      "found": true
+    },
+    {
+      "person_code": "C-993019",
+      "depth": 0.2,
+      "doc_seq": 79,
+      "fact": "Bram Voss coached the Ashvale local eleven for 5 seasons before moving into tech.",
+      "question": "Which youth sports group did he lead, and for how long?",
+      "found": true
+    },
+    {
+      "person_code": "C-993019",
+      "depth": 0.2,
+      "doc_seq": 80,
+      "fact": "Bram Voss holds a electrician license from the county board, issued in 2019.",
+      "question": "What work permit does he carry, and who granted it?",
+      "found": true
+    },
+    {
+      "person_code": "C-755892",
+      "depth": 0.2,
+      "doc_seq": 79,
+      "fact": "Elin Brandt volunteers at the Eastvale food bank every Wednesday morning.",
+      "question": "Where does he give his time for free, and on which day?",
+      "found": true
+    },
+    {
+      "person_code": "C-755892",
+      "depth": 0.2,
+      "doc_seq": 80,
+      "fact": "Elin Brandt restores antique radios in a workshop behind the house.",
+      "question": "What old objects does he fix up as a hobby?",
+      "found": true
+    },
+    {
+      "person_code": "C-010632",
+      "depth": 0.2,
+      "doc_seq": 79,
+      "fact": "Nadia Aalto ran the 10k road race last spring without any training.",
+      "question": "Which endurance event did he compete in, unprepared?",
+      "found": true
+    },
+    {
+      "person_code": "C-010632",
+      "depth": 0.2,
+      "doc_seq": 80,
+      "fact": "Nadia Aalto keeps a terrier named Ziggy above the bakery.",
+      "question": "What critter shares his flat, and what is it called?",
+      "found": true
+    },
+    {
+      "person_code": "C-025718",
+      "depth": 0.2,
+      "doc_seq": 79,
+      "fact": "Sana Voss finished the forklift certification at Ridgeline Institute in 2019.",
+      "question": "What hands-on equipment credential did he earn, and where?",
+      "found": true
+    },
+    {
+      "person_code": "C-025718",
+      "depth": 0.2,
+      "doc_seq": 80,
+      "fact": "Sana Voss speaks Japanese fluently and uses it on client calls.",
+      "question": "Which foreign tongue is he comfortable working in with customers?",
+      "found": true
+    },
+    {
+      "person_code": "C-849558",
+      "depth": 0.2,
+      "doc_seq": 79,
+      "fact": "Cees Voss coached the Ashvale local eleven for 5 seasons before moving into tech.",
+      "question": "Which youth sports group did he lead, and for how long?",
+      "found": true
+    },
+    {
+      "person_code": "C-849558",
+      "depth": 0.2,
+      "doc_seq": 80,
+      "fact": "Cees Voss holds a electrician license from the county board, issued in 2019.",
+      "question": "What work permit does he carry, and who granted it?",
+      "found": true
+    },
+    {
+      "person_code": "C-436397",
+      "depth": 0.4,
+      "doc_seq": 59,
+      "fact": "Milo Brandt finished the forklift certification at Ridgeline Institute in 2019.",
+      "question": "What hands-on equipment credential did he earn, and where?",
+      "found": true
+    },
+    {
+      "person_code": "C-436397",
+      "depth": 0.4,
+      "doc_seq": 60,
+      "fact": "Milo Brandt speaks Japanese fluently and uses it on client calls.",
+      "question": "Which foreign tongue is he comfortable working in with customers?",
+      "found": true
+    },
+    {
+      "person_code": "C-764720",
+      "depth": 0.4,
+      "doc_seq": 59,
+      "fact": "Otto Oerton coached the Ashvale local eleven for 5 seasons before moving into tech.",
+      "question": "Which youth sports group did he lead, and for how long?",
+      "found": true
+    },
+    {
+      "person_code": "C-764720",
+      "depth": 0.4,
+      "doc_seq": 60,
+      "fact": "Otto Oerton holds a electrician license from the county board, issued in 2019.",
+      "question": "What work permit does he carry, and who granted it?",
+      "found": true
+    },
+    {
+      "person_code": "C-023924",
+      "depth": 0.4,
+      "doc_seq": 59,
+      "fact": "Noor Keller volunteers at the Eastvale food bank every Wednesday morning.",
+      "question": "Where does he give his time for free, and on which day?",
+      "found": true
+    },
+    {
+      "person_code": "C-023924",
+      "depth": 0.4,
+      "doc_seq": 60,
+      "fact": "Noor Keller restores antique radios in a workshop behind the house.",
+      "question": "What old objects does he fix up as a hobby?",
+      "found": true
+    },
+    {
+      "person_code": "C-920563",
+      "depth": 0.4,
+      "doc_seq": 59,
+      "fact": "Tomas Ek ran the 10k road race last spring without any training.",
+      "question": "Which endurance event did he compete in, unprepared?",
+      "found": true
+    },
+    {
+      "person_code": "C-920563",
+      "depth": 0.4,
+      "doc_seq": 60,
+      "fact": "Tomas Ek keeps a terrier named Ziggy above the bakery.",
+      "question": "What critter shares his flat, and what is it called?",
+      "found": true
+    },
+    {
+      "person_code": "C-828431",
+      "depth": 0.4,
+      "doc_seq": 59,
+      "fact": "Anja Malik finished the forklift certification at Ridgeline Institute in 2019.",
+      "question": "What hands-on equipment credential did he earn, and where?",
+      "found": true
+    },
+    {
+      "person_code": "C-828431",
+      "depth": 0.4,
+      "doc_seq": 60,
+      "fact": "Anja Malik speaks Japanese fluently and uses it on client calls.",
+      "question": "Which foreign tongue is he comfortable working in with customers?",
+      "found": true
+    },
+    {
+      "person_code": "C-939102",
+      "depth": 0.4,
+      "doc_seq": 59,
+      "fact": "Bram Voss coached the Ashvale local eleven for 5 seasons before moving into tech.",
+      "question": "Which youth sports group did he lead, and for how long?",
+      "found": true
+    },
+    {
+      "person_code": "C-939102",
+      "depth": 0.4,
+      "doc_seq": 60,
+      "fact": "Bram Voss holds a electrician license from the county board, issued in 2019.",
+      "question": "What work permit does he carry, and who granted it?",
+      "found": true
+    },
+    {
+      "person_code": "C-968469",
+      "depth": 0.4,
+      "doc_seq": 59,
+      "fact": "Elin Brandt volunteers at the Eastvale food bank every Wednesday morning.",
+      "question": "Where does he give his time for free, and on which day?",
+      "found": true
+    },
+    {
+      "person_code": "C-968469",
+      "depth": 0.4,
+      "doc_seq": 60,
+      "fact": "Elin Brandt restores antique radios in a workshop behind the house.",
+      "question": "What old objects does he fix up as a hobby?",
+      "found": true
+    },
+    {
+      "person_code": "C-064130",
+      "depth": 0.4,
+      "doc_seq": 59,
+      "fact": "Nadia Aalto ran the 10k road race last spring without any training.",
+      "question": "Which endurance event did he compete in, unprepared?",
+      "found": true
+    },
+    {
+      "person_code": "C-064130",
+      "depth": 0.4,
+      "doc_seq": 60,
+      "fact": "Nadia Aalto keeps a terrier named Ziggy above the bakery.",
+      "question": "What critter shares his flat, and what is it called?",
+      "found": true
+    },
+    {
+      "person_code": "C-401321",
+      "depth": 0.4,
+      "doc_seq": 59,
+      "fact": "Sana Voss finished the forklift certification at Ridgeline Institute in 2019.",
+      "question": "What hands-on equipment credential did he earn, and where?",
+      "found": true
+    },
+    {
+      "person_code": "C-401321",
+      "depth": 0.4,
+      "doc_seq": 60,
+      "fact": "Sana Voss speaks Japanese fluently and uses it on client calls.",
+      "question": "Which foreign tongue is he comfortable working in with customers?",
+      "found": true
+    },
+    {
+      "person_code": "C-721332",
+      "depth": 0.4,
+      "doc_seq": 59,
+      "fact": "Cees Voss coached the Ashvale local eleven for 5 seasons before moving into tech.",
+      "question": "Which youth sports group did he lead, and for how long?",
+      "found": true
+    },
+    {
+      "person_code": "C-721332",
+      "depth": 0.4,
+      "doc_seq": 60,
+      "fact": "Cees Voss holds a electrician license from the county board, issued in 2019.",
+      "question": "What work permit does he carry, and who granted it?",
+      "found": true
+    },
+    {
+      "person_code": "C-520530",
+      "depth": 0.6,
+      "doc_seq": 40,
+      "fact": "Milo Brandt finished the forklift certification at Ridgeline Institute in 2019.",
+      "question": "What hands-on equipment credential did he earn, and where?",
+      "found": true
+    },
+    {
+      "person_code": "C-520530",
+      "depth": 0.6,
+      "doc_seq": 41,
+      "fact": "Milo Brandt speaks Japanese fluently and uses it on client calls.",
+      "question": "Which foreign tongue is he comfortable working in with customers?",
+      "found": true
+    },
+    {
+      "person_code": "C-796818",
+      "depth": 0.6,
+      "doc_seq": 40,
+      "fact": "Otto Oerton coached the Ashvale local eleven for 5 seasons before moving into tech.",
+      "question": "Which youth sports group did he lead, and for how long?",
+      "found": false
+    },
+    {
+      "person_code": "C-796818",
+      "depth": 0.6,
+      "doc_seq": 41,
+      "fact": "Otto Oerton holds a electrician license from the county board, issued in 2019.",
+      "question": "What work permit does he carry, and who granted it?",
+      "found": true
+    },
+    {
+      "person_code": "C-551105",
+      "depth": 0.6,
+      "doc_seq": 40,
+      "fact": "Noor Keller volunteers at the Eastvale food bank every Wednesday morning.",
+      "question": "Where does he give his time for free, and on which day?",
+      "found": false
+    },
+    {
+      "person_code": "C-551105",
+      "depth": 0.6,
+      "doc_seq": 41,
+      "fact": "Noor Keller restores antique radios in a workshop behind the house.",
+      "question": "What old objects does he fix up as a hobby?",
+      "found": true
+    },
+    {
+      "person_code": "C-551364",
+      "depth": 0.6,
+      "doc_seq": 40,
+      "fact": "Tomas Ek ran the 10k road race last spring without any training.",
+      "question": "Which endurance event did he compete in, unprepared?",
+      "found": true
+    },
+    {
+      "person_code": "C-551364",
+      "depth": 0.6,
+      "doc_seq": 41,
+      "fact": "Tomas Ek keeps a terrier named Ziggy above the bakery.",
+      "question": "What critter shares his flat, and what is it called?",
+      "found": true
+    },
+    {
+      "person_code": "C-600849",
+      "depth": 0.6,
+      "doc_seq": 40,
+      "fact": "Anja Malik finished the forklift certification at Ridgeline Institute in 2019.",
+      "question": "What hands-on equipment credential did he earn, and where?",
+      "found": true
+    },
+    {
+      "person_code": "C-600849",
+      "depth": 0.6,
+      "doc_seq": 41,
+      "fact": "Anja Malik speaks Japanese fluently and uses it on client calls.",
+      "question": "Which foreign tongue is he comfortable working in with customers?",
+      "found": true
+    },
+    {
+      "person_code": "C-798591",
+      "depth": 0.6,
+      "doc_seq": 40,
+      "fact": "Bram Voss coached the Ashvale local eleven for 5 seasons before moving into tech.",
+      "question": "Which youth sports group did he lead, and for how long?",
+      "found": false
+    },
+    {
+      "person_code": "C-798591",
+      "depth": 0.6,
+      "doc_seq": 41,
+      "fact": "Bram Voss holds a electrician license from the county board, issued in 2019.",
+      "question": "What work permit does he carry, and who granted it?",
+      "found": true
+    },
+    {
+      "person_code": "C-923425",
+      "depth": 0.6,
+      "doc_seq": 40,
+      "fact": "Elin Brandt volunteers at the Eastvale food bank every Wednesday morning.",
+      "question": "Where does he give his time for free, and on which day?",
+      "found": false
+    },
+    {
+      "person_code": "C-923425",
+      "depth": 0.6,
+      "doc_seq": 41,
+      "fact": "Elin Brandt restores antique radios in a workshop behind the house.",
+      "question": "What old objects does he fix up as a hobby?",
+      "found": true
+    },
+    {
+      "person_code": "C-364740",
+      "depth": 0.6,
+      "doc_seq": 40,
+      "fact": "Nadia Aalto ran the 10k road race last spring without any training.",
+      "question": "Which endurance event did he compete in, unprepared?",
+      "found": true
+    },
+    {
+      "person_code": "C-364740",
+      "depth": 0.6,
+      "doc_seq": 41,
+      "fact": "Nadia Aalto keeps a terrier named Ziggy above the bakery.",
+      "question": "What critter shares his flat, and what is it called?",
+      "found": true
+    },
+    {
+      "person_code": "C-907590",
+      "depth": 0.6,
+      "doc_seq": 40,
+      "fact": "Sana Voss finished the forklift certification at Ridgeline Institute in 2019.",
+      "question": "What hands-on equipment credential did he earn, and where?",
+      "found": true
+    },
+    {
+      "person_code": "C-907590",
+      "depth": 0.6,
+      "doc_seq": 41,
+      "fact": "Sana Voss speaks Japanese fluently and uses it on client calls.",
+      "question": "Which foreign tongue is he comfortable working in with customers?",
+      "found": true
+    },
+    {
+      "person_code": "C-453938",
+      "depth": 0.6,
+      "doc_seq": 40,
+      "fact": "Cees Voss coached the Ashvale local eleven for 5 seasons before moving into tech.",
+      "question": "Which youth sports group did he lead, and for how long?",
+      "found": false
+    },
+    {
+      "person_code": "C-453938",
+      "depth": 0.6,
+      "doc_seq": 41,
+      "fact": "Cees Voss holds a electrician license from the county board, issued in 2019.",
+      "question": "What work permit does he carry, and who granted it?",
+      "found": true
+    },
+    {
+      "person_code": "C-878491",
+      "depth": 0.8,
+      "doc_seq": 20,
+      "fact": "Milo Brandt finished the forklift certification at Ridgeline Institute in 2019.",
+      "question": "What hands-on equipment credential did he earn, and where?",
+      "found": true
+    },
+    {
+      "person_code": "C-878491",
+      "depth": 0.8,
+      "doc_seq": 21,
+      "fact": "Milo Brandt speaks Japanese fluently and uses it on client calls.",
+      "question": "Which foreign tongue is he comfortable working in with customers?",
+      "found": true
+    },
+    {
+      "person_code": "C-753904",
+      "depth": 0.8,
+      "doc_seq": 20,
+      "fact": "Otto Oerton coached the Ashvale local eleven for 5 seasons before moving into tech.",
+      "question": "Which youth sports group did he lead, and for how long?",
+      "found": false
+    },
+    {
+      "person_code": "C-753904",
+      "depth": 0.8,
+      "doc_seq": 21,
+      "fact": "Otto Oerton holds a electrician license from the county board, issued in 2019.",
+      "question": "What work permit does he carry, and who granted it?",
+      "found": true
+    },
+    {
+      "person_code": "C-310234",
+      "depth": 0.8,
+      "doc_seq": 20,
+      "fact": "Noor Keller volunteers at the Eastvale food bank every Wednesday morning.",
+      "question": "Where does he give his time for free, and on which day?",
+      "found": false
+    },
+    {
+      "person_code": "C-310234",
+      "depth": 0.8,
+      "doc_seq": 21,
+      "fact": "Noor Keller restores antique radios in a workshop behind the house.",
+      "question": "What old objects does he fix up as a hobby?",
+      "found": true
+    },
+    {
+      "person_code": "C-522473",
+      "depth": 0.8,
+      "doc_seq": 20,
+      "fact": "Tomas Ek ran the 10k road race last spring without any training.",
+      "question": "Which endurance event did he compete in, unprepared?",
+      "found": true
+    },
+    {
+      "person_code": "C-522473",
+      "depth": 0.8,
+      "doc_seq": 21,
+      "fact": "Tomas Ek keeps a terrier named Ziggy above the bakery.",
+      "question": "What critter shares his flat, and what is it called?",
+      "found": true
+    },
+    {
+      "person_code": "C-248889",
+      "depth": 0.8,
+      "doc_seq": 20,
+      "fact": "Anja Malik finished the forklift certification at Ridgeline Institute in 2019.",
+      "question": "What hands-on equipment credential did he earn, and where?",
+      "found": true
+    },
+    {
+      "person_code": "C-248889",
+      "depth": 0.8,
+      "doc_seq": 21,
+      "fact": "Anja Malik speaks Japanese fluently and uses it on client calls.",
+      "question": "Which foreign tongue is he comfortable working in with customers?",
+      "found": true
+    },
+    {
+      "person_code": "C-193630",
+      "depth": 0.8,
+      "doc_seq": 20,
+      "fact": "Bram Voss coached the Ashvale local eleven for 5 seasons before moving into tech.",
+      "question": "Which youth sports group did he lead, and for how long?",
+      "found": false
+    },
+    {
+      "person_code": "C-193630",
+      "depth": 0.8,
+      "doc_seq": 21,
+      "fact": "Bram Voss holds a electrician license from the county board, issued in 2019.",
+      "question": "What work permit does he carry, and who granted it?",
+      "found": true
+    },
+    {
+      "person_code": "C-411199",
+      "depth": 0.8,
+      "doc_seq": 20,
+      "fact": "Elin Brandt volunteers at the Eastvale food bank every Wednesday morning.",
+      "question": "Where does he give his time for free, and on which day?",
+      "found": false
+    },
+    {
+      "person_code": "C-411199",
+      "depth": 0.8,
+      "doc_seq": 21,
+      "fact": "Elin Brandt restores antique radios in a workshop behind the house.",
+      "question": "What old objects does he fix up as a hobby?",
+      "found": true
+    },
+    {
+      "person_code": "C-311070",
+      "depth": 0.8,
+      "doc_seq": 20,
+      "fact": "Nadia Aalto ran the 10k road race last spring without any training.",
+      "question": "Which endurance event did he compete in, unprepared?",
+      "found": true
+    },
+    {
+      "person_code": "C-311070",
+      "depth": 0.8,
+      "doc_seq": 21,
+      "fact": "Nadia Aalto keeps a terrier named Ziggy above the bakery.",
+      "question": "What critter shares his flat, and what is it called?",
+      "found": true
+    },
+    {
+      "person_code": "C-526023",
+      "depth": 0.8,
+      "doc_seq": 20,
+      "fact": "Sana Voss finished the forklift certification at Ridgeline Institute in 2019.",
+      "question": "What hands-on equipment credential did he earn, and where?",
+      "found": true
+    },
+    {
+      "person_code": "C-526023",
+      "depth": 0.8,
+      "doc_seq": 21,
+      "fact": "Sana Voss speaks Japanese fluently and uses it on client calls.",
+      "question": "Which foreign tongue is he comfortable working in with customers?",
+      "found": true
+    },
+    {
+      "person_code": "C-769322",
+      "depth": 0.8,
+      "doc_seq": 20,
+      "fact": "Cees Voss coached the Ashvale local eleven for 5 seasons before moving into tech.",
+      "question": "Which youth sports group did he lead, and for how long?",
+      "found": false
+    },
+    {
+      "person_code": "C-769322",
+      "depth": 0.8,
+      "doc_seq": 21,
+      "fact": "Cees Voss holds a electrician license from the county board, issued in 2019.",
+      "question": "What work permit does he carry, and who granted it?",
+      "found": true
+    },
+    {
+      "person_code": "C-824425",
+      "depth": 1.0,
+      "doc_seq": 0,
+      "fact": "Milo Brandt finished the forklift certification at Ridgeline Institute in 2019.",
+      "question": "What hands-on equipment credential did he earn, and where?",
+      "found": true
+    },
+    {
+      "person_code": "C-824425",
+      "depth": 1.0,
+      "doc_seq": 1,
+      "fact": "Milo Brandt speaks Japanese fluently and uses it on client calls.",
+      "question": "Which foreign tongue is he comfortable working in with customers?",
+      "found": true
+    },
+    {
+      "person_code": "C-340055",
+      "depth": 1.0,
+      "doc_seq": 0,
+      "fact": "Otto Oerton coached the Ashvale local eleven for 5 seasons before moving into tech.",
+      "question": "Which youth sports group did he lead, and for how long?",
+      "found": false
+    },
+    {
+      "person_code": "C-340055",
+      "depth": 1.0,
+      "doc_seq": 1,
+      "fact": "Otto Oerton holds a electrician license from the county board, issued in 2019.",
+      "question": "What work permit does he carry, and who granted it?",
+      "found": true
+    },
+    {
+      "person_code": "C-167913",
+      "depth": 1.0,
+      "doc_seq": 0,
+      "fact": "Noor Keller volunteers at the Eastvale food bank every Wednesday morning.",
+      "question": "Where does he give his time for free, and on which day?",
+      "found": false
+    },
+    {
+      "person_code": "C-167913",
+      "depth": 1.0,
+      "doc_seq": 1,
+      "fact": "Noor Keller restores antique radios in a workshop behind the house.",
+      "question": "What old objects does he fix up as a hobby?",
+      "found": true
+    },
+    {
+      "person_code": "C-599050",
+      "depth": 1.0,
+      "doc_seq": 0,
+      "fact": "Tomas Ek ran the 10k road race last spring without any training.",
+      "question": "Which endurance event did he compete in, unprepared?",
+      "found": true
+    },
+    {
+      "person_code": "C-599050",
+      "depth": 1.0,
+      "doc_seq": 1,
+      "fact": "Tomas Ek keeps a terrier named Ziggy above the bakery.",
+      "question": "What critter shares his flat, and what is it called?",
+      "found": true
+    },
+    {
+      "person_code": "C-147233",
+      "depth": 1.0,
+      "doc_seq": 0,
+      "fact": "Anja Malik finished the forklift certification at Ridgeline Institute in 2019.",
+      "question": "What hands-on equipment credential did he earn, and where?",
+      "found": true
+    },
+    {
+      "person_code": "C-147233",
+      "depth": 1.0,
+      "doc_seq": 1,
+      "fact": "Anja Malik speaks Japanese fluently and uses it on client calls.",
+      "question": "Which foreign tongue is he comfortable working in with customers?",
+      "found": true
+    },
+    {
+      "person_code": "C-430125",
+      "depth": 1.0,
+      "doc_seq": 0,
+      "fact": "Bram Voss coached the Ashvale local eleven for 5 seasons before moving into tech.",
+      "question": "Which youth sports group did he lead, and for how long?",
+      "found": false
+    },
+    {
+      "person_code": "C-430125",
+      "depth": 1.0,
+      "doc_seq": 1,
+      "fact": "Bram Voss holds a electrician license from the county board, issued in 2019.",
+      "question": "What work permit does he carry, and who granted it?",
+      "found": true
+    },
+    {
+      "person_code": "C-737954",
+      "depth": 1.0,
+      "doc_seq": 0,
+      "fact": "Elin Brandt volunteers at the Eastvale food bank every Wednesday morning.",
+      "question": "Where does he give his time for free, and on which day?",
+      "found": false
+    },
+    {
+      "person_code": "C-737954",
+      "depth": 1.0,
+      "doc_seq": 1,
+      "fact": "Elin Brandt restores antique radios in a workshop behind the house.",
+      "question": "What old objects does he fix up as a hobby?",
+      "found": true
+    },
+    {
+      "person_code": "C-061401",
+      "depth": 1.0,
+      "doc_seq": 0,
+      "fact": "Nadia Aalto ran the 10k road race last spring without any training.",
+      "question": "Which endurance event did he compete in, unprepared?",
+      "found": true
+    },
+    {
+      "person_code": "C-061401",
+      "depth": 1.0,
+      "doc_seq": 1,
+      "fact": "Nadia Aalto keeps a terrier named Ziggy above the bakery.",
+      "question": "What critter shares his flat, and what is it called?",
+      "found": true
+    },
+    {
+      "person_code": "C-022489",
+      "depth": 1.0,
+      "doc_seq": 0,
+      "fact": "Sana Voss finished the forklift certification at Ridgeline Institute in 2019.",
+      "question": "What hands-on equipment credential did he earn, and where?",
+      "found": true
+    },
+    {
+      "person_code": "C-022489",
+      "depth": 1.0,
+      "doc_seq": 1,
+      "fact": "Sana Voss speaks Japanese fluently and uses it on client calls.",
+      "question": "Which foreign tongue is he comfortable working in with customers?",
+      "found": true
+    },
+    {
+      "person_code": "C-596911",
+      "depth": 1.0,
+      "doc_seq": 0,
+      "fact": "Cees Voss coached the Ashvale local eleven for 5 seasons before moving into tech.",
+      "question": "Which youth sports group did he lead, and for how long?",
+      "found": false
+    },
+    {
+      "person_code": "C-596911",
+      "depth": 1.0,
+      "doc_seq": 1,
+      "fact": "Cees Voss holds a electrician license from the county board, issued in 2019.",
+      "question": "What work permit does he carry, and who granted it?",
+      "found": true
+    },
+    {
+      "person_code": "C-302302",
+      "depth": 0.0,
+      "doc_seq": 99,
+      "fact": "Milo Brandt finished the forklift certification at Ridgeline Institute in 2019.",
+      "question": "What hands-on equipment credential did he earn, and where?",
+      "found": true
+    },
+    {
+      "person_code": "C-302302",
+      "depth": 0.0,
+      "doc_seq": 0,
+      "fact": "Milo Brandt speaks Japanese fluently and uses it on client calls.",
+      "question": "Which foreign tongue is he comfortable working in with customers?",
+      "found": true
+    },
+    {
+      "person_code": "C-302302",
+      "depth": 0.0,
+      "doc_seq": 1,
+      "fact": "Milo Brandt coached the Ashvale local eleven for 5 seasons before moving into tech.",
+      "question": "Which youth sports group did he lead, and for how long?",
+      "found": true
+    },
+    {
+      "person_code": "C-970414",
+      "depth": 0.0,
+      "doc_seq": 99,
+      "fact": "Otto Oerton holds a electrician license from the county board, issued in 2019.",
+      "question": "What work permit does he carry, and who granted it?",
+      "found": true
+    },
+    {
+      "person_code": "C-970414",
+      "depth": 0.0,
+      "doc_seq": 0,
+      "fact": "Otto Oerton volunteers at the Eastvale food bank every Wednesday morning.",
+      "question": "Where does he give his time for free, and on which day?",
+      "found": false
+    },
+    {
+      "person_code": "C-970414",
+      "depth": 0.0,
+      "doc_seq": 1,
+      "fact": "Otto Oerton restores antique radios in a workshop behind the house.",
+      "question": "What old objects does he fix up as a hobby?",
+      "found": true
+    },
+    {
+      "person_code": "C-693816",
+      "depth": 0.0,
+      "doc_seq": 99,
+      "fact": "Noor Keller ran the 10k road race last spring without any training.",
+      "question": "Which endurance event did he compete in, unprepared?",
+      "found": true
+    },
+    {
+      "person_code": "C-693816",
+      "depth": 0.0,
+      "doc_seq": 0,
+      "fact": "Noor Keller keeps a terrier named Ziggy above the bakery.",
+      "question": "What critter shares his flat, and what is it called?",
+      "found": true
+    },
+    {
+      "person_code": "C-693816",
+      "depth": 0.0,
+      "doc_seq": 1,
+      "fact": "Noor Keller finished the forklift certification at Ridgeline Institute in 2019.",
+      "question": "What hands-on equipment credential did he earn, and where?",
+      "found": true
+    },
+    {
+      "person_code": "C-174915",
+      "depth": 0.0,
+      "doc_seq": 99,
+      "fact": "Tomas Ek speaks Japanese fluently and uses it on client calls.",
+      "question": "Which foreign tongue is he comfortable working in with customers?",
+      "found": true
+    },
+    {
+      "person_code": "C-174915",
+      "depth": 0.0,
+      "doc_seq": 0,
+      "fact": "Tomas Ek coached the Ashvale local eleven for 5 seasons before moving into tech.",
+      "question": "Which youth sports group did he lead, and for how long?",
+      "found": false
+    },
+    {
+      "person_code": "C-174915",
+      "depth": 0.0,
+      "doc_seq": 1,
+      "fact": "Tomas Ek holds a electrician license from the county board, issued in 2019.",
+      "question": "What work permit does he carry, and who granted it?",
+      "found": true
+    },
+    {
+      "person_code": "C-347742",
+      "depth": 0.0,
+      "doc_seq": 99,
+      "fact": "Anja Malik volunteers at the Eastvale food bank every Wednesday morning.",
+      "question": "Where does he give his time for free, and on which day?",
+      "found": true
+    },
+    {
+      "person_code": "C-347742",
+      "depth": 0.0,
+      "doc_seq": 0,
+      "fact": "Anja Malik restores antique radios in a workshop behind the house.",
+      "question": "What old objects does he fix up as a hobby?",
+      "found": true
+    },
+    {
+      "person_code": "C-347742",
+      "depth": 0.0,
+      "doc_seq": 1,
+      "fact": "Anja Malik ran the 10k road race last spring without any training.",
+      "question": "Which endurance event did he compete in, unprepared?",
+      "found": true
+    },
+    {
+      "person_code": "C-188995",
+      "depth": 0.0,
+      "doc_seq": 99,
+      "fact": "Bram Voss keeps a terrier named Ziggy above the bakery.",
+      "question": "What critter shares his flat, and what is it called?",
+      "found": true
+    },
+    {
+      "person_code": "C-188995",
+      "depth": 0.0,
+      "doc_seq": 0,
+      "fact": "Bram Voss finished the forklift certification at Ridgeline Institute in 2019.",
+      "question": "What hands-on equipment credential did he earn, and where?",
+      "found": true
+    },
+    {
+      "person_code": "C-188995",
+      "depth": 0.0,
+      "doc_seq": 1,
+      "fact": "Bram Voss speaks Japanese fluently and uses it on client calls.",
+      "question": "Which foreign tongue is he comfortable working in with customers?",
+      "found": true
+    },
+    {
+      "person_code": "C-068512",
+      "depth": 0.0,
+      "doc_seq": 99,
+      "fact": "Elin Brandt coached the Ashvale local eleven for 5 seasons before moving into tech.",
+      "question": "Which youth sports group did he lead, and for how long?",
+      "found": true
+    },
+    {
+      "person_code": "C-068512",
+      "depth": 0.0,
+      "doc_seq": 0,
+      "fact": "Elin Brandt holds a electrician license from the county board, issued in 2019.",
+      "question": "What work permit does he carry, and who granted it?",
+      "found": true
+    },
+    {
+      "person_code": "C-068512",
+      "depth": 0.0,
+      "doc_seq": 1,
+      "fact": "Elin Brandt volunteers at the Eastvale food bank every Wednesday morning.",
+      "question": "Where does he give his time for free, and on which day?",
+      "found": true
+    },
+    {
+      "person_code": "C-194720",
+      "depth": 0.0,
+      "doc_seq": 99,
+      "fact": "Nadia Aalto restores antique radios in a workshop behind the house.",
+      "question": "What old objects does he fix up as a hobby?",
+      "found": true
+    },
+    {
+      "person_code": "C-194720",
+      "depth": 0.0,
+      "doc_seq": 0,
+      "fact": "Nadia Aalto ran the 10k road race last spring without any training.",
+      "question": "Which endurance event did he compete in, unprepared?",
+      "found": true
+    },
+    {
+      "person_code": "C-194720",
+      "depth": 0.0,
+      "doc_seq": 1,
+      "fact": "Nadia Aalto keeps a terrier named Ziggy above the bakery.",
+      "question": "What critter shares his flat, and what is it called?",
+      "found": true
+    },
+    {
+      "person_code": "C-007821",
+      "depth": 0.0,
+      "doc_seq": 99,
+      "fact": "Sana Voss finished the forklift certification at Ridgeline Institute in 2019.",
+      "question": "What hands-on equipment credential did he earn, and where?",
+      "found": true
+    },
+    {
+      "person_code": "C-007821",
+      "depth": 0.0,
+      "doc_seq": 0,
+      "fact": "Sana Voss speaks Japanese fluently and uses it on client calls.",
+      "question": "Which foreign tongue is he comfortable working in with customers?",
+      "found": true
+    },
+    {
+      "person_code": "C-007821",
+      "depth": 0.0,
+      "doc_seq": 1,
+      "fact": "Sana Voss coached the Ashvale local eleven for 5 seasons before moving into tech.",
+      "question": "Which youth sports group did he lead, and for how long?",
+      "found": true
+    },
+    {
+      "person_code": "C-188279",
+      "depth": 0.0,
+      "doc_seq": 99,
+      "fact": "Cees Voss holds a electrician license from the county board, issued in 2019.",
+      "question": "What work permit does he carry, and who granted it?",
+      "found": true
+    },
+    {
+      "person_code": "C-188279",
+      "depth": 0.0,
+      "doc_seq": 0,
+      "fact": "Cees Voss volunteers at the Eastvale food bank every Wednesday morning.",
+      "question": "Where does he give his time for free, and on which day?",
+      "found": false
+    },
+    {
+      "person_code": "C-188279",
+      "depth": 0.0,
+      "doc_seq": 1,
+      "fact": "Cees Voss restores antique radios in a workshop behind the house.",
+      "question": "What old objects does he fix up as a hobby?",
+      "found": true
+    },
+    {
+      "person_code": "C-599858",
+      "depth": 0.2,
+      "doc_seq": 79,
+      "fact": "Milo Brandt finished the forklift certification at Ridgeline Institute in 2019.",
+      "question": "What hands-on equipment credential did he earn, and where?",
+      "found": true
+    },
+    {
+      "person_code": "C-599858",
+      "depth": 0.2,
+      "doc_seq": 80,
+      "fact": "Milo Brandt speaks Japanese fluently and uses it on client calls.",
+      "question": "Which foreign tongue is he comfortable working in with customers?",
+      "found": true
+    },
+    {
+      "person_code": "C-599858",
+      "depth": 0.2,
+      "doc_seq": 81,
+      "fact": "Milo Brandt coached the Ashvale local eleven for 5 seasons before moving into tech.",
+      "question": "Which youth sports group did he lead, and for how long?",
+      "found": true
+    },
+    {
+      "person_code": "C-036502",
+      "depth": 0.2,
+      "doc_seq": 79,
+      "fact": "Otto Oerton holds a electrician license from the county board, issued in 2019.",
+      "question": "What work permit does he carry, and who granted it?",
+      "found": true
+    },
+    {
+      "person_code": "C-036502",
+      "depth": 0.2,
+      "doc_seq": 80,
+      "fact": "Otto Oerton volunteers at the Eastvale food bank every Wednesday morning.",
+      "question": "Where does he give his time for free, and on which day?",
+      "found": false
+    },
+    {
+      "person_code": "C-036502",
+      "depth": 0.2,
+      "doc_seq": 81,
+      "fact": "Otto Oerton restores antique radios in a workshop behind the house.",
+      "question": "What old objects does he fix up as a hobby?",
+      "found": true
+    },
+    {
+      "person_code": "C-258803",
+      "depth": 0.2,
+      "doc_seq": 79,
+      "fact": "Noor Keller ran the 10k road race last spring without any training.",
+      "question": "Which endurance event did he compete in, unprepared?",
+      "found": true
+    },
+    {
+      "person_code": "C-258803",
+      "depth": 0.2,
+      "doc_seq": 80,
+      "fact": "Noor Keller keeps a terrier named Ziggy above the bakery.",
+      "question": "What critter shares his flat, and what is it called?",
+      "found": true
+    },
+    {
+      "person_code": "C-258803",
+      "depth": 0.2,
+      "doc_seq": 81,
+      "fact": "Noor Keller finished the forklift certification at Ridgeline Institute in 2019.",
+      "question": "What hands-on equipment credential did he earn, and where?",
+      "found": true
+    },
+    {
+      "person_code": "C-448716",
+      "depth": 0.2,
+      "doc_seq": 79,
+      "fact": "Tomas Ek speaks Japanese fluently and uses it on client calls.",
+      "question": "Which foreign tongue is he comfortable working in with customers?",
+      "found": true
+    },
+    {
+      "person_code": "C-448716",
+      "depth": 0.2,
+      "doc_seq": 80,
+      "fact": "Tomas Ek coached the Ashvale local eleven for 5 seasons before moving into tech.",
+      "question": "Which youth sports group did he lead, and for how long?",
+      "found": false
+    },
+    {
+      "person_code": "C-448716",
+      "depth": 0.2,
+      "doc_seq": 81,
+      "fact": "Tomas Ek holds a electrician license from the county board, issued in 2019.",
+      "question": "What work permit does he carry, and who granted it?",
+      "found": true
+    },
+    {
+      "person_code": "C-960676",
+      "depth": 0.2,
+      "doc_seq": 79,
+      "fact": "Anja Malik volunteers at the Eastvale food bank every Wednesday morning.",
+      "question": "Where does he give his time for free, and on which day?",
+      "found": true
+    },
+    {
+      "person_code": "C-960676",
+      "depth": 0.2,
+      "doc_seq": 80,
+      "fact": "Anja Malik restores antique radios in a workshop behind the house.",
+      "question": "What old objects does he fix up as a hobby?",
+      "found": true
+    },
+    {
+      "person_code": "C-960676",
+      "depth": 0.2,
+      "doc_seq": 81,
+      "fact": "Anja Malik ran the 10k road race last spring without any training.",
+      "question": "Which endurance event did he compete in, unprepared?",
+      "found": true
+    },
+    {
+      "person_code": "C-646243",
+      "depth": 0.2,
+      "doc_seq": 79,
+      "fact": "Bram Voss keeps a terrier named Ziggy above the bakery.",
+      "question": "What critter shares his flat, and what is it called?",
+      "found": true
+    },
+    {
+      "person_code": "C-646243",
+      "depth": 0.2,
+      "doc_seq": 80,
+      "fact": "Bram Voss finished the forklift certification at Ridgeline Institute in 2019.",
+      "question": "What hands-on equipment credential did he earn, and where?",
+      "found": true
+    },
+    {
+      "person_code": "C-646243",
+      "depth": 0.2,
+      "doc_seq": 81,
+      "fact": "Bram Voss speaks Japanese fluently and uses it on client calls.",
+      "question": "Which foreign tongue is he comfortable working in with customers?",
+      "found": true
+    },
+    {
+      "person_code": "C-528713",
+      "depth": 0.2,
+      "doc_seq": 79,
+      "fact": "Elin Brandt coached the Ashvale local eleven for 5 seasons before moving into tech.",
+      "question": "Which youth sports group did he lead, and for how long?",
+      "found": true
+    },
+    {
+      "person_code": "C-528713",
+      "depth": 0.2,
+      "doc_seq": 80,
+      "fact": "Elin Brandt holds a electrician license from the county board, issued in 2019.",
+      "question": "What work permit does he carry, and who granted it?",
+      "found": true
+    },
+    {
+      "person_code": "C-528713",
+      "depth": 0.2,
+      "doc_seq": 81,
+      "fact": "Elin Brandt volunteers at the Eastvale food bank every Wednesday morning.",
+      "question": "Where does he give his time for free, and on which day?",
+      "found": true
+    },
+    {
+      "person_code": "C-433294",
+      "depth": 0.2,
+      "doc_seq": 79,
+      "fact": "Nadia Aalto restores antique radios in a workshop behind the house.",
+      "question": "What old objects does he fix up as a hobby?",
+      "found": true
+    },
+    {
+      "person_code": "C-433294",
+      "depth": 0.2,
+      "doc_seq": 80,
+      "fact": "Nadia Aalto ran the 10k road race last spring without any training.",
+      "question": "Which endurance event did he compete in, unprepared?",
+      "found": true
+    },
+    {
+      "person_code": "C-433294",
+      "depth": 0.2,
+      "doc_seq": 81,
+      "fact": "Nadia Aalto keeps a terrier named Ziggy above the bakery.",
+      "question": "What critter shares his flat, and what is it called?",
+      "found": true
+    },
+    {
+      "person_code": "C-500351",
+      "depth": 0.2,
+      "doc_seq": 79,
+      "fact": "Sana Voss finished the forklift certification at Ridgeline Institute in 2019.",
+      "question": "What hands-on equipment credential did he earn, and where?",
+      "found": true
+    },
+    {
+      "person_code": "C-500351",
+      "depth": 0.2,
+      "doc_seq": 80,
+      "fact": "Sana Voss speaks Japanese fluently and uses it on client calls.",
+      "question": "Which foreign tongue is he comfortable working in with customers?",
+      "found": true
+    },
+    {
+      "person_code": "C-500351",
+      "depth": 0.2,
+      "doc_seq": 81,
+      "fact": "Sana Voss coached the Ashvale local eleven for 5 seasons before moving into tech.",
+      "question": "Which youth sports group did he lead, and for how long?",
+      "found": true
+    },
+    {
+      "person_code": "C-663090",
+      "depth": 0.2,
+      "doc_seq": 79,
+      "fact": "Cees Voss holds a electrician license from the county board, issued in 2019.",
+      "question": "What work permit does he carry, and who granted it?",
+      "found": true
+    },
+    {
+      "person_code": "C-663090",
+      "depth": 0.2,
+      "doc_seq": 80,
+      "fact": "Cees Voss volunteers at the Eastvale food bank every Wednesday morning.",
+      "question": "Where does he give his time for free, and on which day?",
+      "found": false
+    },
+    {
+      "person_code": "C-663090",
+      "depth": 0.2,
+      "doc_seq": 81,
+      "fact": "Cees Voss restores antique radios in a workshop behind the house.",
+      "question": "What old objects does he fix up as a hobby?",
+      "found": true
+    },
+    {
+      "person_code": "C-842449",
+      "depth": 0.4,
+      "doc_seq": 59,
+      "fact": "Milo Brandt finished the forklift certification at Ridgeline Institute in 2019.",
+      "question": "What hands-on equipment credential did he earn, and where?",
+      "found": true
+    },
+    {
+      "person_code": "C-842449",
+      "depth": 0.4,
+      "doc_seq": 60,
+      "fact": "Milo Brandt speaks Japanese fluently and uses it on client calls.",
+      "question": "Which foreign tongue is he comfortable working in with customers?",
+      "found": true
+    },
+    {
+      "person_code": "C-842449",
+      "depth": 0.4,
+      "doc_seq": 61,
+      "fact": "Milo Brandt coached the Ashvale local eleven for 5 seasons before moving into tech.",
+      "question": "Which youth sports group did he lead, and for how long?",
+      "found": true
+    },
+    {
+      "person_code": "C-025008",
+      "depth": 0.4,
+      "doc_seq": 59,
+      "fact": "Otto Oerton holds a electrician license from the county board, issued in 2019.",
+      "question": "What work permit does he carry, and who granted it?",
+      "found": true
+    },
+    {
+      "person_code": "C-025008",
+      "depth": 0.4,
+      "doc_seq": 60,
+      "fact": "Otto Oerton volunteers at the Eastvale food bank every Wednesday morning.",
+      "question": "Where does he give his time for free, and on which day?",
+      "found": false
+    },
+    {
+      "person_code": "C-025008",
+      "depth": 0.4,
+      "doc_seq": 61,
+      "fact": "Otto Oerton restores antique radios in a workshop behind the house.",
+      "question": "What old objects does he fix up as a hobby?",
+      "found": true
+    },
+    {
+      "person_code": "C-606545",
+      "depth": 0.4,
+      "doc_seq": 59,
+      "fact": "Noor Keller ran the 10k road race last spring without any training.",
+      "question": "Which endurance event did he compete in, unprepared?",
+      "found": true
+    },
+    {
+      "person_code": "C-606545",
+      "depth": 0.4,
+      "doc_seq": 60,
+      "fact": "Noor Keller keeps a terrier named Ziggy above the bakery.",
+      "question": "What critter shares his flat, and what is it called?",
+      "found": true
+    },
+    {
+      "person_code": "C-606545",
+      "depth": 0.4,
+      "doc_seq": 61,
+      "fact": "Noor Keller finished the forklift certification at Ridgeline Institute in 2019.",
+      "question": "What hands-on equipment credential did he earn, and where?",
+      "found": true
+    },
+    {
+      "person_code": "C-399301",
+      "depth": 0.4,
+      "doc_seq": 59,
+      "fact": "Tomas Ek speaks Japanese fluently and uses it on client calls.",
+      "question": "Which foreign tongue is he comfortable working in with customers?",
+      "found": true
+    },
+    {
+      "person_code": "C-399301",
+      "depth": 0.4,
+      "doc_seq": 60,
+      "fact": "Tomas Ek coached the Ashvale local eleven for 5 seasons before moving into tech.",
+      "question": "Which youth sports group did he lead, and for how long?",
+      "found": false
+    },
+    {
+      "person_code": "C-399301",
+      "depth": 0.4,
+      "doc_seq": 61,
+      "fact": "Tomas Ek holds a electrician license from the county board, issued in 2019.",
+      "question": "What work permit does he carry, and who granted it?",
+      "found": true
+    },
+    {
+      "person_code": "C-187772",
+      "depth": 0.4,
+      "doc_seq": 59,
+      "fact": "Anja Malik volunteers at the Eastvale food bank every Wednesday morning.",
+      "question": "Where does he give his time for free, and on which day?",
+      "found": true
+    },
+    {
+      "person_code": "C-187772",
+      "depth": 0.4,
+      "doc_seq": 60,
+      "fact": "Anja Malik restores antique radios in a workshop behind the house.",
+      "question": "What old objects does he fix up as a hobby?",
+      "found": true
+    },
+    {
+      "person_code": "C-187772",
+      "depth": 0.4,
+      "doc_seq": 61,
+      "fact": "Anja Malik ran the 10k road race last spring without any training.",
+      "question": "Which endurance event did he compete in, unprepared?",
+      "found": true
+    },
+    {
+      "person_code": "C-969306",
+      "depth": 0.4,
+      "doc_seq": 59,
+      "fact": "Bram Voss keeps a terrier named Ziggy above the bakery.",
+      "question": "What critter shares his flat, and what is it called?",
+      "found": true
+    },
+    {
+      "person_code": "C-969306",
+      "depth": 0.4,
+      "doc_seq": 60,
+      "fact": "Bram Voss finished the forklift certification at Ridgeline Institute in 2019.",
+      "question": "What hands-on equipment credential did he earn, and where?",
+      "found": true
+    },
+    {
+      "person_code": "C-969306",
+      "depth": 0.4,
+      "doc_seq": 61,
+      "fact": "Bram Voss speaks Japanese fluently and uses it on client calls.",
+      "question": "Which foreign tongue is he comfortable working in with customers?",
+      "found": true
+    },
+    {
+      "person_code": "C-744405",
+      "depth": 0.4,
+      "doc_seq": 59,
+      "fact": "Elin Brandt coached the Ashvale local eleven for 5 seasons before moving into tech.",
+      "question": "Which youth sports group did he lead, and for how long?",
+      "found": true
+    },
+    {
+      "person_code": "C-744405",
+      "depth": 0.4,
+      "doc_seq": 60,
+      "fact": "Elin Brandt holds a electrician license from the county board, issued in 2019.",
+      "question": "What work permit does he carry, and who granted it?",
+      "found": true
+    },
+    {
+      "person_code": "C-744405",
+      "depth": 0.4,
+      "doc_seq": 61,
+      "fact": "Elin Brandt volunteers at the Eastvale food bank every Wednesday morning.",
+      "question": "Where does he give his time for free, and on which day?",
+      "found": true
+    },
+    {
+      "person_code": "C-020279",
+      "depth": 0.4,
+      "doc_seq": 59,
+      "fact": "Nadia Aalto restores antique radios in a workshop behind the house.",
+      "question": "What old objects does he fix up as a hobby?",
+      "found": true
+    },
+    {
+      "person_code": "C-020279",
+      "depth": 0.4,
+      "doc_seq": 60,
+      "fact": "Nadia Aalto ran the 10k road race last spring without any training.",
+      "question": "Which endurance event did he compete in, unprepared?",
+      "found": true
+    },
+    {
+      "person_code": "C-020279",
+      "depth": 0.4,
+      "doc_seq": 61,
+      "fact": "Nadia Aalto keeps a terrier named Ziggy above the bakery.",
+      "question": "What critter shares his flat, and what is it called?",
+      "found": true
+    },
+    {
+      "person_code": "C-652366",
+      "depth": 0.4,
+      "doc_seq": 59,
+      "fact": "Sana Voss finished the forklift certification at Ridgeline Institute in 2019.",
+      "question": "What hands-on equipment credential did he earn, and where?",
+      "found": true
+    },
+    {
+      "person_code": "C-652366",
+      "depth": 0.4,
+      "doc_seq": 60,
+      "fact": "Sana Voss speaks Japanese fluently and uses it on client calls.",
+      "question": "Which foreign tongue is he comfortable working in with customers?",
+      "found": true
+    },
+    {
+      "person_code": "C-652366",
+      "depth": 0.4,
+      "doc_seq": 61,
+      "fact": "Sana Voss coached the Ashvale local eleven for 5 seasons before moving into tech.",
+      "question": "Which youth sports group did he lead, and for how long?",
+      "found": true
+    },
+    {
+      "person_code": "C-087692",
+      "depth": 0.4,
+      "doc_seq": 59,
+      "fact": "Cees Voss holds a electrician license from the county board, issued in 2019.",
+      "question": "What work permit does he carry, and who granted it?",
+      "found": true
+    },
+    {
+      "person_code": "C-087692",
+      "depth": 0.4,
+      "doc_seq": 60,
+      "fact": "Cees Voss volunteers at the Eastvale food bank every Wednesday morning.",
+      "question": "Where does he give his time for free, and on which day?",
+      "found": false
+    },
+    {
+      "person_code": "C-087692",
+      "depth": 0.4,
+      "doc_seq": 61,
+      "fact": "Cees Voss restores antique radios in a workshop behind the house.",
+      "question": "What old objects does he fix up as a hobby?",
+      "found": true
+    },
+    {
+      "person_code": "C-018951",
+      "depth": 0.6,
+      "doc_seq": 40,
+      "fact": "Milo Brandt finished the forklift certification at Ridgeline Institute in 2019.",
+      "question": "What hands-on equipment credential did he earn, and where?",
+      "found": true
+    },
+    {
+      "person_code": "C-018951",
+      "depth": 0.6,
+      "doc_seq": 41,
+      "fact": "Milo Brandt speaks Japanese fluently and uses it on client calls.",
+      "question": "Which foreign tongue is he comfortable working in with customers?",
+      "found": true
+    },
+    {
+      "person_code": "C-018951",
+      "depth": 0.6,
+      "doc_seq": 42,
+      "fact": "Milo Brandt coached the Ashvale local eleven for 5 seasons before moving into tech.",
+      "question": "Which youth sports group did he lead, and for how long?",
+      "found": true
+    },
+    {
+      "person_code": "C-984729",
+      "depth": 0.6,
+      "doc_seq": 40,
+      "fact": "Otto Oerton holds a electrician license from the county board, issued in 2019.",
+      "question": "What work permit does he carry, and who granted it?",
+      "found": true
+    },
+    {
+      "person_code": "C-984729",
+      "depth": 0.6,
+      "doc_seq": 41,
+      "fact": "Otto Oerton volunteers at the Eastvale food bank every Wednesday morning.",
+      "question": "Where does he give his time for free, and on which day?",
+      "found": true
+    },
+    {
+      "person_code": "C-984729",
+      "depth": 0.6,
+      "doc_seq": 42,
+      "fact": "Otto Oerton restores antique radios in a workshop behind the house.",
+      "question": "What old objects does he fix up as a hobby?",
+      "found": true
+    },
+    {
+      "person_code": "C-238614",
+      "depth": 0.6,
+      "doc_seq": 40,
+      "fact": "Noor Keller ran the 10k road race last spring without any training.",
+      "question": "Which endurance event did he compete in, unprepared?",
+      "found": true
+    },
+    {
+      "person_code": "C-238614",
+      "depth": 0.6,
+      "doc_seq": 41,
+      "fact": "Noor Keller keeps a terrier named Ziggy above the bakery.",
+      "question": "What critter shares his flat, and what is it called?",
+      "found": true
+    },
+    {
+      "person_code": "C-238614",
+      "depth": 0.6,
+      "doc_seq": 42,
+      "fact": "Noor Keller finished the forklift certification at Ridgeline Institute in 2019.",
+      "question": "What hands-on equipment credential did he earn, and where?",
+      "found": true
+    },
+    {
+      "person_code": "C-857574",
+      "depth": 0.6,
+      "doc_seq": 40,
+      "fact": "Tomas Ek speaks Japanese fluently and uses it on client calls.",
+      "question": "Which foreign tongue is he comfortable working in with customers?",
+      "found": true
+    },
+    {
+      "person_code": "C-857574",
+      "depth": 0.6,
+      "doc_seq": 41,
+      "fact": "Tomas Ek coached the Ashvale local eleven for 5 seasons before moving into tech.",
+      "question": "Which youth sports group did he lead, and for how long?",
+      "found": true
+    },
+    {
+      "person_code": "C-857574",
+      "depth": 0.6,
+      "doc_seq": 42,
+      "fact": "Tomas Ek holds a electrician license from the county board, issued in 2019.",
+      "question": "What work permit does he carry, and who granted it?",
+      "found": true
+    },
+    {
+      "person_code": "C-433150",
+      "depth": 0.6,
+      "doc_seq": 40,
+      "fact": "Anja Malik volunteers at the Eastvale food bank every Wednesday morning.",
+      "question": "Where does he give his time for free, and on which day?",
+      "found": false
+    },
+    {
+      "person_code": "C-433150",
+      "depth": 0.6,
+      "doc_seq": 41,
+      "fact": "Anja Malik restores antique radios in a workshop behind the house.",
+      "question": "What old objects does he fix up as a hobby?",
+      "found": true
+    },
+    {
+      "person_code": "C-433150",
+      "depth": 0.6,
+      "doc_seq": 42,
+      "fact": "Anja Malik ran the 10k road race last spring without any training.",
+      "question": "Which endurance event did he compete in, unprepared?",
+      "found": true
+    },
+    {
+      "person_code": "C-986068",
+      "depth": 0.6,
+      "doc_seq": 40,
+      "fact": "Bram Voss keeps a terrier named Ziggy above the bakery.",
+      "question": "What critter shares his flat, and what is it called?",
+      "found": true
+    },
+    {
+      "person_code": "C-986068",
+      "depth": 0.6,
+      "doc_seq": 41,
+      "fact": "Bram Voss finished the forklift certification at Ridgeline Institute in 2019.",
+      "question": "What hands-on equipment credential did he earn, and where?",
+      "found": true
+    },
+    {
+      "person_code": "C-986068",
+      "depth": 0.6,
+      "doc_seq": 42,
+      "fact": "Bram Voss speaks Japanese fluently and uses it on client calls.",
+      "question": "Which foreign tongue is he comfortable working in with customers?",
+      "found": true
+    },
+    {
+      "person_code": "C-854864",
+      "depth": 0.6,
+      "doc_seq": 40,
+      "fact": "Elin Brandt coached the Ashvale local eleven for 5 seasons before moving into tech.",
+      "question": "Which youth sports group did he lead, and for how long?",
+      "found": true
+    },
+    {
+      "person_code": "C-854864",
+      "depth": 0.6,
+      "doc_seq": 41,
+      "fact": "Elin Brandt holds a electrician license from the county board, issued in 2019.",
+      "question": "What work permit does he carry, and who granted it?",
+      "found": true
+    },
+    {
+      "person_code": "C-854864",
+      "depth": 0.6,
+      "doc_seq": 42,
+      "fact": "Elin Brandt volunteers at the Eastvale food bank every Wednesday morning.",
+      "question": "Where does he give his time for free, and on which day?",
+      "found": true
+    },
+    {
+      "person_code": "C-267385",
+      "depth": 0.6,
+      "doc_seq": 40,
+      "fact": "Nadia Aalto restores antique radios in a workshop behind the house.",
+      "question": "What old objects does he fix up as a hobby?",
+      "found": true
+    },
+    {
+      "person_code": "C-267385",
+      "depth": 0.6,
+      "doc_seq": 41,
+      "fact": "Nadia Aalto ran the 10k road race last spring without any training.",
+      "question": "Which endurance event did he compete in, unprepared?",
+      "found": true
+    },
+    {
+      "person_code": "C-267385",
+      "depth": 0.6,
+      "doc_seq": 42,
+      "fact": "Nadia Aalto keeps a terrier named Ziggy above the bakery.",
+      "question": "What critter shares his flat, and what is it called?",
+      "found": true
+    },
+    {
+      "person_code": "C-757721",
+      "depth": 0.6,
+      "doc_seq": 40,
+      "fact": "Sana Voss finished the forklift certification at Ridgeline Institute in 2019.",
+      "question": "What hands-on equipment credential did he earn, and where?",
+      "found": true
+    },
+    {
+      "person_code": "C-757721",
+      "depth": 0.6,
+      "doc_seq": 41,
+      "fact": "Sana Voss speaks Japanese fluently and uses it on client calls.",
+      "question": "Which foreign tongue is he comfortable working in with customers?",
+      "found": true
+    },
+    {
+      "person_code": "C-757721",
+      "depth": 0.6,
+      "doc_seq": 42,
+      "fact": "Sana Voss coached the Ashvale local eleven for 5 seasons before moving into tech.",
+      "question": "Which youth sports group did he lead, and for how long?",
+      "found": true
+    },
+    {
+      "person_code": "C-958506",
+      "depth": 0.6,
+      "doc_seq": 40,
+      "fact": "Cees Voss holds a electrician license from the county board, issued in 2019.",
+      "question": "What work permit does he carry, and who granted it?",
+      "found": true
+    },
+    {
+      "person_code": "C-958506",
+      "depth": 0.6,
+      "doc_seq": 41,
+      "fact": "Cees Voss volunteers at the Eastvale food bank every Wednesday morning.",
+      "question": "Where does he give his time for free, and on which day?",
+      "found": true
+    },
+    {
+      "person_code": "C-958506",
+      "depth": 0.6,
+      "doc_seq": 42,
+      "fact": "Cees Voss restores antique radios in a workshop behind the house.",
+      "question": "What old objects does he fix up as a hobby?",
+      "found": true
+    },
+    {
+      "person_code": "C-218011",
+      "depth": 0.8,
+      "doc_seq": 20,
+      "fact": "Milo Brandt finished the forklift certification at Ridgeline Institute in 2019.",
+      "question": "What hands-on equipment credential did he earn, and where?",
+      "found": true
+    },
+    {
+      "person_code": "C-218011",
+      "depth": 0.8,
+      "doc_seq": 21,
+      "fact": "Milo Brandt speaks Japanese fluently and uses it on client calls.",
+      "question": "Which foreign tongue is he comfortable working in with customers?",
+      "found": true
+    },
+    {
+      "person_code": "C-218011",
+      "depth": 0.8,
+      "doc_seq": 22,
+      "fact": "Milo Brandt coached the Ashvale local eleven for 5 seasons before moving into tech.",
+      "question": "Which youth sports group did he lead, and for how long?",
+      "found": true
+    },
+    {
+      "person_code": "C-029332",
+      "depth": 0.8,
+      "doc_seq": 20,
+      "fact": "Otto Oerton holds a electrician license from the county board, issued in 2019.",
+      "question": "What work permit does he carry, and who granted it?",
+      "found": true
+    },
+    {
+      "person_code": "C-029332",
+      "depth": 0.8,
+      "doc_seq": 21,
+      "fact": "Otto Oerton volunteers at the Eastvale food bank every Wednesday morning.",
+      "question": "Where does he give his time for free, and on which day?",
+      "found": true
+    },
+    {
+      "person_code": "C-029332",
+      "depth": 0.8,
+      "doc_seq": 22,
+      "fact": "Otto Oerton restores antique radios in a workshop behind the house.",
+      "question": "What old objects does he fix up as a hobby?",
+      "found": true
+    },
+    {
+      "person_code": "C-923164",
+      "depth": 0.8,
+      "doc_seq": 20,
+      "fact": "Noor Keller ran the 10k road race last spring without any training.",
+      "question": "Which endurance event did he compete in, unprepared?",
+      "found": true
+    },
+    {
+      "person_code": "C-923164",
+      "depth": 0.8,
+      "doc_seq": 21,
+      "fact": "Noor Keller keeps a terrier named Ziggy above the bakery.",
+      "question": "What critter shares his flat, and what is it called?",
+      "found": true
+    },
+    {
+      "person_code": "C-923164",
+      "depth": 0.8,
+      "doc_seq": 22,
+      "fact": "Noor Keller finished the forklift certification at Ridgeline Institute in 2019.",
+      "question": "What hands-on equipment credential did he earn, and where?",
+      "found": true
+    },
+    {
+      "person_code": "C-506842",
+      "depth": 0.8,
+      "doc_seq": 20,
+      "fact": "Tomas Ek speaks Japanese fluently and uses it on client calls.",
+      "question": "Which foreign tongue is he comfortable working in with customers?",
+      "found": true
+    },
+    {
+      "person_code": "C-506842",
+      "depth": 0.8,
+      "doc_seq": 21,
+      "fact": "Tomas Ek coached the Ashvale local eleven for 5 seasons before moving into tech.",
+      "question": "Which youth sports group did he lead, and for how long?",
+      "found": true
+    },
+    {
+      "person_code": "C-506842",
+      "depth": 0.8,
+      "doc_seq": 22,
+      "fact": "Tomas Ek holds a electrician license from the county board, issued in 2019.",
+      "question": "What work permit does he carry, and who granted it?",
+      "found": true
+    },
+    {
+      "person_code": "C-779980",
+      "depth": 0.8,
+      "doc_seq": 20,
+      "fact": "Anja Malik volunteers at the Eastvale food bank every Wednesday morning.",
+      "question": "Where does he give his time for free, and on which day?",
+      "found": false
+    },
+    {
+      "person_code": "C-779980",
+      "depth": 0.8,
+      "doc_seq": 21,
+      "fact": "Anja Malik restores antique radios in a workshop behind the house.",
+      "question": "What old objects does he fix up as a hobby?",
+      "found": true
+    },
+    {
+      "person_code": "C-779980",
+      "depth": 0.8,
+      "doc_seq": 22,
+      "fact": "Anja Malik ran the 10k road race last spring without any training.",
+      "question": "Which endurance event did he compete in, unprepared?",
+      "found": true
+    },
+    {
+      "person_code": "C-507957",
+      "depth": 0.8,
+      "doc_seq": 20,
+      "fact": "Bram Voss keeps a terrier named Ziggy above the bakery.",
+      "question": "What critter shares his flat, and what is it called?",
+      "found": true
+    },
+    {
+      "person_code": "C-507957",
+      "depth": 0.8,
+      "doc_seq": 21,
+      "fact": "Bram Voss finished the forklift certification at Ridgeline Institute in 2019.",
+      "question": "What hands-on equipment credential did he earn, and where?",
+      "found": true
+    },
+    {
+      "person_code": "C-507957",
+      "depth": 0.8,
+      "doc_seq": 22,
+      "fact": "Bram Voss speaks Japanese fluently and uses it on client calls.",
+      "question": "Which foreign tongue is he comfortable working in with customers?",
+      "found": true
+    },
+    {
+      "person_code": "C-382239",
+      "depth": 0.8,
+      "doc_seq": 20,
+      "fact": "Elin Brandt coached the Ashvale local eleven for 5 seasons before moving into tech.",
+      "question": "Which youth sports group did he lead, and for how long?",
+      "found": true
+    },
+    {
+      "person_code": "C-382239",
+      "depth": 0.8,
+      "doc_seq": 21,
+      "fact": "Elin Brandt holds a electrician license from the county board, issued in 2019.",
+      "question": "What work permit does he carry, and who granted it?",
+      "found": true
+    },
+    {
+      "person_code": "C-382239",
+      "depth": 0.8,
+      "doc_seq": 22,
+      "fact": "Elin Brandt volunteers at the Eastvale food bank every Wednesday morning.",
+      "question": "Where does he give his time for free, and on which day?",
+      "found": true
+    },
+    {
+      "person_code": "C-466147",
+      "depth": 0.8,
+      "doc_seq": 20,
+      "fact": "Nadia Aalto restores antique radios in a workshop behind the house.",
+      "question": "What old objects does he fix up as a hobby?",
+      "found": true
+    },
+    {
+      "person_code": "C-466147",
+      "depth": 0.8,
+      "doc_seq": 21,
+      "fact": "Nadia Aalto ran the 10k road race last spring without any training.",
+      "question": "Which endurance event did he compete in, unprepared?",
+      "found": true
+    },
+    {
+      "person_code": "C-466147",
+      "depth": 0.8,
+      "doc_seq": 22,
+      "fact": "Nadia Aalto keeps a terrier named Ziggy above the bakery.",
+      "question": "What critter shares his flat, and what is it called?",
+      "found": true
+    },
+    {
+      "person_code": "C-830642",
+      "depth": 0.8,
+      "doc_seq": 20,
+      "fact": "Sana Voss finished the forklift certification at Ridgeline Institute in 2019.",
+      "question": "What hands-on equipment credential did he earn, and where?",
+      "found": true
+    },
+    {
+      "person_code": "C-830642",
+      "depth": 0.8,
+      "doc_seq": 21,
+      "fact": "Sana Voss speaks Japanese fluently and uses it on client calls.",
+      "question": "Which foreign tongue is he comfortable working in with customers?",
+      "found": true
+    },
+    {
+      "person_code": "C-830642",
+      "depth": 0.8,
+      "doc_seq": 22,
+      "fact": "Sana Voss coached the Ashvale local eleven for 5 seasons before moving into tech.",
+      "question": "Which youth sports group did he lead, and for how long?",
+      "found": true
+    },
+    {
+      "person_code": "C-301534",
+      "depth": 0.8,
+      "doc_seq": 20,
+      "fact": "Cees Voss holds a electrician license from the county board, issued in 2019.",
+      "question": "What work permit does he carry, and who granted it?",
+      "found": true
+    },
+    {
+      "person_code": "C-301534",
+      "depth": 0.8,
+      "doc_seq": 21,
+      "fact": "Cees Voss volunteers at the Eastvale food bank every Wednesday morning.",
+      "question": "Where does he give his time for free, and on which day?",
+      "found": true
+    },
+    {
+      "person_code": "C-301534",
+      "depth": 0.8,
+      "doc_seq": 22,
+      "fact": "Cees Voss restores antique radios in a workshop behind the house.",
+      "question": "What old objects does he fix up as a hobby?",
+      "found": true
+    },
+    {
+      "person_code": "C-584472",
+      "depth": 1.0,
+      "doc_seq": 0,
+      "fact": "Milo Brandt finished the forklift certification at Ridgeline Institute in 2019.",
+      "question": "What hands-on equipment credential did he earn, and where?",
+      "found": true
+    },
+    {
+      "person_code": "C-584472",
+      "depth": 1.0,
+      "doc_seq": 1,
+      "fact": "Milo Brandt speaks Japanese fluently and uses it on client calls.",
+      "question": "Which foreign tongue is he comfortable working in with customers?",
+      "found": true
+    },
+    {
+      "person_code": "C-584472",
+      "depth": 1.0,
+      "doc_seq": 2,
+      "fact": "Milo Brandt coached the Ashvale local eleven for 5 seasons before moving into tech.",
+      "question": "Which youth sports group did he lead, and for how long?",
+      "found": true
+    },
+    {
+      "person_code": "C-175415",
+      "depth": 1.0,
+      "doc_seq": 0,
+      "fact": "Otto Oerton holds a electrician license from the county board, issued in 2019.",
+      "question": "What work permit does he carry, and who granted it?",
+      "found": true
+    },
+    {
+      "person_code": "C-175415",
+      "depth": 1.0,
+      "doc_seq": 1,
+      "fact": "Otto Oerton volunteers at the Eastvale food bank every Wednesday morning.",
+      "question": "Where does he give his time for free, and on which day?",
+      "found": true
+    },
+    {
+      "person_code": "C-175415",
+      "depth": 1.0,
+      "doc_seq": 2,
+      "fact": "Otto Oerton restores antique radios in a workshop behind the house.",
+      "question": "What old objects does he fix up as a hobby?",
+      "found": true
+    },
+    {
+      "person_code": "C-328651",
+      "depth": 1.0,
+      "doc_seq": 0,
+      "fact": "Noor Keller ran the 10k road race last spring without any training.",
+      "question": "Which endurance event did he compete in, unprepared?",
+      "found": true
+    },
+    {
+      "person_code": "C-328651",
+      "depth": 1.0,
+      "doc_seq": 1,
+      "fact": "Noor Keller keeps a terrier named Ziggy above the bakery.",
+      "question": "What critter shares his flat, and what is it called?",
+      "found": true
+    },
+    {
+      "person_code": "C-328651",
+      "depth": 1.0,
+      "doc_seq": 2,
+      "fact": "Noor Keller finished the forklift certification at Ridgeline Institute in 2019.",
+      "question": "What hands-on equipment credential did he earn, and where?",
+      "found": true
+    },
+    {
+      "person_code": "C-641465",
+      "depth": 1.0,
+      "doc_seq": 0,
+      "fact": "Tomas Ek speaks Japanese fluently and uses it on client calls.",
+      "question": "Which foreign tongue is he comfortable working in with customers?",
+      "found": true
+    },
+    {
+      "person_code": "C-641465",
+      "depth": 1.0,
+      "doc_seq": 1,
+      "fact": "Tomas Ek coached the Ashvale local eleven for 5 seasons before moving into tech.",
+      "question": "Which youth sports group did he lead, and for how long?",
+      "found": true
+    },
+    {
+      "person_code": "C-641465",
+      "depth": 1.0,
+      "doc_seq": 2,
+      "fact": "Tomas Ek holds a electrician license from the county board, issued in 2019.",
+      "question": "What work permit does he carry, and who granted it?",
+      "found": true
+    },
+    {
+      "person_code": "C-608320",
+      "depth": 1.0,
+      "doc_seq": 0,
+      "fact": "Anja Malik volunteers at the Eastvale food bank every Wednesday morning.",
+      "question": "Where does he give his time for free, and on which day?",
+      "found": false
+    },
+    {
+      "person_code": "C-608320",
+      "depth": 1.0,
+      "doc_seq": 1,
+      "fact": "Anja Malik restores antique radios in a workshop behind the house.",
+      "question": "What old objects does he fix up as a hobby?",
+      "found": true
+    },
+    {
+      "person_code": "C-608320",
+      "depth": 1.0,
+      "doc_seq": 2,
+      "fact": "Anja Malik ran the 10k road race last spring without any training.",
+      "question": "Which endurance event did he compete in, unprepared?",
+      "found": true
+    },
+    {
+      "person_code": "C-457931",
+      "depth": 1.0,
+      "doc_seq": 0,
+      "fact": "Bram Voss keeps a terrier named Ziggy above the bakery.",
+      "question": "What critter shares his flat, and what is it called?",
+      "found": true
+    },
+    {
+      "person_code": "C-457931",
+      "depth": 1.0,
+      "doc_seq": 1,
+      "fact": "Bram Voss finished the forklift certification at Ridgeline Institute in 2019.",
+      "question": "What hands-on equipment credential did he earn, and where?",
+      "found": true
+    },
+    {
+      "person_code": "C-457931",
+      "depth": 1.0,
+      "doc_seq": 2,
+      "fact": "Bram Voss speaks Japanese fluently and uses it on client calls.",
+      "question": "Which foreign tongue is he comfortable working in with customers?",
+      "found": true
+    },
+    {
+      "person_code": "C-550829",
+      "depth": 1.0,
+      "doc_seq": 0,
+      "fact": "Elin Brandt coached the Ashvale local eleven for 5 seasons before moving into tech.",
+      "question": "Which youth sports group did he lead, and for how long?",
+      "found": false
+    },
+    {
+      "person_code": "C-550829",
+      "depth": 1.0,
+      "doc_seq": 1,
+      "fact": "Elin Brandt holds a electrician license from the county board, issued in 2019.",
+      "question": "What work permit does he carry, and who granted it?",
+      "found": true
+    },
+    {
+      "person_code": "C-550829",
+      "depth": 1.0,
+      "doc_seq": 2,
+      "fact": "Elin Brandt volunteers at the Eastvale food bank every Wednesday morning.",
+      "question": "Where does he give his time for free, and on which day?",
+      "found": true
+    },
+    {
+      "person_code": "C-245319",
+      "depth": 1.0,
+      "doc_seq": 0,
+      "fact": "Nadia Aalto restores antique radios in a workshop behind the house.",
+      "question": "What old objects does he fix up as a hobby?",
+      "found": true
+    },
+    {
+      "person_code": "C-245319",
+      "depth": 1.0,
+      "doc_seq": 1,
+      "fact": "Nadia Aalto ran the 10k road race last spring without any training.",
+      "question": "Which endurance event did he compete in, unprepared?",
+      "found": true
+    },
+    {
+      "person_code": "C-245319",
+      "depth": 1.0,
+      "doc_seq": 2,
+      "fact": "Nadia Aalto keeps a terrier named Ziggy above the bakery.",
+      "question": "What critter shares his flat, and what is it called?",
+      "found": true
+    },
+    {
+      "person_code": "C-310074",
+      "depth": 1.0,
+      "doc_seq": 0,
+      "fact": "Sana Voss finished the forklift certification at Ridgeline Institute in 2019.",
+      "question": "What hands-on equipment credential did he earn, and where?",
+      "found": true
+    },
+    {
+      "person_code": "C-310074",
+      "depth": 1.0,
+      "doc_seq": 1,
+      "fact": "Sana Voss speaks Japanese fluently and uses it on client calls.",
+      "question": "Which foreign tongue is he comfortable working in with customers?",
+      "found": true
+    },
+    {
+      "person_code": "C-310074",
+      "depth": 1.0,
+      "doc_seq": 2,
+      "fact": "Sana Voss coached the Ashvale local eleven for 5 seasons before moving into tech.",
+      "question": "Which youth sports group did he lead, and for how long?",
+      "found": true
+    },
+    {
+      "person_code": "C-488099",
+      "depth": 1.0,
+      "doc_seq": 0,
+      "fact": "Cees Voss holds a electrician license from the county board, issued in 2019.",
+      "question": "What work permit does he carry, and who granted it?",
+      "found": true
+    },
+    {
+      "person_code": "C-488099",
+      "depth": 1.0,
+      "doc_seq": 1,
+      "fact": "Cees Voss volunteers at the Eastvale food bank every Wednesday morning.",
+      "question": "Where does he give his time for free, and on which day?",
+      "found": true
+    },
+    {
+      "person_code": "C-488099",
+      "depth": 1.0,
+      "doc_seq": 2,
+      "fact": "Cees Voss restores antique radios in a workshop behind the house.",
+      "question": "What old objects does he fix up as a hobby?",
+      "found": true
+    }
+  ]
+}

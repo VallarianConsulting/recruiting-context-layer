@@ -1,0 +1,1416 @@
+{
+ "archiveReasons": [
+  {
+   "id": "973dfe75-4247-5b93-9346-2ba54c5eb09e",
+   "status": "active",
+   "text": "Hired",
+   "type": "hired"
+  },
+  {
+   "id": "f462ac20-afb4-5a32-ace2-d6ae4615b926",
+   "status": "active",
+   "text": "Candidate withdrew",
+   "type": "non-hired"
+  }
+ ],
+ "contacts": [
+  {
+   "emails": [
+    "person0@example.com"
+   ],
+   "headline": "Candidate 0",
+   "id": "28800975-8bdb-5530-98ee-98ee81c5176e",
+   "isAnonymized": false,
+   "location": {
+    "name": "Remote"
+   },
+   "name": "Ada Alder",
+   "phones": []
+  },
+  {
+   "emails": [
+    "person1@example.com"
+   ],
+   "headline": "Candidate 1",
+   "id": "588e53db-c85c-596f-a7ab-6b2f54d95965",
+   "isAnonymized": false,
+   "location": {
+    "name": "Remote"
+   },
+   "name": "Ben Brook",
+   "phones": []
+  },
+  {
+   "emails": [
+    "person2@example.com"
+   ],
+   "headline": "Candidate 2",
+   "id": "1ea237db-7375-53db-86b1-46dbe51357e7",
+   "isAnonymized": false,
+   "location": {
+    "name": "Remote"
+   },
+   "name": "Chen Cole",
+   "phones": []
+  },
+  {
+   "emails": [
+    "person3@example.com"
+   ],
+   "headline": "Candidate 3",
+   "id": "cb750eb7-d48d-5e09-b20c-9317a80e215d",
+   "isAnonymized": false,
+   "location": {
+    "name": "Remote"
+   },
+   "name": "Dara Dunn",
+   "phones": []
+  },
+  {
+   "emails": [
+    "person4@example.com"
+   ],
+   "headline": "Candidate 4",
+   "id": "a0b8ee18-78ec-54bf-b74c-96a4e9fc8ac5",
+   "isAnonymized": false,
+   "location": {
+    "name": "Remote"
+   },
+   "name": "Eli Ellis",
+   "phones": []
+  },
+  {
+   "emails": [
+    "person5@example.com"
+   ],
+   "headline": "Candidate 5",
+   "id": "dedbb6a2-2cea-524e-9c75-878cc7db69e5",
+   "isAnonymized": false,
+   "location": {
+    "name": "Remote"
+   },
+   "name": "Fay Alder",
+   "phones": []
+  },
+  {
+   "emails": [
+    "person6@example.com"
+   ],
+   "headline": "Candidate 6",
+   "id": "4bc4351c-8756-5040-bbc4-c8420f2dec8b",
+   "isAnonymized": false,
+   "location": {
+    "name": "Remote"
+   },
+   "name": "Gus Brook",
+   "phones": []
+  },
+  {
+   "emails": [
+    "person7@example.com"
+   ],
+   "headline": "Candidate 7",
+   "id": "29849d8b-e468-5418-a447-37f37d51fc8b",
+   "isAnonymized": false,
+   "location": {
+    "name": "Remote"
+   },
+   "name": "Hana Cole",
+   "phones": []
+  },
+  {
+   "emails": [
+    "person8@example.com"
+   ],
+   "headline": "Candidate 8",
+   "id": "24e8db9b-778a-5ab8-80d1-329d0ad28e37",
+   "isAnonymized": false,
+   "location": {
+    "name": "Remote"
+   },
+   "name": "Ivo Dunn",
+   "phones": []
+  },
+  {
+   "emails": [
+    "person9@example.com"
+   ],
+   "headline": "Candidate 9",
+   "id": "e5e81ca7-02ea-5e83-aabc-e191ee5eb07e",
+   "isAnonymized": false,
+   "location": {
+    "name": "Remote"
+   },
+   "name": "Jun Ellis",
+   "phones": []
+  },
+  {
+   "emails": [
+    "person10@example.com"
+   ],
+   "headline": "Candidate 10",
+   "id": "3b69bdb8-2954-58a5-961a-9cfa1b8a245d",
+   "isAnonymized": false,
+   "location": {
+    "name": "Remote"
+   },
+   "name": "Kai Alder",
+   "phones": []
+  },
+  {
+   "emails": [
+    "person11@example.com"
+   ],
+   "headline": "Candidate 11",
+   "id": "af53ae05-ce72-54b8-8141-7a3be7861b5e",
+   "isAnonymized": false,
+   "location": {
+    "name": "Remote"
+   },
+   "name": "Lena Brook",
+   "phones": []
+  },
+  {
+   "emails": [
+    "person12@example.com"
+   ],
+   "headline": "Candidate 12",
+   "id": "fde7a49f-5d5c-573d-a27a-60e91fe902ed",
+   "isAnonymized": false,
+   "location": {
+    "name": "Remote"
+   },
+   "name": "Mo Cole",
+   "phones": []
+  },
+  {
+   "emails": [
+    "person13@example.com"
+   ],
+   "headline": "Candidate 13",
+   "id": "f86224b9-a510-5c36-b166-d870ebbf5f65",
+   "isAnonymized": false,
+   "location": {
+    "name": "Remote"
+   },
+   "name": "Ada Dunn",
+   "phones": []
+  },
+  {
+   "emails": [
+    "person14@example.com"
+   ],
+   "headline": "Candidate 14",
+   "id": "18e95881-30ba-50e1-808a-2faa65334aad",
+   "isAnonymized": false,
+   "location": {
+    "name": "Remote"
+   },
+   "name": "Ben Ellis",
+   "phones": []
+  },
+  {
+   "emails": [
+    "person15@example.com"
+   ],
+   "headline": "Candidate 15",
+   "id": "4051b33d-ac1b-558f-b230-f0e7de44b1e0",
+   "isAnonymized": false,
+   "location": {
+    "name": "Remote"
+   },
+   "name": "Chen Alder",
+   "phones": []
+  },
+  {
+   "emails": [
+    "person16@example.com"
+   ],
+   "headline": "Candidate 16",
+   "id": "3e933c19-9833-5a36-bff6-5a75017a7850",
+   "isAnonymized": false,
+   "location": {
+    "name": "Remote"
+   },
+   "name": "Dara Brook",
+   "phones": []
+  },
+  {
+   "emails": [
+    "person17@example.com"
+   ],
+   "headline": "Candidate 17",
+   "id": "be775e26-f4ed-55d3-a79d-247c7f3280f4",
+   "isAnonymized": false,
+   "location": {
+    "name": "Remote"
+   },
+   "name": "Eli Cole",
+   "phones": []
+  },
+  {
+   "emails": [
+    "person18@example.com"
+   ],
+   "headline": "Candidate 18",
+   "id": "9e781398-6020-5082-bd3a-13eb0ea7087b",
+   "isAnonymized": false,
+   "location": {
+    "name": "Remote"
+   },
+   "name": "Fay Dunn",
+   "phones": []
+  },
+  {
+   "emails": [
+    "person19@example.com"
+   ],
+   "headline": "Candidate 19",
+   "id": "a05ede21-b06b-50f1-a0bf-65d04a4c1e2d",
+   "isAnonymized": false,
+   "location": {
+    "name": "Remote"
+   },
+   "name": "Gus Ellis",
+   "phones": []
+  },
+  {
+   "emails": [
+    "person20@example.com"
+   ],
+   "headline": "Candidate 20",
+   "id": "ac89c390-1833-502b-a945-7bfa15e04d83",
+   "isAnonymized": false,
+   "location": {
+    "name": "Remote"
+   },
+   "name": "Hana Alder",
+   "phones": []
+  },
+  {
+   "emails": [
+    "person21@example.com"
+   ],
+   "headline": "Candidate 21",
+   "id": "27fcd2ff-a2dd-5872-a640-33bc027e8a13",
+   "isAnonymized": false,
+   "location": {
+    "name": "Remote"
+   },
+   "name": "Ivo Brook",
+   "phones": []
+  },
+  {
+   "emails": [
+    "person22@example.com"
+   ],
+   "headline": "Candidate 22",
+   "id": "98d5f293-be75-5548-89c6-0ff1796a90c3",
+   "isAnonymized": false,
+   "location": {
+    "name": "Remote"
+   },
+   "name": "Jun Cole",
+   "phones": []
+  },
+  {
+   "emails": [
+    "person23@example.com"
+   ],
+   "headline": "Candidate 23",
+   "id": "2d7120db-eecb-5172-aec5-b3e6a7920350",
+   "isAnonymized": false,
+   "location": {
+    "name": "Remote"
+   },
+   "name": "Kai Dunn",
+   "phones": []
+  },
+  {
+   "emails": [
+    "person24@example.com"
+   ],
+   "headline": "Candidate 24",
+   "id": "a29acadb-505f-53b0-95db-d0f53da8c720",
+   "isAnonymized": false,
+   "location": {
+    "name": "Remote"
+   },
+   "name": "Lena Ellis",
+   "phones": []
+  }
+ ],
+ "notes": {
+  "12ca195c-3f81-56a3-8e75-aeeb3689b202": [
+   {
+    "completedAt": 1701382401000,
+    "createdAt": 1701382401000,
+    "deletedAt": null,
+    "fields": [
+     {
+      "createdAt": 1701382401000,
+      "score": null,
+      "stage": "b5f382d3-f1fd-550e-a3cd-1ffd1caad056",
+      "text": "Note",
+      "type": "note",
+      "user": null,
+      "value": "Intro call went well"
+     }
+    ],
+    "id": "c4f6d1fe-e83a-5cae-bed8-ef4cf9aab4ff",
+    "secret": false,
+    "text": "Intro call went well",
+    "user": null
+   }
+  ],
+  "513e2af8-4164-5060-b2db-0a301117162f": [
+   {
+    "completedAt": 1701728001000,
+    "createdAt": 1701728001000,
+    "deletedAt": null,
+    "fields": [
+     {
+      "createdAt": 1701728001000,
+      "score": null,
+      "stage": "6e388158-91ae-5d9d-a8c7-1b7a4947c180",
+      "text": "Note",
+      "type": "note",
+      "user": null,
+      "value": "Intro call went well"
+     }
+    ],
+    "id": "051b273a-b901-5e5b-9d56-06df9ef6dd56",
+    "secret": false,
+    "text": "Intro call went well",
+    "user": null
+   }
+  ],
+  "68e0845d-3098-50f7-9ab0-4585812bc6c6": [
+   {
+    "completedAt": 1701036801000,
+    "createdAt": 1701036801000,
+    "deletedAt": null,
+    "fields": [
+     {
+      "createdAt": 1701036801000,
+      "score": null,
+      "stage": "1a09ce40-ad44-53ce-b18d-1ede1ab007c4",
+      "text": "Note",
+      "type": "note",
+      "user": null,
+      "value": "Intro call went well"
+     }
+    ],
+    "id": "aa1ff4ec-fcf3-5774-85b9-5217c748f481",
+    "secret": false,
+    "text": "Intro call went well",
+    "user": null
+   }
+  ],
+  "a3ee3592-89f6-5144-b6f5-bcec827422c4": [
+   {
+    "completedAt": 1700345601000,
+    "createdAt": 1700345601000,
+    "deletedAt": null,
+    "fields": [
+     {
+      "createdAt": 1700345601000,
+      "score": null,
+      "stage": "738f1949-04a9-51e5-8d72-b369e9576360",
+      "text": "Note",
+      "type": "note",
+      "user": null,
+      "value": "Intro call went well"
+     }
+    ],
+    "id": "c279c46f-c30f-5c63-86c8-a2992a5a194b",
+    "secret": false,
+    "text": "Intro call went well",
+    "user": null
+   }
+  ],
+  "ae18a3a2-8028-5585-adf2-1aae17fa8a12": [
+   {
+    "completedAt": 1700691201000,
+    "createdAt": 1700691201000,
+    "deletedAt": null,
+    "fields": [
+     {
+      "createdAt": 1700691201000,
+      "score": null,
+      "stage": "5dad2c52-52c2-586f-a636-0561e6ccad9e",
+      "text": "Note",
+      "type": "note",
+      "user": null,
+      "value": "Intro call went well"
+     }
+    ],
+    "id": "6fb7ad30-c297-5c5d-a4ef-dc9ec79bf7cb",
+    "secret": false,
+    "text": "Intro call went well",
+    "user": null
+   }
+  ],
+  "bc13a05b-4687-5ea5-be20-ffac33a615a8": [
+   {
+    "completedAt": 1700000001000,
+    "createdAt": 1700000001000,
+    "deletedAt": null,
+    "fields": [
+     {
+      "createdAt": 1700000001000,
+      "score": null,
+      "stage": "384b9807-7a54-5b30-be83-2fec6775f1ea",
+      "text": "Note",
+      "type": "note",
+      "user": null,
+      "value": "Intro call went well"
+     }
+    ],
+    "id": "1224fc87-cc52-5c4a-a47f-5b2640d088b5",
+    "secret": false,
+    "text": "Intro call went well",
+    "user": null
+   }
+  ],
+  "caf64515-41b5-5ebd-877f-baf51d3e6ea1": [
+   {
+    "completedAt": 1702073601000,
+    "createdAt": 1702073601000,
+    "deletedAt": null,
+    "fields": [
+     {
+      "createdAt": 1702073601000,
+      "score": null,
+      "stage": "9ed71f57-5160-54af-849e-cd685b85169b",
+      "text": "Note",
+      "type": "note",
+      "user": null,
+      "value": "Intro call went well"
+     }
+    ],
+    "id": "7371f0da-bc0c-55c7-a098-97464f5f5467",
+    "secret": false,
+    "text": "Intro call went well",
+    "user": null
+   }
+  ]
+ },
+ "opportunities": [
+  {
+   "applications": [
+    "d4475f4b-2c8f-5c37-8a40-3843b9ce8f35"
+   ],
+   "archived": {
+    "archivedAt": 1700003600000,
+    "reason": "f462ac20-afb4-5a32-ace2-d6ae4615b926"
+   },
+   "confidentiality": "non-confidential",
+   "contact": "28800975-8bdb-5530-98ee-98ee81c5176e",
+   "createdAt": 1700000000000,
+   "emails": [
+    "person0@example.com"
+   ],
+   "followers": [],
+   "headline": "Candidate 0",
+   "id": "bc13a05b-4687-5ea5-be20-ffac33a615a8",
+   "isAnonymized": false,
+   "lastAdvancedAt": 1700000000000,
+   "lastInteractionAt": 1700000000000,
+   "links": [],
+   "location": "Remote",
+   "name": "Ada Alder",
+   "origin": "applied",
+   "owner": null,
+   "phones": [],
+   "snoozedUntil": null,
+   "sources": [
+    "LinkedIn"
+   ],
+   "stage": "384b9807-7a54-5b30-be83-2fec6775f1ea",
+   "stageChanges": [],
+   "tags": [
+    "priority"
+   ],
+   "updatedAt": 1700003600000
+  },
+  {
+   "applications": [
+    "6790c94f-40f2-517a-99ef-870259385e99"
+   ],
+   "archived": {
+    "archivedAt": null,
+    "reason": null
+   },
+   "confidentiality": "non-confidential",
+   "contact": "588e53db-c85c-596f-a7ab-6b2f54d95965",
+   "createdAt": 1700086400000,
+   "emails": [
+    "person1@example.com"
+   ],
+   "followers": [],
+   "headline": "Candidate 1",
+   "id": "6c287552-4eb3-5fa9-8ec6-cdf3733e978f",
+   "isAnonymized": false,
+   "lastAdvancedAt": 1700086400000,
+   "lastInteractionAt": 1700086400000,
+   "links": [],
+   "location": "Remote",
+   "name": "Ben Brook",
+   "origin": "sourced",
+   "owner": null,
+   "phones": [],
+   "snoozedUntil": null,
+   "sources": [
+    "LinkedIn"
+   ],
+   "stage": "5dad2c52-52c2-586f-a636-0561e6ccad9e",
+   "stageChanges": [],
+   "tags": [],
+   "updatedAt": 1700090000000
+  },
+  {
+   "applications": [
+    "4086abfd-c474-5a2f-8645-77d76bcee634"
+   ],
+   "archived": {
+    "archivedAt": null,
+    "reason": null
+   },
+   "confidentiality": "non-confidential",
+   "contact": "1ea237db-7375-53db-86b1-46dbe51357e7",
+   "createdAt": 1700172800000,
+   "emails": [
+    "person2@example.com"
+   ],
+   "followers": [],
+   "headline": "Candidate 2",
+   "id": "f90ea3a7-962b-5fde-9ae4-f676f8ed36b3",
+   "isAnonymized": false,
+   "lastAdvancedAt": 1700172800000,
+   "lastInteractionAt": 1700172800000,
+   "links": [],
+   "location": "Remote",
+   "name": "Chen Cole",
+   "origin": "referred",
+   "owner": null,
+   "phones": [],
+   "snoozedUntil": null,
+   "sources": [
+    "LinkedIn"
+   ],
+   "stage": "b5f382d3-f1fd-550e-a3cd-1ffd1caad056",
+   "stageChanges": [],
+   "tags": [],
+   "updatedAt": 1700176400000
+  },
+  {
+   "applications": [
+    "916074eb-64cb-5224-9821-6834ff1a61bb"
+   ],
+   "archived": {
+    "archivedAt": null,
+    "reason": null
+   },
+   "confidentiality": "confidential",
+   "contact": "cb750eb7-d48d-5e09-b20c-9317a80e215d",
+   "createdAt": 1700259200000,
+   "emails": [
+    "person3@example.com"
+   ],
+   "followers": [],
+   "headline": "Candidate 3",
+   "id": "5ff3beb0-619f-5a63-ab8c-61d7835d6ccf",
+   "isAnonymized": false,
+   "lastAdvancedAt": 1700259200000,
+   "lastInteractionAt": 1700259200000,
+   "links": [],
+   "location": "Remote",
+   "name": "Dara Dunn",
+   "origin": "agency",
+   "owner": null,
+   "phones": [],
+   "snoozedUntil": null,
+   "sources": [
+    "LinkedIn"
+   ],
+   "stage": "9ed71f57-5160-54af-849e-cd685b85169b",
+   "stageChanges": [],
+   "tags": [],
+   "updatedAt": 1700262800000
+  },
+  {
+   "applications": [
+    "ed501780-a00c-5ae4-b239-42b46d4bdffb"
+   ],
+   "archived": {
+    "archivedAt": null,
+    "reason": null
+   },
+   "confidentiality": "non-confidential",
+   "contact": "a0b8ee18-78ec-54bf-b74c-96a4e9fc8ac5",
+   "createdAt": 1700345600000,
+   "emails": [
+    "person4@example.com"
+   ],
+   "followers": [],
+   "headline": "Candidate 4",
+   "id": "a3ee3592-89f6-5144-b6f5-bcec827422c4",
+   "isAnonymized": false,
+   "lastAdvancedAt": 1700345600000,
+   "lastInteractionAt": 1700345600000,
+   "links": [],
+   "location": "Remote",
+   "name": "Eli Ellis",
+   "origin": "internal",
+   "owner": null,
+   "phones": [],
+   "snoozedUntil": null,
+   "sources": [
+    "LinkedIn"
+   ],
+   "stage": "738f1949-04a9-51e5-8d72-b369e9576360",
+   "stageChanges": [],
+   "tags": [],
+   "updatedAt": 1700349200000
+  },
+  {
+   "applications": [
+    "655b87b7-c66e-5468-bff3-672783e4fabe"
+   ],
+   "archived": {
+    "archivedAt": null,
+    "reason": null
+   },
+   "confidentiality": "non-confidential",
+   "contact": "dedbb6a2-2cea-524e-9c75-878cc7db69e5",
+   "createdAt": 1700432000000,
+   "emails": [
+    "person5@example.com"
+   ],
+   "followers": [],
+   "headline": "Candidate 5",
+   "id": "e5e284ff-faa9-585a-a5aa-b183206b2929",
+   "isAnonymized": false,
+   "lastAdvancedAt": 1700432000000,
+   "lastInteractionAt": 1700432000000,
+   "links": [],
+   "location": "Remote",
+   "name": "Fay Alder",
+   "origin": "applied",
+   "owner": null,
+   "phones": [],
+   "snoozedUntil": null,
+   "sources": [
+    "LinkedIn"
+   ],
+   "stage": "1a09ce40-ad44-53ce-b18d-1ede1ab007c4",
+   "stageChanges": [],
+   "tags": [
+    "priority"
+   ],
+   "updatedAt": 1700435600000
+  },
+  {
+   "applications": [
+    "c22d5cbc-0f72-503d-805f-f4a63d9364ec"
+   ],
+   "archived": {
+    "archivedAt": null,
+    "reason": null
+   },
+   "confidentiality": "non-confidential",
+   "contact": "4bc4351c-8756-5040-bbc4-c8420f2dec8b",
+   "createdAt": 1700518400000,
+   "emails": [
+    "person6@example.com"
+   ],
+   "followers": [],
+   "headline": "Candidate 6",
+   "id": "823c7505-a7b8-573c-9241-a94c7efd0867",
+   "isAnonymized": false,
+   "lastAdvancedAt": 1700518400000,
+   "lastInteractionAt": 1700518400000,
+   "links": [],
+   "location": "Remote",
+   "name": "Gus Brook",
+   "origin": "sourced",
+   "owner": null,
+   "phones": [],
+   "snoozedUntil": null,
+   "sources": [
+    "LinkedIn"
+   ],
+   "stage": "6e388158-91ae-5d9d-a8c7-1b7a4947c180",
+   "stageChanges": [],
+   "tags": [],
+   "updatedAt": 1700522000000
+  },
+  {
+   "applications": [
+    "e4b4a296-cf3d-5034-b2d9-d27a92f01352"
+   ],
+   "archived": {
+    "archivedAt": 1700608400000,
+    "reason": "f462ac20-afb4-5a32-ace2-d6ae4615b926"
+   },
+   "confidentiality": "non-confidential",
+   "contact": "29849d8b-e468-5418-a447-37f37d51fc8b",
+   "createdAt": 1700604800000,
+   "emails": [
+    "person7@example.com"
+   ],
+   "followers": [],
+   "headline": "Candidate 7",
+   "id": "1ecbfb34-20eb-5204-871e-3d01dce554cb",
+   "isAnonymized": false,
+   "lastAdvancedAt": 1700604800000,
+   "lastInteractionAt": 1700604800000,
+   "links": [],
+   "location": "Remote",
+   "name": "Hana Cole",
+   "origin": "referred",
+   "owner": null,
+   "phones": [],
+   "snoozedUntil": null,
+   "sources": [
+    "LinkedIn"
+   ],
+   "stage": "384b9807-7a54-5b30-be83-2fec6775f1ea",
+   "stageChanges": [],
+   "tags": [],
+   "updatedAt": 1700608400000
+  },
+  {
+   "applications": [
+    "402e1ca3-8a3e-590c-8a14-841c26f70a87"
+   ],
+   "archived": {
+    "archivedAt": null,
+    "reason": null
+   },
+   "confidentiality": "non-confidential",
+   "contact": "24e8db9b-778a-5ab8-80d1-329d0ad28e37",
+   "createdAt": 1700691200000,
+   "emails": [
+    "person8@example.com"
+   ],
+   "followers": [],
+   "headline": "Candidate 8",
+   "id": "ae18a3a2-8028-5585-adf2-1aae17fa8a12",
+   "isAnonymized": false,
+   "lastAdvancedAt": 1700691200000,
+   "lastInteractionAt": 1700691200000,
+   "links": [],
+   "location": "Remote",
+   "name": "Ivo Dunn",
+   "origin": "agency",
+   "owner": null,
+   "phones": [],
+   "snoozedUntil": null,
+   "sources": [
+    "LinkedIn"
+   ],
+   "stage": "5dad2c52-52c2-586f-a636-0561e6ccad9e",
+   "stageChanges": [],
+   "tags": [],
+   "updatedAt": 1700694800000
+  },
+  {
+   "applications": [
+    "059dc085-30fa-59f1-af28-6431ecfe7740"
+   ],
+   "archived": {
+    "archivedAt": null,
+    "reason": null
+   },
+   "confidentiality": "non-confidential",
+   "contact": "e5e81ca7-02ea-5e83-aabc-e191ee5eb07e",
+   "createdAt": 1700777600000,
+   "emails": [
+    "person9@example.com"
+   ],
+   "followers": [],
+   "headline": "Candidate 9",
+   "id": "eeceea07-3b6e-50f0-8384-0733522ca9e3",
+   "isAnonymized": false,
+   "lastAdvancedAt": 1700777600000,
+   "lastInteractionAt": 1700777600000,
+   "links": [],
+   "location": "Remote",
+   "name": "Jun Ellis",
+   "origin": "internal",
+   "owner": null,
+   "phones": [],
+   "snoozedUntil": null,
+   "sources": [
+    "LinkedIn"
+   ],
+   "stage": "b5f382d3-f1fd-550e-a3cd-1ffd1caad056",
+   "stageChanges": [],
+   "tags": [],
+   "updatedAt": 1700781200000
+  },
+  {
+   "applications": [
+    "6977c542-018f-5a25-a783-eb4647fdccb3"
+   ],
+   "archived": {
+    "archivedAt": null,
+    "reason": null
+   },
+   "confidentiality": "non-confidential",
+   "contact": "3b69bdb8-2954-58a5-961a-9cfa1b8a245d",
+   "createdAt": 1700864000000,
+   "emails": [
+    "person10@example.com"
+   ],
+   "followers": [],
+   "headline": "Candidate 10",
+   "id": "2e825d58-bbe4-5cc5-b5c2-8490f6ee1ffd",
+   "isAnonymized": false,
+   "lastAdvancedAt": 1700864000000,
+   "lastInteractionAt": 1700864000000,
+   "links": [],
+   "location": "Remote",
+   "name": "Kai Alder",
+   "origin": "applied",
+   "owner": null,
+   "phones": [],
+   "snoozedUntil": null,
+   "sources": [
+    "LinkedIn"
+   ],
+   "stage": "9ed71f57-5160-54af-849e-cd685b85169b",
+   "stageChanges": [],
+   "tags": [
+    "priority"
+   ],
+   "updatedAt": 1700867600000
+  },
+  {
+   "applications": [
+    "3cde4cda-06db-5f53-8af8-14c95a9ab1ef"
+   ],
+   "archived": {
+    "archivedAt": null,
+    "reason": null
+   },
+   "confidentiality": "non-confidential",
+   "contact": "af53ae05-ce72-54b8-8141-7a3be7861b5e",
+   "createdAt": 1700950400000,
+   "emails": [
+    "person11@example.com"
+   ],
+   "followers": [],
+   "headline": "Candidate 11",
+   "id": "9db9f680-33f2-5a1a-9552-25bc9898dd5d",
+   "isAnonymized": false,
+   "lastAdvancedAt": 1700950400000,
+   "lastInteractionAt": 1700950400000,
+   "links": [],
+   "location": "Remote",
+   "name": "Lena Brook",
+   "origin": "sourced",
+   "owner": null,
+   "phones": [],
+   "snoozedUntil": null,
+   "sources": [
+    "LinkedIn"
+   ],
+   "stage": "738f1949-04a9-51e5-8d72-b369e9576360",
+   "stageChanges": [],
+   "tags": [],
+   "updatedAt": 1700954000000
+  },
+  {
+   "applications": [
+    "91b7abee-1673-5a9f-8c15-0dd43c68e6e0"
+   ],
+   "archived": {
+    "archivedAt": null,
+    "reason": null
+   },
+   "confidentiality": "non-confidential",
+   "contact": "fde7a49f-5d5c-573d-a27a-60e91fe902ed",
+   "createdAt": 1701036800000,
+   "emails": [
+    "person12@example.com"
+   ],
+   "followers": [],
+   "headline": "Candidate 12",
+   "id": "68e0845d-3098-50f7-9ab0-4585812bc6c6",
+   "isAnonymized": false,
+   "lastAdvancedAt": 1701036800000,
+   "lastInteractionAt": 1701036800000,
+   "links": [],
+   "location": "Remote",
+   "name": "Mo Cole",
+   "origin": "referred",
+   "owner": null,
+   "phones": [],
+   "snoozedUntil": null,
+   "sources": [
+    "LinkedIn"
+   ],
+   "stage": "1a09ce40-ad44-53ce-b18d-1ede1ab007c4",
+   "stageChanges": [],
+   "tags": [],
+   "updatedAt": 1701040400000
+  },
+  {
+   "applications": [
+    "9cce6a6f-b29a-59b1-8481-6ca0dad9551c"
+   ],
+   "archived": {
+    "archivedAt": null,
+    "reason": null
+   },
+   "confidentiality": "non-confidential",
+   "contact": "f86224b9-a510-5c36-b166-d870ebbf5f65",
+   "createdAt": 1701123200000,
+   "emails": [
+    "person13@example.com"
+   ],
+   "followers": [],
+   "headline": "Candidate 13",
+   "id": "d8092e0d-5ceb-5827-a41a-bb5e018204ae",
+   "isAnonymized": false,
+   "lastAdvancedAt": 1701123200000,
+   "lastInteractionAt": 1701123200000,
+   "links": [],
+   "location": "Remote",
+   "name": "Ada Dunn",
+   "origin": "agency",
+   "owner": null,
+   "phones": [],
+   "snoozedUntil": null,
+   "sources": [
+    "LinkedIn"
+   ],
+   "stage": "6e388158-91ae-5d9d-a8c7-1b7a4947c180",
+   "stageChanges": [],
+   "tags": [],
+   "updatedAt": 1701126800000
+  },
+  {
+   "applications": [
+    "2331a110-c503-570a-9cc7-daf9695ff9df"
+   ],
+   "archived": {
+    "archivedAt": 1701213200000,
+    "reason": "f462ac20-afb4-5a32-ace2-d6ae4615b926"
+   },
+   "confidentiality": "non-confidential",
+   "contact": "18e95881-30ba-50e1-808a-2faa65334aad",
+   "createdAt": 1701209600000,
+   "emails": [
+    "person14@example.com"
+   ],
+   "followers": [],
+   "headline": "Candidate 14",
+   "id": "db503029-3724-585d-b17b-e47e70c47f29",
+   "isAnonymized": false,
+   "lastAdvancedAt": 1701209600000,
+   "lastInteractionAt": 1701209600000,
+   "links": [],
+   "location": "Remote",
+   "name": "Ben Ellis",
+   "origin": "internal",
+   "owner": null,
+   "phones": [],
+   "snoozedUntil": null,
+   "sources": [
+    "LinkedIn"
+   ],
+   "stage": "384b9807-7a54-5b30-be83-2fec6775f1ea",
+   "stageChanges": [],
+   "tags": [],
+   "updatedAt": 1701213200000
+  },
+  {
+   "applications": [
+    "608a7cfd-7907-5256-83fc-c55d08639bc5"
+   ],
+   "archived": {
+    "archivedAt": null,
+    "reason": null
+   },
+   "confidentiality": "non-confidential",
+   "contact": "4051b33d-ac1b-558f-b230-f0e7de44b1e0",
+   "createdAt": 1701296000000,
+   "emails": [
+    "person15@example.com"
+   ],
+   "followers": [],
+   "headline": "Candidate 15",
+   "id": "6b89043c-c48e-56cd-96cf-521125659388",
+   "isAnonymized": false,
+   "lastAdvancedAt": 1701296000000,
+   "lastInteractionAt": 1701296000000,
+   "links": [],
+   "location": "Remote",
+   "name": "Chen Alder",
+   "origin": "applied",
+   "owner": null,
+   "phones": [],
+   "snoozedUntil": null,
+   "sources": [
+    "LinkedIn"
+   ],
+   "stage": "5dad2c52-52c2-586f-a636-0561e6ccad9e",
+   "stageChanges": [],
+   "tags": [
+    "priority"
+   ],
+   "updatedAt": 1701299600000
+  },
+  {
+   "applications": [
+    "35aecf04-4724-5b59-aef2-97f0e2f64e53"
+   ],
+   "archived": {
+    "archivedAt": null,
+    "reason": null
+   },
+   "confidentiality": "non-confidential",
+   "contact": "3e933c19-9833-5a36-bff6-5a75017a7850",
+   "createdAt": 1701382400000,
+   "emails": [
+    "person16@example.com"
+   ],
+   "followers": [],
+   "headline": "Candidate 16",
+   "id": "12ca195c-3f81-56a3-8e75-aeeb3689b202",
+   "isAnonymized": false,
+   "lastAdvancedAt": 1701382400000,
+   "lastInteractionAt": 1701382400000,
+   "links": [],
+   "location": "Remote",
+   "name": "Dara Brook",
+   "origin": "sourced",
+   "owner": null,
+   "phones": [],
+   "snoozedUntil": null,
+   "sources": [
+    "LinkedIn"
+   ],
+   "stage": "b5f382d3-f1fd-550e-a3cd-1ffd1caad056",
+   "stageChanges": [],
+   "tags": [],
+   "updatedAt": 1701386000000
+  },
+  {
+   "applications": [
+    "cdae36ef-5353-5e14-b197-818057110b7f"
+   ],
+   "archived": {
+    "archivedAt": null,
+    "reason": null
+   },
+   "confidentiality": "non-confidential",
+   "contact": "be775e26-f4ed-55d3-a79d-247c7f3280f4",
+   "createdAt": 1701468800000,
+   "emails": [
+    "person17@example.com"
+   ],
+   "followers": [],
+   "headline": "Candidate 17",
+   "id": "b5eefca8-2663-50cf-8570-4c535475f186",
+   "isAnonymized": false,
+   "lastAdvancedAt": 1701468800000,
+   "lastInteractionAt": 1701468800000,
+   "links": [],
+   "location": "Remote",
+   "name": "Eli Cole",
+   "origin": "referred",
+   "owner": null,
+   "phones": [],
+   "snoozedUntil": null,
+   "sources": [
+    "LinkedIn"
+   ],
+   "stage": "9ed71f57-5160-54af-849e-cd685b85169b",
+   "stageChanges": [],
+   "tags": [],
+   "updatedAt": 1701472400000
+  },
+  {
+   "applications": [
+    "c7949706-3948-5a6f-92ab-202e7af968c5"
+   ],
+   "archived": {
+    "archivedAt": null,
+    "reason": null
+   },
+   "confidentiality": "non-confidential",
+   "contact": "9e781398-6020-5082-bd3a-13eb0ea7087b",
+   "createdAt": 1701555200000,
+   "emails": [
+    "person18@example.com"
+   ],
+   "followers": [],
+   "headline": "Candidate 18",
+   "id": "7f30376e-5c41-5cbc-bb7b-82d29985b503",
+   "isAnonymized": false,
+   "lastAdvancedAt": 1701555200000,
+   "lastInteractionAt": 1701555200000,
+   "links": [],
+   "location": "Remote",
+   "name": "Fay Dunn",
+   "origin": "agency",
+   "owner": null,
+   "phones": [],
+   "snoozedUntil": null,
+   "sources": [
+    "LinkedIn"
+   ],
+   "stage": "738f1949-04a9-51e5-8d72-b369e9576360",
+   "stageChanges": [],
+   "tags": [],
+   "updatedAt": 1701558800000
+  },
+  {
+   "applications": [
+    "7ef6450d-9b6c-5977-9b3f-b7d3b0f069f6"
+   ],
+   "archived": {
+    "archivedAt": null,
+    "reason": null
+   },
+   "confidentiality": "non-confidential",
+   "contact": "a05ede21-b06b-50f1-a0bf-65d04a4c1e2d",
+   "createdAt": 1701641600000,
+   "emails": [
+    "person19@example.com"
+   ],
+   "followers": [],
+   "headline": "Candidate 19",
+   "id": "bb6e92e2-f8d3-50d9-829b-8f91fa7b2749",
+   "isAnonymized": false,
+   "lastAdvancedAt": 1701641600000,
+   "lastInteractionAt": 1701641600000,
+   "links": [],
+   "location": "Remote",
+   "name": "Gus Ellis",
+   "origin": "internal",
+   "owner": null,
+   "phones": [],
+   "snoozedUntil": null,
+   "sources": [
+    "LinkedIn"
+   ],
+   "stage": "1a09ce40-ad44-53ce-b18d-1ede1ab007c4",
+   "stageChanges": [],
+   "tags": [],
+   "updatedAt": 1701645200000
+  },
+  {
+   "applications": [
+    "83bbc3af-0e34-5797-9b72-cca12ae2e29b"
+   ],
+   "archived": {
+    "archivedAt": null,
+    "reason": null
+   },
+   "confidentiality": "non-confidential",
+   "contact": "ac89c390-1833-502b-a945-7bfa15e04d83",
+   "createdAt": 1701728000000,
+   "emails": [
+    "person20@example.com"
+   ],
+   "followers": [],
+   "headline": "Candidate 20",
+   "id": "513e2af8-4164-5060-b2db-0a301117162f",
+   "isAnonymized": false,
+   "lastAdvancedAt": 1701728000000,
+   "lastInteractionAt": 1701728000000,
+   "links": [],
+   "location": "Remote",
+   "name": "Hana Alder",
+   "origin": "applied",
+   "owner": null,
+   "phones": [],
+   "snoozedUntil": null,
+   "sources": [
+    "LinkedIn"
+   ],
+   "stage": "6e388158-91ae-5d9d-a8c7-1b7a4947c180",
+   "stageChanges": [],
+   "tags": [
+    "priority"
+   ],
+   "updatedAt": 1701731600000
+  },
+  {
+   "applications": [
+    "29534e27-d458-5c57-a7e2-9530f316be3f"
+   ],
+   "archived": {
+    "archivedAt": 1701818000000,
+    "reason": "f462ac20-afb4-5a32-ace2-d6ae4615b926"
+   },
+   "confidentiality": "non-confidential",
+   "contact": "27fcd2ff-a2dd-5872-a640-33bc027e8a13",
+   "createdAt": 1701814400000,
+   "emails": [
+    "person21@example.com"
+   ],
+   "followers": [],
+   "headline": "Candidate 21",
+   "id": "4713fcca-14c9-52ac-901b-4e0f773a9d69",
+   "isAnonymized": false,
+   "lastAdvancedAt": 1701814400000,
+   "lastInteractionAt": 1701814400000,
+   "links": [],
+   "location": "Remote",
+   "name": "Ivo Brook",
+   "origin": "sourced",
+   "owner": null,
+   "phones": [],
+   "snoozedUntil": null,
+   "sources": [
+    "LinkedIn"
+   ],
+   "stage": "384b9807-7a54-5b30-be83-2fec6775f1ea",
+   "stageChanges": [],
+   "tags": [],
+   "updatedAt": 1701818000000
+  },
+  {
+   "applications": [
+    "c89fd360-01c1-5db9-ab4a-d1da92a4c2db"
+   ],
+   "archived": {
+    "archivedAt": null,
+    "reason": null
+   },
+   "confidentiality": "non-confidential",
+   "contact": "98d5f293-be75-5548-89c6-0ff1796a90c3",
+   "createdAt": 1701900800000,
+   "emails": [
+    "person22@example.com"
+   ],
+   "followers": [],
+   "headline": "Candidate 22",
+   "id": "b6f23e51-01ef-5c06-9594-f1eb7c7551ba",
+   "isAnonymized": false,
+   "lastAdvancedAt": 1701900800000,
+   "lastInteractionAt": 1701900800000,
+   "links": [],
+   "location": "Remote",
+   "name": "Jun Cole",
+   "origin": "referred",
+   "owner": null,
+   "phones": [],
+   "snoozedUntil": null,
+   "sources": [
+    "LinkedIn"
+   ],
+   "stage": "5dad2c52-52c2-586f-a636-0561e6ccad9e",
+   "stageChanges": [],
+   "tags": [],
+   "updatedAt": 1701904400000
+  },
+  {
+   "applications": [
+    "dc793e57-4b1a-5683-87cc-c9cc2fa72b69"
+   ],
+   "archived": {
+    "archivedAt": null,
+    "reason": null
+   },
+   "confidentiality": "non-confidential",
+   "contact": "2d7120db-eecb-5172-aec5-b3e6a7920350",
+   "createdAt": 1701987200000,
+   "emails": [
+    "person23@example.com"
+   ],
+   "followers": [],
+   "headline": "Candidate 23",
+   "id": "d5193915-828a-5ee6-bb3b-f3a8182502f1",
+   "isAnonymized": false,
+   "lastAdvancedAt": 1701987200000,
+   "lastInteractionAt": 1701987200000,
+   "links": [],
+   "location": "Remote",
+   "name": "Kai Dunn",
+   "origin": "agency",
+   "owner": null,
+   "phones": [],
+   "snoozedUntil": null,
+   "sources": [
+    "LinkedIn"
+   ],
+   "stage": "b5f382d3-f1fd-550e-a3cd-1ffd1caad056",
+   "stageChanges": [],
+   "tags": [],
+   "updatedAt": 1701990800000
+  },
+  {
+   "applications": [
+    "ce891bc4-36f0-55c8-9403-4c1230d3bffa"
+   ],
+   "archived": {
+    "archivedAt": null,
+    "reason": null
+   },
+   "confidentiality": "non-confidential",
+   "contact": "a29acadb-505f-53b0-95db-d0f53da8c720",
+   "createdAt": 1702073600000,
+   "emails": [
+    "person24@example.com"
+   ],
+   "followers": [],
+   "headline": "Candidate 24",
+   "id": "caf64515-41b5-5ebd-877f-baf51d3e6ea1",
+   "isAnonymized": false,
+   "lastAdvancedAt": 1702073600000,
+   "lastInteractionAt": 1702073600000,
+   "links": [],
+   "location": "Remote",
+   "name": "Lena Ellis",
+   "origin": "internal",
+   "owner": null,
+   "phones": [],
+   "snoozedUntil": null,
+   "sources": [
+    "LinkedIn"
+   ],
+   "stage": "9ed71f57-5160-54af-849e-cd685b85169b",
+   "stageChanges": [],
+   "tags": [],
+   "updatedAt": 1702077200000
+  }
+ ],
+ "stages": [
+  {
+   "id": "384b9807-7a54-5b30-be83-2fec6775f1ea",
+   "text": "New applicant"
+  },
+  {
+   "id": "5dad2c52-52c2-586f-a636-0561e6ccad9e",
+   "text": "New lead"
+  },
+  {
+   "id": "b5f382d3-f1fd-550e-a3cd-1ffd1caad056",
+   "text": "Recruiter Screen"
+  },
+  {
+   "id": "9ed71f57-5160-54af-849e-cd685b85169b",
+   "text": "Phone Interview"
+  },
+  {
+   "id": "738f1949-04a9-51e5-8d72-b369e9576360",
+   "text": "On-Site Interview"
+  },
+  {
+   "id": "1a09ce40-ad44-53ce-b18d-1ede1ab007c4",
+   "text": "Background Check"
+  },
+  {
+   "id": "6e388158-91ae-5d9d-a8c7-1b7a4947c180",
+   "text": "Offer"
+  }
+ ]
+}

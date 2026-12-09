@@ -1,0 +1,56 @@
+site_name: recruiting-context-layer
+site_description: >-
+  A context layer for an executive search firm: ingest, identity resolution,
+  hybrid search, MCP, briefs — with every number measured by a script in the repo.
+repo_url: https://github.com/VallarianConsulting/recruiting-context-layer
+docs_dir: docs
+
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.top
+    - content.code.copy
+    - search.suggest
+    - search.highlight
+
+markdown_extensions:
+  - admonition
+  - toc:
+      permalink: true
+  - pymdownx.superfences
+
+nav:
+  - Home: index.md
+  - The build:
+      - Pipeline: pipeline.md
+      - Orchestration: orchestration.md
+      - Connector — Lever: connectors-lever.md
+      - Connector — Gmail and Calendar: connectors-transcripts.md
+      - Transcript importers: transcript-importers.md
+  - Build blocks:
+      - Hybrid search: search.md
+      - Chunking: chunking.md
+      - Extraction: extraction.md
+      - Briefs and playbooks: briefs.md
+      - Matching and the ranker: matching.md
+      - Calibration: calibration.md
+      - MCP server: mcp-server.md
+      - Lever-compatible server: lever-compat-server.md
+      - Admin screens: admin.md
+  - Evaluations:
+      - Identity resolution: eval/m3-identity.md
+      - Extraction accuracy: eval/extraction-report.md
+      - Calibration report: eval/calibration-report.md
+      - Benchmark harness: benchmark.md
+      - Sample brief: eval/briefs-sample/brief-C-000470.md
+      - Sample playbook: eval/briefs-sample/playbook-0056c61f.md
+  - Bench reports:
+      - Search and matching: bench-reports/search-matching/bench-report.md
+      - Needle (easy): bench-reports/needle/bench-report.md
+      - Needle (hard): bench-reports/needle-hard/bench-report.md
+      - Domain vectors: bench-reports/domain-vectors/bench-report.md
+      - Fixture run: bench-reports/fixture-run/bench-report.md
+  - Reference:
+      - Ground truth shapes: ground-truth.md
+      - Backup and restore: backup-restore.md

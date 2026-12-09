@@ -1,0 +1,9 @@
+{
+  "format": "corecruit-export-assumed",
+  "transcript_id": "cc-0002",
+  "segments": [
+    {"speaker": "Łukasz Kowalski", "start_seconds": 40.0, "end_seconds": 44.0, "text": "I would need a relocation package."},
+    {"speaker": "Dana Whitfield", "start_seconds": 10.0, "end_seconds": 12.5, "text": "Out of order on purpose."},
+    {"speaker": "Dana Whitfield", "start_seconds": 12.5, "end_seconds": 15.0, "text": "And a second cue from Dana."}
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "transcriptEntries": [
+    {"name": "conferenceRecords/xyz789/transcripts/tr002/entries/e1",
+     "participant": "conferenceRecords/xyz789/participants/Zoë Müller",
+     "text": "Second entry in time, listed first.",
+     "startTime": "2026-03-05T10:00:20+01:00", "endTime": "2026-03-05T10:00:22+01:00"},
+    {"name": "conferenceRecords/xyz789/transcripts/tr002/entries/e2",
+     "participant": "conferenceRecords/xyz789/participants/p9",
+     "text": "Earliest in time, listed second.",
+     "startTime": "2026-03-05T10:00:00+01:00", "endTime": "2026-03-05T10:00:03+01:00"},
+    {"name": "conferenceRecords/xyz789/transcripts/tr002/entries/e3",
+     "text": "Entry with no participant.",
+     "startTime": "2026-03-05T10:00:30+01:00", "endTime": "2026-03-05T10:00:31+01:00"}
+  ]
+}

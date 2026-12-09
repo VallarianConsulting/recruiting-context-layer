@@ -1,0 +1,10 @@
+{
+  "format": "corecruit-export-assumed",
+  "transcript_id": "cc-0001",
+  "segments": [
+    {"speaker": "Dana Whitfield", "start_seconds": 0.0, "end_seconds": 4.2, "text": "Tell me about your last role."},
+    {"speaker": "Dana Whitfield", "start_seconds": 4.2, "end_seconds": 6.0, "text": "Take your time."},
+    {"speaker": "Aiko Tanaka", "start_seconds": 6.5, "end_seconds": 12.0, "text": "I led a platform team of twelve."},
+    {"speaker": null, "start_seconds": 12.0, "end_seconds": 12.8, "text": "[inaudible]"}
+  ]
+}

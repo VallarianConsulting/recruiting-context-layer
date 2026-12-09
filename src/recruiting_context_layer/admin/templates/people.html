@@ -1,0 +1,6 @@
+{% extends "base.html" %}{% block main %}<h1>People</h1><div class="sub">Find someone, see every record behind them, and undo a merge.</div>
+{% if msg %}<div class="why"><b>{{ msg }}</b></div>{% endif %}
+<div class="search"><form method="get" action="/people"><input name="q" value="{{ q }}" placeholder="Name, email, phone or ID such as C-000417" aria-label="Find a person"><button class="btn primary" style="align-self:center">Find</button></form></div>
+{% if found is not none %}<table><tr><th>Name</th><th>ID</th><th>Email</th><th>Records from</th><th>Status</th><th></th></tr>
+{% for p in found %}<tr><td><b>{{ p.display_name }}</b></td><td>{{ p.id_code }}</td><td>{{ p.primary_email or '' }}</td><td>{{ p.sources or 'none' }}</td><td>{% if p.deleted_at %}<span class="pill bad">Deleted</span>{% elif p.merged_into %}<span class="pill warn">Merged into {{ p.merged_into }}</span>{% else %}<span class="pill ok">Active</span>{% endif %}</td><td><a class="btn" href="/people/{{ p.id }}">Open</a></td></tr>
+{% else %}<tr><td colspan="6" class="mute">Nobody matches that.</td></tr>{% endfor %}</table>{% endif %}{% endblock %}

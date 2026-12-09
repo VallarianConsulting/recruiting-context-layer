@@ -1,0 +1,187 @@
+{
+  "kind": "candidate_brief",
+  "subject_id": "4e9b7144-4416-562f-b40e-0780435f9e7e",
+  "title": "Candidate brief: Ricard Marchetti (C-000470)",
+  "sections": [
+    {
+      "key": "summary",
+      "title": "Summary",
+      "lines": [
+        {
+          "text": "Currently Director of Sales at Echo cloud.",
+          "citations": [
+            "gmail:d7fe5f40-e0c3-579b-8d8a-5c0db6e48d40",
+            "lever:dff47932-fcf6-5d42-9689-833a3181e156"
+          ]
+        },
+        {
+          "text": "Expects base compensation of $180-212k USD per year, is on an 8 week notice period, and is open to relocating.",
+          "citations": [
+            "gmail:2fe93883-56b0-558d-adc4-79a58df7e71c"
+          ]
+        },
+        {
+          "text": "Most recent work centres on P&L management and hiring and org design.",
+          "citations": [
+            "gmail:2fe93883-56b0-558d-adc4-79a58df7e71c"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "current_role",
+      "title": "Current role",
+      "lines": [
+        {
+          "text": "Current role: Director of Sales at Echo cloud (unreviewed)",
+          "citations": [
+            "gmail:d7fe5f40-e0c3-579b-8d8a-5c0db6e48d40",
+            "lever:dff47932-fcf6-5d42-9689-833a3181e156"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "compensation",
+      "title": "Compensation",
+      "lines": [
+        {
+          "text": "Expects USD 180,000 to 212,000 per year",
+          "citations": [
+            "gmail:2fe93883-56b0-558d-adc4-79a58df7e71c"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "notice",
+      "title": "Notice period",
+      "lines": [
+        {
+          "text": "Notice period: 8 weeks",
+          "citations": [
+            "gmail:2fe93883-56b0-558d-adc4-79a58df7e71c"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "location",
+      "title": "Location and relocation",
+      "lines": [
+        {
+          "text": "Open to relocating",
+          "citations": [
+            "gmail:2fe93883-56b0-558d-adc4-79a58df7e71c"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "interest",
+      "title": "Interest in the role",
+      "lines": []
+    },
+    {
+      "key": "objections",
+      "title": "Objections",
+      "lines": []
+    },
+    {
+      "key": "key_skills",
+      "title": "Key skills",
+      "lines": [
+        {
+          "text": "Key skills: P&L management, hiring and org design (unreviewed)",
+          "citations": [
+            "gmail:2fe93883-56b0-558d-adc4-79a58df7e71c"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "recent_interactions",
+      "title": "Recent interactions",
+      "lines": [
+        {
+          "text": "Stated that comp needs to land around $180-212k base, that most recent work has been P&L management and hiring and org design, that the notice period is 8 weeks, and that they would be open to relocating.",
+          "citations": [
+            "gmail:2fe93883-56b0-558d-adc4-79a58df7e71c"
+          ]
+        },
+        {
+          "text": "Sent an update on Chief Operating Officer next steps, sharing a quick update and saying talk soon.",
+          "citations": [
+            "gmail:9439d808-d478-5280-9da6-c37cce9b0620"
+          ]
+        },
+        {
+          "text": "Sent a follow-up on Chief Information Officer interview schedule, sharing where they had landed on a few things.",
+          "citations": [
+            "gmail:7d0eceb4-1007-5f32-8c89-13b277d86e26"
+          ]
+        },
+        {
+          "text": "Sent the details requested on the Meridian bio note and offered a long version if wanted.",
+          "citations": [
+            "gmail:327a0c2b-f138-5bf9-9f74-d8ae1f75efc7"
+          ]
+        },
+        {
+          "text": "Sent an update on Director of Engineering next steps, sharing where they had landed and offering a long version.",
+          "citations": [
+            "gmail:b4cdc867-28a0-58b9-be87-03425837aaaf"
+          ]
+        }
+      ]
+    },
+    {
+      "key": "open_questions",
+      "title": "Open questions to ask next",
+      "lines": [
+        {
+          "text": "Where is the candidate located? The material does not state a location.",
+          "citations": [
+            "gmail:2fe93883-56b0-558d-adc4-79a58df7e71c"
+          ]
+        },
+        {
+          "text": "What is the candidate's interest level in the roles discussed, such as VP of Finance?",
+          "citations": [
+            "gmail:0327872d-9273-5b9a-a5c0-74a0ba251b34"
+          ]
+        },
+        {
+          "text": "Are there any objections to the $180-212k base range or to relocation?",
+          "citations": [
+            "gmail:2fe93883-56b0-558d-adc4-79a58df7e71c"
+          ]
+        },
+        {
+          "text": "Which role is the candidate actually pursuing, given many different roles appear in the correspondence?",
+          "citations": [
+            "gmail:7d0eceb4-1007-5f32-8c89-13b277d86e26"
+          ]
+        },
+        {
+          "text": "What start date is realistic given the 8 week notice period?",
+          "citations": [
+            "gmail:2fe93883-56b0-558d-adc4-79a58df7e71c"
+          ]
+        }
+      ]
+    }
+  ],
+  "not_stated": [
+    "location",
+    "interest_level",
+    "objections"
+  ],
+  "dropped": [],
+  "model": "anthropic/claude-haiku-5.5",
+  "usage": {
+    "prompt_tokens": 3403,
+    "completion_tokens": 2104,
+    "cost_usd": 0.001392
+  }
+}

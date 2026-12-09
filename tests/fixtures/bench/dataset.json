@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "dataset_id": "bench-fixture-v1",
+  "people": [
+    {
+      "person_id": "p01",
+      "name": "Ana Rivera",
+      "ats_text": "VP Finance, fintech scale-up; CFO track; IPO readiness",
+      "mailbox_text": "Email: happy to discuss the CFO role, based in Boston"
+    },
+    {
+      "person_id": "p02",
+      "name": "Ben Okafor",
+      "ats_text": "CFO at logistics firm; led refinancing",
+      "mailbox_text": "Thread: open to CFO opportunities, relocating from Chicago"
+    },
+    {
+      "person_id": "p03",
+      "name": "Cara Lindqvist",
+      "ats_text": "Head of Engineering, payments platform; 80 engineers",
+      "mailbox_text": "Email: interested in CTO roles; prefers remote"
+    },
+    {
+      "person_id": "p04",
+      "name": "Dev Patel",
+      "ats_text": "CTO at healthtech; scaled team from 10 to 120",
+      "mailbox_text": "Thread: considering CTO role, equity matters"
+    },
+    {
+      "person_id": "p05",
+      "name": "Elena Rossi",
+      "ats_text": "General counsel, biotech; M&A experience",
+      "mailbox_text": "Email: not looking right now"
+    },
+    {
+      "person_id": "p06",
+      "name": "Femi Adeyemi",
+      "ats_text": "VP Engineering, marketplace; platform migration",
+      "mailbox_text": "Email: CTO conversation went well, notice period 3 months"
+    },
+    {
+      "person_id": "p07",
+      "name": "Grace Huang",
+      "ats_text": "Chief Marketing Officer, consumer brand",
+      "mailbox_text": "Thread: CMO search, wants brand and growth scope"
+    },
+    {
+      "person_id": "p08",
+      "name": "Hugo Martin",
+      "ats_text": "VP Marketing, B2B SaaS; demand generation",
+      "mailbox_text": "Email: interested in CMO role at growth stage"
+    },
+    {
+      "person_id": "p09",
+      "name": "Iris Novak",
+      "ats_text": "Finance director, retail; FP&A",
+      "mailbox_text": "Email: CFO ambitions, needs public company exposure"
+    },
+    {
+      "person_id": "p10",
+      "name": "Jon Berg",
+      "ats_text": "Senior accountant, manufacturing",
+      "mailbox_text": "Thread: asked about a controller position"
+    },
+    {
+      "person_id": "p11",
+      "name": "Kai Tanaka",
+      "ats_text": "Product designer, mobile apps",
+      "mailbox_text": "Email: portfolio attached"
+    },
+    {
+      "person_id": "p12",
+      "name": "Lena Fischer",
+      "ats_text": "Chief Revenue Officer, SaaS; sales leader",
+      "mailbox_text": "Thread: CRO search, comp expectations discussed"
+    },
+    {
+      "person_id": "p13",
+      "name": "Marco Silva",
+      "ats_text": "VP Sales, cybersecurity; enterprise",
+      "mailbox_text": "Email: open to CRO role, Lisbon based"
+    },
+    {
+      "person_id": "p14",
+      "name": "Nia Johnson",
+      "ats_text": "Recruiter coordinator",
+      "mailbox_text": "Email: scheduling interviews"
+    },
+    {
+      "person_id": "p15",
+      "name": "Omar Haddad",
+      "ats_text": "Engineering manager, data platform",
+      "mailbox_text": "Thread: technical leadership, not CTO level yet"
+    }
+  ],
+  "searches": [
+    {
+      "search_id": "s01",
+      "query": "CFO role finance"
+    },
+    {
+      "search_id": "s02",
+      "query": "CTO engineering leader"
+    },
+    {
+      "search_id": "s03",
+      "query": "chief marketing officer CMO"
+    },
+    {
+      "search_id": "s04",
+      "query": "general counsel litigation"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{% extends "base.html" %}{% block main %}<h1>Privacy requests</h1><div class="sub">Delete a person everywhere: their records, conversation text, vectors and log lines, with proof.</div>
+<div class="search"><form method="get" action="/privacy"><input name="q" value="{{ q }}" placeholder="Name, email, phone or ID such as C-000417" aria-label="Find the person to delete"><button class="btn primary" style="align-self:center">Find</button></form></div>
+{% if found is not none %}<table><tr><th>Name</th><th>ID</th><th>Email</th><th>Status</th><th></th></tr>
+{% for p in found %}<tr><td><b>{{ p.display_name }}</b></td><td>{{ p.id_code }}</td><td>{{ p.primary_email or '' }}</td><td>{% if p.merged_into %}<span class="pill warn">Merged into {{ p.merged_into }}</span>{% else %}<span class="pill ok">Active</span>{% endif %}</td><td>{% if not p.merged_into %}<a class="btn danger" href="/privacy/{{ p.id }}">Delete everywhere</a>{% endif %}</td></tr>
+{% else %}<tr><td colspan="5" class="mute">Nobody matches that.</td></tr>{% endfor %}</table>{% endif %}
+<h3 style="margin:22px 0 8px">Deleted so far</h3>
+<table><tr><th>Receipt</th><th>When</th><th>Retired ID</th><th>Rows removed</th></tr>
+{% for r in receipts %}<tr><td>#{{ r.id }}</td><td>{{ r.at.strftime('%b %-d, %H:%M') }}</td><td>{{ (r.codes or []) | join(', ') }}</td><td>{{ (r.removed or {}).values() | sum }}</td></tr>
+{% else %}<tr><td colspan="4" class="mute">No one has been deleted.</td></tr>{% endfor %}</table>{% endblock %}

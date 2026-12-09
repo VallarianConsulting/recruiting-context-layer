@@ -1,0 +1,4 @@
+{% extends "base.html" %}{% block main %}<h1>Failed items: {{ label }}</h1><div class="sub">Each one stays here until it is fixed or retried. <a href="/sync" class="cite">Back to Sync health</a></div>
+<table><tr><th>Where</th><th>Item</th><th>What went wrong</th><th>Tries</th><th>When</th></tr>
+{% for i in items %}<tr><td>{{ i.where }}</td><td>{{ i.item }}</td><td>{{ i.error }}</td><td>{{ i.attempts }}</td><td>{{ i.at.strftime('%b %-d, %H:%M') }}</td></tr>
+{% else %}<tr><td colspan="5" class="mute">Nothing has failed.</td></tr>{% endfor %}</table>{% endblock %}

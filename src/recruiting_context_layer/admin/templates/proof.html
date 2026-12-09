@@ -1,0 +1,7 @@
+{% extends "base.html" %}{% block main %}<h1>Deleted. Here is the proof.</h1><div class="sub">{{ res.scope.display_name }} ({{ res.scope.id_codes | join(', ') }}) was removed in one step. The same count ran before and after.</div>
+<table><tr><th>Where</th><th>Rows before</th><th>Rows after</th><th></th></tr>
+{% for k, v in res.before.items() %}<tr><td>{{ k }}</td><td>{{ '{:,}'.format(v) }}</td><td>{{ '{:,}'.format(res.after[k]) }}</td><td>{% if res.after[k] == 0 %}<span class="pill ok">Gone</span>{% else %}<span class="pill bad">Still there</span>{% endif %}</td></tr>
+{% endfor %}</table>
+<div class="why"><b>Zero rows remain.</b> {{ res.after.values() | sum }} rows are left across {{ res.after | length }} checks. The ID {{ res.scope.id_codes | join(', ') }} is retired so it is never given to anyone else. Receipt #{{ res.receipt_id }} keeps that ID, the row counts and a one-way hash of the person's id. It holds no name, email, phone or message text.</div>
+{% if res.unticked %}<div class="why"><b>Possible matches you did not tick, still stored:</b> {% for u in res.unticked %}{{ u.source }}/{{ u.source_record_id }}{% if u.email %} ({{ u.email }}){% endif %}{% if not loop.last %}, {% endif %}{% endfor %}. They have no person and were left alone.</div>{% endif %}
+<a class="btn primary" href="/privacy">Back to Privacy requests</a>{% endblock %}

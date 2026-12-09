@@ -1,0 +1,6 @@
+{
+  "format": "corecruit-export-assumed",
+  "segments": [
+    {"speaker": "Dana", "start_seconds": "soon", "end_seconds": 4.0, "text": "bad start"}
+  ]
+}

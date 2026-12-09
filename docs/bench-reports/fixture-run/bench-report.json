@@ -1,0 +1,204 @@
+{
+  "kind": "bench-report",
+  "ks": [
+    10,
+    25
+  ],
+  "provenance": {
+    "command": "python scripts/run_bench.py --dataset tests/fixtures/bench/dataset.json --ground-truth tests/fixtures/bench/ground_truth.json --out docs/bench-reports/fixture-run --title 'Benchmark report: checked-in fixture' --note 'This is a run on the checked-in fixture (tests/fixtures/bench/), not the 120-search dataset.'",
+    "dataset": {
+      "id": "bench-fixture-v1",
+      "people": 15,
+      "searches": 4
+    },
+    "git_dirty": false,
+    "git_sha": "aa2fefa4432dbc2a13df0070d870f12ca3a2665b",
+    "timestamp": "2026-12-08T13:53:39+00:00"
+  },
+  "schema_version": 1,
+  "systems": {
+    "after": {
+      "metrics": {
+        "brief_fact_recall": {
+          "display": "not measured yet",
+          "provenance": {
+            "command": "python scripts/run_bench.py --dataset tests/fixtures/bench/dataset.json --ground-truth tests/fixtures/bench/ground_truth.json --out docs/bench-reports/fixture-run --title 'Benchmark report: checked-in fixture' --note 'This is a run on the checked-in fixture (tests/fixtures/bench/), not the 120-search dataset.'",
+            "dataset": {
+              "id": "bench-fixture-v1",
+              "people": 15,
+              "searches": 4
+            },
+            "git_dirty": false,
+            "git_sha": "aa2fefa4432dbc2a13df0070d870f12ca3a2665b",
+            "timestamp": "2026-12-08T13:53:39+00:00"
+          },
+          "status": "not_measured",
+          "value": null
+        },
+        "foreign_facts": {
+          "display": "not measured yet",
+          "provenance": {
+            "command": "python scripts/run_bench.py --dataset tests/fixtures/bench/dataset.json --ground-truth tests/fixtures/bench/ground_truth.json --out docs/bench-reports/fixture-run --title 'Benchmark report: checked-in fixture' --note 'This is a run on the checked-in fixture (tests/fixtures/bench/), not the 120-search dataset.'",
+            "dataset": {
+              "id": "bench-fixture-v1",
+              "people": 15,
+              "searches": 4
+            },
+            "git_dirty": false,
+            "git_sha": "aa2fefa4432dbc2a13df0070d870f12ca3a2665b",
+            "timestamp": "2026-12-08T13:53:39+00:00"
+          },
+          "status": "not_measured",
+          "value": null
+        },
+        "recall@10": {
+          "display": "not measured yet",
+          "provenance": {
+            "command": "python scripts/run_bench.py --dataset tests/fixtures/bench/dataset.json --ground-truth tests/fixtures/bench/ground_truth.json --out docs/bench-reports/fixture-run --title 'Benchmark report: checked-in fixture' --note 'This is a run on the checked-in fixture (tests/fixtures/bench/), not the 120-search dataset.'",
+            "dataset": {
+              "id": "bench-fixture-v1",
+              "people": 15,
+              "searches": 4
+            },
+            "git_dirty": false,
+            "git_sha": "aa2fefa4432dbc2a13df0070d870f12ca3a2665b",
+            "timestamp": "2026-12-08T13:53:39+00:00"
+          },
+          "status": "not_measured",
+          "value": null
+        },
+        "recall@25": {
+          "display": "not measured yet",
+          "provenance": {
+            "command": "python scripts/run_bench.py --dataset tests/fixtures/bench/dataset.json --ground-truth tests/fixtures/bench/ground_truth.json --out docs/bench-reports/fixture-run --title 'Benchmark report: checked-in fixture' --note 'This is a run on the checked-in fixture (tests/fixtures/bench/), not the 120-search dataset.'",
+            "dataset": {
+              "id": "bench-fixture-v1",
+              "people": 15,
+              "searches": 4
+            },
+            "git_dirty": false,
+            "git_sha": "aa2fefa4432dbc2a13df0070d870f12ca3a2665b",
+            "timestamp": "2026-12-08T13:53:39+00:00"
+          },
+          "status": "not_measured",
+          "value": null
+        },
+        "time_to_shortlist_s": {
+          "display": "not measured yet",
+          "provenance": {
+            "command": "python scripts/run_bench.py --dataset tests/fixtures/bench/dataset.json --ground-truth tests/fixtures/bench/ground_truth.json --out docs/bench-reports/fixture-run --title 'Benchmark report: checked-in fixture' --note 'This is a run on the checked-in fixture (tests/fixtures/bench/), not the 120-search dataset.'",
+            "dataset": {
+              "id": "bench-fixture-v1",
+              "people": 15,
+              "searches": 4
+            },
+            "git_dirty": false,
+            "git_sha": "aa2fefa4432dbc2a13df0070d870f12ca3a2665b",
+            "timestamp": "2026-12-08T13:53:39+00:00"
+          },
+          "status": "not_measured",
+          "value": null
+        }
+      },
+      "reason": "the after system is not built yet",
+      "status": "not_built"
+    },
+    "before": {
+      "metrics": {
+        "brief_fact_recall": {
+          "display": "not measured yet",
+          "provenance": {
+            "command": "python scripts/run_bench.py --dataset tests/fixtures/bench/dataset.json --ground-truth tests/fixtures/bench/ground_truth.json --out docs/bench-reports/fixture-run --title 'Benchmark report: checked-in fixture' --note 'This is a run on the checked-in fixture (tests/fixtures/bench/), not the 120-search dataset.'",
+            "dataset": {
+              "id": "bench-fixture-v1",
+              "people": 15,
+              "searches": 4
+            },
+            "git_dirty": false,
+            "git_sha": "aa2fefa4432dbc2a13df0070d870f12ca3a2665b",
+            "timestamp": "2026-12-08T13:53:39+00:00"
+          },
+          "reason": "retriever returned no briefs",
+          "status": "not_measured",
+          "value": null
+        },
+        "foreign_facts": {
+          "display": "not measured yet",
+          "provenance": {
+            "command": "python scripts/run_bench.py --dataset tests/fixtures/bench/dataset.json --ground-truth tests/fixtures/bench/ground_truth.json --out docs/bench-reports/fixture-run --title 'Benchmark report: checked-in fixture' --note 'This is a run on the checked-in fixture (tests/fixtures/bench/), not the 120-search dataset.'",
+            "dataset": {
+              "id": "bench-fixture-v1",
+              "people": 15,
+              "searches": 4
+            },
+            "git_dirty": false,
+            "git_sha": "aa2fefa4432dbc2a13df0070d870f12ca3a2665b",
+            "timestamp": "2026-12-08T13:53:39+00:00"
+          },
+          "reason": "retriever returned no briefs",
+          "status": "not_measured",
+          "value": null
+        },
+        "recall@10": {
+          "aggregate": "mean over scored searches",
+          "display": 1.0,
+          "provenance": {
+            "command": "python scripts/run_bench.py --dataset tests/fixtures/bench/dataset.json --ground-truth tests/fixtures/bench/ground_truth.json --out docs/bench-reports/fixture-run --title 'Benchmark report: checked-in fixture' --note 'This is a run on the checked-in fixture (tests/fixtures/bench/), not the 120-search dataset.'",
+            "dataset": {
+              "id": "bench-fixture-v1",
+              "people": 15,
+              "searches": 4
+            },
+            "git_dirty": false,
+            "git_sha": "aa2fefa4432dbc2a13df0070d870f12ca3a2665b",
+            "timestamp": "2026-12-08T13:53:39+00:00"
+          },
+          "searches_scored": 3,
+          "searches_skipped_empty_truth": 1,
+          "status": "measured",
+          "value": 1.0
+        },
+        "recall@25": {
+          "aggregate": "mean over scored searches",
+          "display": 1.0,
+          "provenance": {
+            "command": "python scripts/run_bench.py --dataset tests/fixtures/bench/dataset.json --ground-truth tests/fixtures/bench/ground_truth.json --out docs/bench-reports/fixture-run --title 'Benchmark report: checked-in fixture' --note 'This is a run on the checked-in fixture (tests/fixtures/bench/), not the 120-search dataset.'",
+            "dataset": {
+              "id": "bench-fixture-v1",
+              "people": 15,
+              "searches": 4
+            },
+            "git_dirty": false,
+            "git_sha": "aa2fefa4432dbc2a13df0070d870f12ca3a2665b",
+            "timestamp": "2026-12-08T13:53:39+00:00"
+          },
+          "searches_scored": 3,
+          "searches_skipped_empty_truth": 1,
+          "status": "measured",
+          "value": 1.0
+        },
+        "time_to_shortlist_s": {
+          "aggregate": "wall time of the retriever call per search",
+          "display": 2.7182017220184207e-05,
+          "median": 2.7182017220184207e-05,
+          "p90": 3.640895010903478e-05,
+          "provenance": {
+            "command": "python scripts/run_bench.py --dataset tests/fixtures/bench/dataset.json --ground-truth tests/fixtures/bench/ground_truth.json --out docs/bench-reports/fixture-run --title 'Benchmark report: checked-in fixture' --note 'This is a run on the checked-in fixture (tests/fixtures/bench/), not the 120-search dataset.'",
+            "dataset": {
+              "id": "bench-fixture-v1",
+              "people": 15,
+              "searches": 4
+            },
+            "git_dirty": false,
+            "git_sha": "aa2fefa4432dbc2a13df0070d870f12ca3a2665b",
+            "timestamp": "2026-12-08T13:53:39+00:00"
+          },
+          "searches": 4,
+          "status": "measured",
+          "value": 2.7182017220184207e-05
+        }
+      },
+      "status": "measured"
+    }
+  }
+}

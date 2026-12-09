@@ -1,0 +1,20 @@
+{
+  "transcriptEntries": [
+    {"name": "conferenceRecords/abc123/transcripts/tr001/entries/e1",
+     "participant": "conferenceRecords/abc123/participants/p1",
+     "text": "Welcome, thanks for making time.",
+     "languageCode": "en-US",
+     "startTime": "2026-03-02T15:00:05Z", "endTime": "2026-03-02T15:00:08.500Z"},
+    {"name": "conferenceRecords/abc123/transcripts/tr001/entries/e2",
+     "participant": "conferenceRecords/abc123/participants/p2",
+     "text": "Glad to be here.",
+     "languageCode": "en-US",
+     "startTime": "2026-03-02T15:00:09Z", "endTime": "2026-03-02T15:00:10Z"},
+    {"name": "conferenceRecords/abc123/transcripts/tr001/entries/e3",
+     "participant": "conferenceRecords/abc123/participants/p2",
+     "text": "I am open to relocating.",
+     "languageCode": "en-US",
+     "startTime": "2026-03-02T15:00:10.400Z", "endTime": "2026-03-02T15:00:12Z"}
+  ],
+  "nextPageToken": ""
+}

@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "dataset_id": "bench-fixture-v1",
+  "searches": [
+    {
+      "search_id": "s01",
+      "right_fit_ids": [
+        "p01",
+        "p02",
+        "p09"
+      ]
+    },
+    {
+      "search_id": "s02",
+      "right_fit_ids": [
+        "p03",
+        "p04",
+        "p06"
+      ]
+    },
+    {
+      "search_id": "s03",
+      "right_fit_ids": [
+        "p07",
+        "p08"
+      ]
+    },
+    {
+      "search_id": "s04",
+      "right_fit_ids": []
+    }
+  ],
+  "people": [
+    {
+      "person_id": "p01",
+      "facts": [
+        "Based in Boston",
+        "Led IPO readiness at a fintech scale-up"
+      ]
+    },
+    {
+      "person_id": "p02",
+      "facts": [
+        "Relocating from Chicago",
+        "Led a refinancing at a logistics firm"
+      ]
+    },
+    {
+      "person_id": "p03",
+      "facts": [
+        "Prefers remote work",
+        "Manages 80 engineers"
+      ]
+    },
+    {
+      "person_id": "p04",
+      "facts": [
+        "Scaled team from 10 to 120",
+        "Equity matters to him"
+      ]
+    },
+    {
+      "person_id": "p05",
+      "facts": [
+        "Not looking right now"
+      ]
+    },
+    {
+      "person_id": "p06",
+      "facts": [
+        "Notice period is 3 months",
+        "Led a platform migration"
+      ]
+    },
+    {
+      "person_id": "p07",
+      "facts": [
+        "Wants brand and growth scope"
+      ]
+    },
+    {
+      "person_id": "p08",
+      "facts": [
+        "Demand generation background"
+      ]
+    },
+    {
+      "person_id": "p09",
+      "facts": [
+        "Needs public company exposure"
+      ]
+    },
+    {
+      "person_id": "p10",
+      "facts": [
+        "Asked about a controller position"
+      ]
+    },
+    {
+      "person_id": "p11",
+      "facts": []
+    },
+    {
+      "person_id": "p12",
+      "facts": [
+        "Comp expectations discussed"
+      ]
+    },
+    {
+      "person_id": "p13",
+      "facts": [
+        "Based in Lisbon"
+      ]
+    },
+    {
+      "person_id": "p14",
+      "facts": []
+    },
+    {
+      "person_id": "p15",
+      "facts": [
+        "Not yet CTO level"
+      ]
+    }
+  ]
+}

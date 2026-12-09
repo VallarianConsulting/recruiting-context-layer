@@ -1,0 +1,9 @@
+{% extends "base.html" %}{% block main %}<h1>Is this the same person?</h1><div class="sub">{% if item %}The system was not sure. Your answer teaches it. {{ '{:,}'.format(left) }} left.{% else %}Nothing is waiting for a decision.{% endif %}</div>
+{% if msg %}<div class="why"><b>{{ msg }}</b></div>{% endif %}
+{% if item %}<div class="pair">
+{% for s in (item.a, item.b) %}<div class="card person"><h3>{{ s.name }}</h3><div class="mute">from {{ s.label }} · {{ s.code or 'not linked to a person yet' }}</div>
+<div class="field"><span>Email</span><b>{{ s.email or 'none' }}</b></div><div class="field"><span>Phone</span><b>{{ s.phone or 'none' }}</b></div><div class="field"><span>Current role</span><b>{{ s.role or 'not known' }}</b></div><div class="field"><span>Last contact</span><b>{{ fmt(s.last_contact) }}</b></div></div>
+{% endfor %}</div>
+<div class="why"><b>Why the system thinks these match ({{ '%.2f'|format(item.score) }} likely):</b> {% if item.same %}{{ item.same | join(' · ') }}.{% else %}no shared identifier.{% endif %}{% if item.diff %}<br><span class="mute">Differs:</span> {{ item.diff | join(' · ') }}.{% endif %}</div>
+<form method="post" action="/review/{{ item.id }}" style="display:flex;gap:10px"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="btn primary" name="decision" value="same">Same person, merge</button><button class="btn" name="decision" value="different">Different people</button><button class="btn" name="decision" value="skip">Not sure, skip</button><span class="mute" style="margin-left:auto;align-self:center">Every merge can be undone from People.</span></form>
+{% endif %}{% endblock %}

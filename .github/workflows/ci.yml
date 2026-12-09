@@ -1,0 +1,81 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: pytest (Python 3.12)
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: pgvector/pgvector:pg17
+        env:
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: postgres
+          POSTGRES_DB: postgres
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U postgres"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 20
+    env:
+      # Read by tests/conftest.py; the live RLS/schema tests skip without it.
+      RCL_TEST_DATABASE_URL: postgresql://postgres:postgres@localhost:5432/postgres
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install the package with every optional dependency group
+        run: |
+          python -m pip install --upgrade pip
+          extras=$(python -c "import tomllib; print(','.join(tomllib.load(open('pyproject.toml','rb'))['project'].get('optional-dependencies', {})))")
+          pip install -e ".[${extras}]"
+      - name: Run the test suite
+        run: |
+          # pipefail: without it `pytest | tee` exits with tee's status and a failing
+          # suite shows green (2026-12-08: two live-DB failures sat hidden on main).
+          set -o pipefail
+          rc=0
+          python -m pytest -q -rs | tee pytest.out || rc=$?
+          # The database is up in this job, so a live-DB skip means the tests did not run: fail, never pass silently.
+          if grep -q "RCL_TEST_DATABASE_URL not set" pytest.out; then echo "live Postgres tests skipped although the service is up"; exit 1; fi
+          # Second net: the summary line itself must not report failures, whatever the exit code.
+          if grep -Eq "[0-9]+ failed" pytest.out; then echo "pytest reported failures in pytest.out"; exit 1; fi
+          exit $rc
+
+  docs:
+    name: mkdocs (strict)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install the docs extra
+        run: pip install -e ".[docs]"
+      - name: Build the site
+        # --strict: any broken internal link or unresolved reference fails the build.
+        run: mkdocs build --strict
+
+  secrets:
+    name: gitleaks (full history)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Install gitleaks
+        run: |
+          curl -sSfL https://github.com/gitleaks/gitleaks/releases/download/v8.21.2/gitleaks_8.21.2_linux_x64.tar.gz | tar -xz gitleaks
+          ./gitleaks version
+      - name: Scan the full git history
+        run: ./gitleaks detect --source . --redact --verbose --exit-code 1

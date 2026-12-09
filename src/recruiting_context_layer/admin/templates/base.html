@@ -1,0 +1,7 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Recruiting context layer admin</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="/static/admin.css">{% block head %}{% endblock %}</head><body>
+<section class="screen" id="{{ active }}">
+<nav><div class="brand">Context Layer</div><a href="/sync"{% if active == 'sync' %} class="on"{% endif %}>Sync health</a><a href="/review"{% if active == 'review' %} class="on"{% endif %}>Review queue <span class="badge">{{ badge }}</span></a><a href="/search"{% if active == 'search' %} class="on"{% endif %}>Search &amp; match</a><a href="/people"{% if active == 'people' %} class="on"{% endif %}>People</a><a href="/privacy"{% if active == 'privacy' %} class="on"{% endif %}>Privacy requests</a></nav>
+<main>{% block main %}{% endblock %}</main></section>
+</body></html>

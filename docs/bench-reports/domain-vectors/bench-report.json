@@ -1,0 +1,93 @@
+{
+  "arms": {
+    "domains_cosine": {
+      "label": "four domains, cosine only",
+      "precision@10": 0.0125,
+      "precision@25": 0.021,
+      "recall@10": 0.008345669427191166,
+      "recall@25": 0.03465608369091496,
+      "searches_scored": 120,
+      "time_median_s": 0.16638379750656895,
+      "time_p90_s": 0.1769292609533295
+    },
+    "domains_rerank": {
+      "label": "four domains + re-rank",
+      "precision@10": 0.015833333333333335,
+      "precision@25": 0.018333333333333333,
+      "recall@10": 0.014626835188429391,
+      "recall@25": 0.03435328659448179,
+      "searches_scored": 120,
+      "time_median_s": 2.407088730513351,
+      "time_p90_s": 2.795157854037825
+    },
+    "single_cosine": {
+      "label": "single vector, cosine only",
+      "precision@10": 0.014166666666666668,
+      "precision@25": 0.01566666666666667,
+      "recall@10": 0.012189857845750295,
+      "recall@25": 0.027794742959788725,
+      "searches_scored": 120,
+      "time_median_s": 0.05745926799136214,
+      "time_p90_s": 0.06246838701190427
+    },
+    "single_rerank": {
+      "label": "single vector + re-rank",
+      "precision@10": 0.015000000000000001,
+      "precision@25": 0.015000000000000001,
+      "recall@10": 0.015007126193720395,
+      "recall@25": 0.030173565801207478,
+      "searches_scored": 120,
+      "time_median_s": 2.568878600024618,
+      "time_p90_s": 2.7755308389896527
+    }
+  },
+  "candidates_with_domain_text": {
+    "evidence": 3000,
+    "experience": 3000,
+    "skills": 3000,
+    "wants": 3000
+  },
+  "default_weights": {
+    "evidence": 0.2,
+    "experience": 0.35,
+    "skills": 0.3,
+    "wants": 0.15
+  },
+  "embedder": "BAAI/bge-small-en-v1.5",
+  "index_seconds": {
+    "domain_vectors": 615.3,
+    "profile_text": 84.5,
+    "single_vectors": 168.0
+  },
+  "paired_precision@10": {
+    "domains_cosine_vs_single_cosine": {
+      "better": 4,
+      "equal": 108,
+      "worse": 8
+    },
+    "domains_rerank_vs_single_rerank": {
+      "better": 4,
+      "equal": 113,
+      "worse": 3
+    }
+  },
+  "provenance": {
+    "command": "python -m recruiting_context_layer.matching.domain_bench --world world --ground-truth gt --out rerun-ranker/domain-vectors --docs docs/matching.md",
+    "dataset": {
+      "id": "seed-20261208",
+      "people": 3000,
+      "searches": 120
+    },
+    "git_dirty": null,
+    "git_sha": "unknown",
+    "timestamp": "2026-12-08T21:29:47+00:00"
+  },
+  "reranker": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+  "title": "Per-domain vectors against the single vector",
+  "verdict": {
+    "default": "single",
+    "four_domain_wins": false,
+    "precision@10_delta_cosine_only": -0.001666666666666667,
+    "precision@10_delta_with_rerank": 0.0008333333333333335
+  }
+}

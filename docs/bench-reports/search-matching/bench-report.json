@@ -1,0 +1,412 @@
+{
+  "kind": "bench-report",
+  "ks": [
+    10,
+    25
+  ],
+  "matching": {
+    "after": {
+      "precision@10": 0.015000000000000001,
+      "precision@25": 0.015000000000000001,
+      "recall@10": 0.015007126193720395,
+      "recall@25": 0.030173565801207478
+    },
+    "after_cosine_only": {
+      "precision@10": 0.014166666666666668,
+      "precision@25": 0.01566666666666667,
+      "recall@10": 0.012189857845750295,
+      "recall@25": 0.027794742959788725
+    },
+    "before": {
+      "precision@10": 0.005833333333333334,
+      "precision@25": 0.007,
+      "recall@10": 0.0020525065652501934,
+      "recall@25": 0.01113942982439984
+    },
+    "embedder": "BAAI/bge-small-en-v1.5",
+    "example": {
+      "query": "Chief Revenue Officer at Embercollective (media)",
+      "search_id": "0056c61f-cc9e-5314-9b05-dbba75170193",
+      "top": [
+        {
+          "cosine": 0.8149,
+          "explanation": [
+            {
+              "chunk_id": "gmail:37a7abe6-d247-5e40-8602-947319f42bf6",
+              "kind": "chunk",
+              "score": 0.8177,
+              "text": "Subject: Following up: Embercollective Chief Revenue Officer\n\nQuick update for you.\n\nLet me know if you want the long version.\n\n(For context: Chief Revenue Offi"
+            },
+            {
+              "chunk_id": "gmail:37a7abe6-d247-5e40-8602-947319f42bf6",
+              "kind": "fact",
+              "score": 0.7531,
+              "text": "Current title: Chief Revenue Officer"
+            },
+            {
+              "chunk_id": "gmail:dbef4dda-a904-5a23-884a-76172d13d5f9",
+              "kind": "chunk",
+              "score": 0.7368,
+              "text": "Subject: Interview schedule \u2014 Chief Revenue Officer\n\nQuick update for you.\n\nLet me know if you want the long version.\n\n(For context: Chief Revenue Officer at Do"
+            },
+            {
+              "chunk_id": "gmail:37a7abe6-d247-5e40-8602-947319f42bf6",
+              "kind": "fact",
+              "score": 0.7052,
+              "text": "Seniority: C-suite executive"
+            },
+            {
+              "chunk_id": "lever:113f4dc7-9e62-59b5-94dc-0816f42e4514",
+              "kind": "chunk",
+              "score": 0.5896,
+              "text": "Current employer: Dolomitematerials."
+            },
+            {
+              "chunk_id": "lever:113f4dc7-9e62-59b5-94dc-0816f42e4514",
+              "kind": "fact",
+              "score": 0.5862,
+              "text": "Current employer: Dolomitematerials"
+            }
+          ],
+          "person_id": "25048a67-f0ef-5b25-bc99-d7a27f4a1f1c",
+          "rerank_score": 5.7054,
+          "right_fit": false
+        },
+        {
+          "cosine": 0.7917,
+          "explanation": [
+            {
+              "chunk_id": "lever:35addb0b-8a42-5119-8296-d579e2d84590",
+              "kind": "chunk",
+              "score": 0.7327,
+              "text": "Current employer: Embercollective."
+            },
+            {
+              "chunk_id": "lever:35addb0b-8a42-5119-8296-d579e2d84590",
+              "kind": "fact",
+              "score": 0.7282,
+              "text": "Current employer: Embercollective"
+            },
+            {
+              "chunk_id": "gmail:12038fab-93c6-58c7-b184-ba442d6321e9",
+              "kind": "fact",
+              "score": 0.7052,
+              "text": "Seniority: C-suite executive"
+            },
+            {
+              "chunk_id": "gmail:63b22ffb-b714-5748-a062-68a8d718489a",
+              "kind": "chunk",
+              "score": 0.6872,
+              "text": "Subject: Chief Revenue Officer \u2014 next steps\n\nCircling back with the details you asked for.\n\nHappy to talk through any of it on a call.\n\nMost of my recent work h"
+            },
+            {
+              "chunk_id": "gmail:8077ef43-9350-5e11-9a61-4981e3c08f09",
+              "kind": "chunk",
+              "score": 0.675,
+              "text": "Subject: Interview schedule \u2014 Chief Revenue Officer\n\nQuick update for you.\n\nLet me know if you want the long version.\n\nMost of my recent work has been data ware"
+            },
+            {
+              "chunk_id": "gmail:12038fab-93c6-58c7-b184-ba442d6321e9",
+              "kind": "fact",
+              "score": 0.6527,
+              "text": "Current title: Chief Financial Officer"
+            }
+          ],
+          "person_id": "b815216f-f066-58a6-b0b3-dee5940eb56f",
+          "rerank_score": 5.4063,
+          "right_fit": false
+        },
+        {
+          "cosine": 0.8181,
+          "explanation": [
+            {
+              "chunk_id": "lever:29471a7a-e56b-5563-96b8-cd737f88ef7e",
+              "kind": "chunk",
+              "score": 0.7327,
+              "text": "Current employer: Embercollective."
+            },
+            {
+              "chunk_id": "lever:29471a7a-e56b-5563-96b8-cd737f88ef7e",
+              "kind": "fact",
+              "score": 0.7282,
+              "text": "Current employer: Embercollective"
+            },
+            {
+              "chunk_id": "gmail:d12c221c-9612-5df8-95b6-d7e153956884",
+              "kind": "chunk",
+              "score": 0.7131,
+              "text": "Subject: Following up: Echogrid Director of People\n\nQuick update for you.\n\nHappy to talk through any of it on a call.\n\n(For context: Chief Operating Officer at "
+            },
+            {
+              "chunk_id": "gmail:d12c221c-9612-5df8-95b6-d7e153956884",
+              "kind": "fact",
+              "score": 0.7052,
+              "text": "Seniority: C-suite executive"
+            },
+            {
+              "chunk_id": "gmail:d12c221c-9612-5df8-95b6-d7e153956884",
+              "kind": "fact",
+              "score": 0.6567,
+              "text": "Current title: Chief Operating Officer"
+            },
+            {
+              "chunk_id": "gmail:9a31e68d-3520-54b0-9646-4c560bf6fc90",
+              "kind": "chunk",
+              "score": 0.566,
+              "text": "Subject: Following up: Echogrid Director of People\n\nQuick update for you.\n\nLet me know if you want the long version.\n\nMost of my recent work has been contract n"
+            }
+          ],
+          "person_id": "9ea3a288-973b-5754-a47a-48458bb84e38",
+          "rerank_score": 4.7458,
+          "right_fit": false
+        }
+      ]
+    },
+    "profile_index_seconds": 201.6,
+    "reranker": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+    "right_fits_per_search": {
+      "max": 37,
+      "median": 15.0,
+      "min": 2
+    },
+    "searches_scored": 120,
+    "table": {
+      "cosine": {
+        "precision@10": 0.0083,
+        "recall@50": 0.0325
+      },
+      "cosine_rerank": {
+        "precision@10": 0.0042,
+        "recall@50": 0.0325
+      },
+      "keyword": {
+        "precision@10": 0.0083,
+        "recall@50": 0.0109
+      },
+      "random": {
+        "precision@10": 0.0042,
+        "recall@50": 0.0183
+      },
+      "ranker": {
+        "precision@10": 0.7375,
+        "recall@50": 0.8052
+      }
+    },
+    "table_meta": {
+      "evaluated_on": "held_out",
+      "held_out_searches": 24,
+      "ranker_input": "raw cosine retrieval, no hard-rule flags (the features carry the rule information)",
+      "ranker_model": "logistic_regression",
+      "split_seed": 20261208,
+      "train_searches": 96
+    }
+  },
+  "provenance": {
+    "command": "python -m recruiting_context_layer.matching.bench --world world --ground-truth gt --out docs/bench-reports/search-matching",
+    "dataset": {
+      "id": "seed-20261208",
+      "people": 3000,
+      "searches": 120
+    },
+    "git_dirty": null,
+    "git_sha": "unknown",
+    "timestamp": "2026-12-08T21:00:04+00:00"
+  },
+  "schema_version": 1,
+  "systems": {
+    "after": {
+      "metrics": {
+        "brief_fact_recall": {
+          "display": "not measured yet",
+          "provenance": {
+            "command": "python -m recruiting_context_layer.matching.bench --world world --ground-truth gt --out docs/bench-reports/search-matching",
+            "dataset": {
+              "id": "seed-20261208",
+              "people": 3000,
+              "searches": 120
+            },
+            "git_dirty": null,
+            "git_sha": "unknown",
+            "timestamp": "2026-12-08T21:00:04+00:00"
+          },
+          "reason": "retriever returned no briefs",
+          "status": "not_measured",
+          "value": null
+        },
+        "foreign_facts": {
+          "display": "not measured yet",
+          "provenance": {
+            "command": "python -m recruiting_context_layer.matching.bench --world world --ground-truth gt --out docs/bench-reports/search-matching",
+            "dataset": {
+              "id": "seed-20261208",
+              "people": 3000,
+              "searches": 120
+            },
+            "git_dirty": null,
+            "git_sha": "unknown",
+            "timestamp": "2026-12-08T21:00:04+00:00"
+          },
+          "reason": "retriever returned no briefs",
+          "status": "not_measured",
+          "value": null
+        },
+        "recall@10": {
+          "aggregate": "mean over scored searches",
+          "display": 0.015007126193720395,
+          "provenance": {
+            "command": "python -m recruiting_context_layer.matching.bench --world world --ground-truth gt --out docs/bench-reports/search-matching",
+            "dataset": {
+              "id": "seed-20261208",
+              "people": 3000,
+              "searches": 120
+            },
+            "git_dirty": null,
+            "git_sha": "unknown",
+            "timestamp": "2026-12-08T21:00:04+00:00"
+          },
+          "searches_scored": 120,
+          "searches_skipped_empty_truth": 0,
+          "status": "measured",
+          "value": 0.015007126193720395
+        },
+        "recall@25": {
+          "aggregate": "mean over scored searches",
+          "display": 0.030173565801207478,
+          "provenance": {
+            "command": "python -m recruiting_context_layer.matching.bench --world world --ground-truth gt --out docs/bench-reports/search-matching",
+            "dataset": {
+              "id": "seed-20261208",
+              "people": 3000,
+              "searches": 120
+            },
+            "git_dirty": null,
+            "git_sha": "unknown",
+            "timestamp": "2026-12-08T21:00:04+00:00"
+          },
+          "searches_scored": 120,
+          "searches_skipped_empty_truth": 0,
+          "status": "measured",
+          "value": 0.030173565801207478
+        },
+        "time_to_shortlist_s": {
+          "aggregate": "wall time of the retriever call per search",
+          "display": 1.9519284815178253,
+          "median": 1.9519284815178253,
+          "p90": 2.2402990499977022,
+          "provenance": {
+            "command": "python -m recruiting_context_layer.matching.bench --world world --ground-truth gt --out docs/bench-reports/search-matching",
+            "dataset": {
+              "id": "seed-20261208",
+              "people": 3000,
+              "searches": 120
+            },
+            "git_dirty": null,
+            "git_sha": "unknown",
+            "timestamp": "2026-12-08T21:00:04+00:00"
+          },
+          "searches": 120,
+          "status": "measured",
+          "value": 1.9519284815178253
+        }
+      },
+      "status": "measured"
+    },
+    "before": {
+      "metrics": {
+        "brief_fact_recall": {
+          "display": "not measured yet",
+          "provenance": {
+            "command": "python -m recruiting_context_layer.matching.bench --world world --ground-truth gt --out docs/bench-reports/search-matching",
+            "dataset": {
+              "id": "seed-20261208",
+              "people": 3000,
+              "searches": 120
+            },
+            "git_dirty": null,
+            "git_sha": "unknown",
+            "timestamp": "2026-12-08T21:00:04+00:00"
+          },
+          "reason": "retriever returned no briefs",
+          "status": "not_measured",
+          "value": null
+        },
+        "foreign_facts": {
+          "display": "not measured yet",
+          "provenance": {
+            "command": "python -m recruiting_context_layer.matching.bench --world world --ground-truth gt --out docs/bench-reports/search-matching",
+            "dataset": {
+              "id": "seed-20261208",
+              "people": 3000,
+              "searches": 120
+            },
+            "git_dirty": null,
+            "git_sha": "unknown",
+            "timestamp": "2026-12-08T21:00:04+00:00"
+          },
+          "reason": "retriever returned no briefs",
+          "status": "not_measured",
+          "value": null
+        },
+        "recall@10": {
+          "aggregate": "mean over scored searches",
+          "display": 0.0020525065652501934,
+          "provenance": {
+            "command": "python -m recruiting_context_layer.matching.bench --world world --ground-truth gt --out docs/bench-reports/search-matching",
+            "dataset": {
+              "id": "seed-20261208",
+              "people": 3000,
+              "searches": 120
+            },
+            "git_dirty": null,
+            "git_sha": "unknown",
+            "timestamp": "2026-12-08T21:00:04+00:00"
+          },
+          "searches_scored": 120,
+          "searches_skipped_empty_truth": 0,
+          "status": "measured",
+          "value": 0.0020525065652501934
+        },
+        "recall@25": {
+          "aggregate": "mean over scored searches",
+          "display": 0.01113942982439984,
+          "provenance": {
+            "command": "python -m recruiting_context_layer.matching.bench --world world --ground-truth gt --out docs/bench-reports/search-matching",
+            "dataset": {
+              "id": "seed-20261208",
+              "people": 3000,
+              "searches": 120
+            },
+            "git_dirty": null,
+            "git_sha": "unknown",
+            "timestamp": "2026-12-08T21:00:04+00:00"
+          },
+          "searches_scored": 120,
+          "searches_skipped_empty_truth": 0,
+          "status": "measured",
+          "value": 0.01113942982439984
+        },
+        "time_to_shortlist_s": {
+          "aggregate": "wall time of the retriever call per search",
+          "display": 0.0022806675115134567,
+          "median": 0.0022806675115134567,
+          "p90": 0.002639963000547141,
+          "provenance": {
+            "command": "python -m recruiting_context_layer.matching.bench --world world --ground-truth gt --out docs/bench-reports/search-matching",
+            "dataset": {
+              "id": "seed-20261208",
+              "people": 3000,
+              "searches": 120
+            },
+            "git_dirty": null,
+            "git_sha": "unknown",
+            "timestamp": "2026-12-08T21:00:04+00:00"
+          },
+          "searches": 120,
+          "status": "measured",
+          "value": 0.0022806675115134567
+        }
+      },
+      "status": "measured"
+    }
+  }
+}
