@@ -11,18 +11,23 @@ measured numbers — every figure in the docs is produced by a script in this re
 
 ## Status
 
-The build is complete end to end: milestones M1-M6 (world + schema, connectors,
-identity resolution, extraction, search + MCP, briefs + learning) are merged, with
-549 tests passing and a live database behind every measured number. M7 — admin
-screens, ops, docs, publish — is in flight: the admin screens are built and seeded,
-this documentation site is the current work, and the secret scan + fresh-history
-copy that gate going public have not run yet.
+The build is complete end to end: milestones M1-M7 (world + schema, connectors,
+identity resolution, extraction, search + MCP, briefs + learning, and the M7 admin
+screens, ops, docs and publish kit) are merged, with 549 tests passing and a live
+database behind every measured number. The repo is published with fresh history;
+the secret scan (gitleaks) runs in CI and on every export, and the fresh-history
+copy comes from scripts/export_public.sh. What is NOT built is named where it
+belongs: the Gmail and Calendar connectors (below) and the live learned-ranker
+path (the ranker is bench-only).
 
 ## What it does
 
-- **Ingests** people and conversations from a Lever-compatible ATS server, Gmail,
-  Google Calendar, and meeting-transcript files (VTT/JSON importers), full history
-  first, then incremental syncs with deletes, rate limits, dead-letter and crash resume.
+- **Ingests** people and conversations from a Lever-compatible ATS server and
+  meeting-transcript files (VTT/JSON importers): full history first, then incremental
+  syncs with deletes, rate limits, dead-letter and crash resume. The Gmail and
+  Calendar connectors are NOT built yet — the chunker already accepts email and the
+  later stages follow the same contract, so adding them is a connector, not a
+  re-platform (docs/pipeline.md says the same).
 - **Resolves identity** across sources with deterministic rules plus a Splink
   probabilistic scorer; middle-confidence pairs go to a human review queue; merges
   and splits are reversible and audited.
@@ -34,11 +39,17 @@ copy that gate going public have not run yet.
 - **Searches** hybrid: pgvector cosine + Postgres full-text, fused with reciprocal
   rank fusion, person-scoped, every hit citing its chunk.
 - **Generates** candidate briefs and client playbooks from the resolved memory, and
-  **learns**: scores are calibrated against recorded placement outcomes, and a
-  learned ranker re-orders retrieval on held-out searches.
-- **Serves** all of it read-only over MCP (the official Python SDK) and through
-  admin screens; the database itself enforces read-only for agents via row-level
-  security — a write attempt is refused by Postgres, not by application code.
+  **learns**: scores are calibrated against recorded placement outcomes. Live matching
+  ranks with a four-domain blend (skills, experience, wants, evidence) plus hard
+  rules; the learned ranker is bench-only — it re-orders retrieval on held-out
+  benchmark searches to show what the extracted facts can support; it does not run
+  in production.
+- **Serves** it read-only over MCP (the official Python SDK — five read-only tools)
+  and through admin screens. Conversation search over MCP is keyword-only by
+  default; hybrid search plugs in through the `Retriever` seam
+  (`build_server(retriever=...)` — the tools do not change). The database itself
+  enforces read-only for agents via row-level security — a write attempt is refused
+  by Postgres, not by application code.
 - **Automates** the whole downstream chain: after a sync lands, identity, chunking,
   extraction, embeddings, profiles and re-scoring run by themselves in Dagster;
   every stage is idempotent.
@@ -81,7 +92,7 @@ A 100-second silent walkthrough of the admin screens: [docs/walkthrough.mp4](doc
 src/recruiting_context_layer/
   generator/      seeded sample-world generator + separate ground truth (M1)
   schema/         migrations: tables, RLS roles and policies, triggers, pgvector (M1)
-  connectors/     Gmail + Calendar connectors; transcript importers (M2)
+  connectors/     Lever-compatible ATS + transcript importers (M2); Gmail/Calendar connectors not built yet
   lever_compat/   Lever-API-compatible local server; swapping to real Lever = config (M2)
   identity/       deterministic rules + Splink scorer, review queue, audit log (M3)
   chunking/       documents -> person-tagged chunks (M4)
